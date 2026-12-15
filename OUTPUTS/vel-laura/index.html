@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vėl Laura · Prekės ženklo knyga</title>
+<meta name="claude:search" content="A brand book for a personal brand: the logo (an open ring with a leaf and an ember core), its versions, construction and clear space, colour palette, typography, tone of voice, photography direction, graphic elements and applications such as social posts and a business card. Earthy linen, night and ember palette with a classic serif; a brand guidelines or identity style guide page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --night:#14110d; --bark:#211b15; --linen:#f2ebdf; --sand:#e6dac6; --paper:#fbf7f0;
+  --ember:#d9823b; --moss:#5f6b44; --clay:#a5623a; --heather:#8d6a8c; --honey:#d9a74a;
+  --ink:#1c1712; --ink2:#4a4036; --muted:#857869; --line:rgba(28,23,18,.13); --lined:rgba(242,235,223,.15);
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --g:clamp(18px,4vw,56px);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--linen);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+svg{display:block}
+.m{--i:var(--ink);--a:var(--ember);--v:var(--linen)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--g)}
+section{padding:110px 0}
+.dark{background:var(--night);color:var(--linen);--line:var(--lined)}
+.dark .m{--i:var(--linen);--v:var(--night)}
+.sec-head{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:5vw;align-items:end;margin-bottom:60px}
+.sec-head .n{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--clay)}
+.dark .sec-head .n{color:var(--ember)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-.015em;margin-top:8px}
+h3{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.1}
+.lead{font-size:18px;line-height:1.65;color:var(--ink2);max-width:640px}
+.dark .lead{color:rgba(242,235,223,.72)}
+.small{font-size:13px;color:var(--muted)}
+.dark .small{color:#a89a87}
+.note{display:inline-block;margin-top:14px;font-size:13px;color:var(--muted);border-left:2px solid var(--ember);padding-left:10px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border-radius:22px;background:var(--paper);border:1px solid var(--line);padding:28px}
+.dark .card{background:rgba(242,235,223,.04)}
+.lbl{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:12px}
+
+/* nav */
+.top{position:sticky;top:0;z-index:30;background:rgba(242,235,223,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:26px;height:62px}
+.top .brand{display:flex;align-items:center;gap:10px;flex:none;text-decoration:none}
+.top .brand svg{height:30px;width:auto}
+.top .brand .wm{height:22px}
+.scroll{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:14px;color:var(--ink2)}
+.scroll::-webkit-scrollbar{display:none}
+.scroll a{flex:none;text-decoration:none;padding:6px 0}
+.scroll a:hover{color:var(--clay)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+
+/* cover */
+.cover{min-height:calc(100svh - 62px);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);align-items:center;gap:5vw;padding:60px var(--g)}
+.cover .big{width:min(100%,520px);justify-self:center}
+.cover .wm{width:min(100%,560px);margin-top:10px}
+.cover .meta{margin-top:40px;display:flex;gap:28px;flex-wrap:wrap;font-size:14px;color:#a89a87}
+.cover .meta b{display:block;color:var(--linen);font-weight:500}
+.cover h1{font-family:var(--serif);font-weight:500;font-size:clamp(22px,2.2vw,30px);font-style:italic;color:var(--ember);margin-top:26px}
+.cover .lead{margin-top:16px}
+
+/* idea */
+.symbols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sym{border-radius:22px;background:var(--paper);border:1px solid var(--line);padding:30px;display:flex;flex-direction:column}
+.sym svg{width:120px;height:120px;margin-bottom:26px}
+.sym p{margin-top:10px;color:var(--ink2);font-size:15.5px}
+.quote{margin-top:60px;font-family:var(--serif);font-style:italic;font-size:clamp(28px,3vw,44px);line-height:1.2;max-width:900px}
+.quote small{display:block;font-family:var(--sans);font-style:normal;font-size:13px;color:var(--muted);margin-top:14px}
+
+/* name */
+.name-do{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ok,.no{border-radius:22px;padding:26px 28px;border:1px solid var(--line);background:var(--paper)}
+.ok h4,.no h4{font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.ok h4::before,.no h4::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--moss)}
+.no h4::before{background:#b4473a}
+.ok li,.no li{list-style:none;font-family:var(--serif);font-size:30px;line-height:1.35}
+.no li{text-decoration:line-through;text-decoration-color:#b4473a;text-decoration-thickness:2px;color:var(--muted)}
+.ok li small,.no li small{font-family:var(--sans);font-size:13px;color:var(--muted);margin-left:10px;text-decoration:none;display:inline-block}
+
+/* versions */
+.ver{border-radius:22px;border:1px solid var(--line);display:grid;place-items:center;padding:50px 30px;min-height:280px;position:relative}
+.ver .cap{position:absolute;left:22px;bottom:16px;font-size:12.5px;color:var(--muted)}
+.lock-h{display:flex;align-items:center;gap:6%;width:min(100%,460px)}
+.lock-h .mk{width:24%;flex:none}
+.lock-h .wm{flex:1}
+.lock-v{display:flex;flex-direction:column;align-items:center;width:min(100%,300px)}
+.lock-v .mk{width:46%}
+.lock-v .wm{width:100%;margin-top:14px}
+.lock-v .tg{margin-top:14px;font-size:11px;letter-spacing:.32em;color:var(--muted);font-weight:500}
+
+/* construction */
+.cons{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px}
+.board{border-radius:22px;background:var(--paper);border:1px solid var(--line);padding:30px;display:grid;place-items:center}
+.board svg{width:min(100%,460px);height:auto}
+.specs{display:flex;flex-direction:column;gap:16px}
+.spec{border-radius:22px;background:var(--paper);border:1px solid var(--line);padding:24px 26px}
+.spec b{font-family:var(--serif);font-size:24px;font-weight:600;display:block}
+.spec p{font-size:15px;color:var(--ink2);margin-top:6px}
+.minis{display:flex;align-items:flex-end;gap:26px;margin-top:16px;flex-wrap:wrap}
+.minis > div{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+
+/* colour backgrounds */
+.bgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.bg{border-radius:22px;aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.bg .lock-h{width:72%}
+.bg .cap{position:absolute;left:18px;bottom:14px;font-size:12px;opacity:.7}
+
+/* misuse */
+.mis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mi{border-radius:22px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.mi .st{height:190px;display:grid;place-items:center;position:relative;overflow:hidden}
+.mi .st::after{content:"";position:absolute;inset:18px;background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(180,71,58,.7) 50%,transparent calc(50% + 1px))}
+.mi p{padding:16px 20px;font-size:14.5px;border-top:1px solid var(--line)}
+.mi .lock-h{width:66%}
+
+/* palette */
+.pal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sw{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.sw .chip{height:170px;padding:20px;display:flex;align-items:flex-end;font-family:var(--serif);font-size:30px;font-weight:600}
+.sw dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:18px 20px;font-size:13.5px}
+.sw dt{color:var(--muted)}
+.sw dd{font-variant-numeric:tabular-nums}
+.sw .role{padding:0 20px 18px;font-size:14px;color:var(--ink2)}
+.sup{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:16px}
+.sup .sw .chip{height:110px;font-size:22px}
+.prop{display:flex;height:60px;border-radius:16px;overflow:hidden;margin-top:34px;border:1px solid var(--line)}
+.prop div{display:flex;align-items:flex-end;padding:8px 10px;font-size:12px}
+.pairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.pairs div{border-radius:16px;padding:18px;font-family:var(--serif);font-size:24px;border:1px solid var(--line)}
+.pairs small{display:block;font-family:var(--sans);font-size:12px;margin-top:6px;opacity:.75}
+
+/* type */
+.type{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.face{border-radius:22px;background:var(--paper);border:1px solid var(--line);padding:30px}
+.face .aa{font-size:140px;line-height:.9;margin:10px 0 20px}
+.face .set{font-size:20px;line-height:1.5;word-break:break-word}
+.scale{margin-top:16px;border-radius:22px;background:var(--paper);border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:baseline;padding:22px 28px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .k{font-size:12.5px;color:var(--muted)}
+
+/* voice */
+.traits{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.trait{border-radius:20px;padding:22px;background:var(--paper);border:1px solid var(--line)}
+.trait b{font-family:var(--serif);font-size:26px;font-weight:600;display:block}
+.trait p{font-size:14px;color:var(--ink2);margin-top:6px}
+.saynot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.saynot ul{list-style:none}
+.saynot li{padding:14px 0;border-top:1px solid var(--line);font-family:var(--serif);font-size:22px;line-height:1.3}
+.saynot .no li{color:var(--muted)}
+.phr{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.phr span{padding:12px 18px;border-radius:999px;background:var(--night);color:var(--linen);font-family:var(--serif);font-size:20px;font-style:italic}
+
+/* photo */
+.photo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px}
+.ph{border-radius:22px;overflow:hidden;position:relative;min-height:460px;background:#2a2119}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.ph .bw{filter:grayscale(1) contrast(1.06) brightness(.85);clip-path:inset(0 50% 0 0)}
+.ph .split{position:absolute;top:0;bottom:0;left:50%;width:1px;background:rgba(242,235,223,.7)}
+.ph .tags{position:absolute;left:14px;right:14px;bottom:14px;display:flex;justify-content:space-between;font-size:12px;color:var(--linen)}
+.ph .tags span{background:rgba(20,17,13,.55);padding:5px 10px;border-radius:999px}
+.dodo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dodo ul{list-style:none;margin-top:6px}
+.dodo li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:15px;color:var(--ink2)}
+.dodo li::before{content:"";flex:0 0 8px;height:8px;border-radius:50%;background:var(--moss);margin-top:8px}
+.dodo .no li::before{background:#b4473a}
+
+/* elements */
+.els{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.el{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.el .art{height:200px;position:relative;overflow:hidden}
+.el p{padding:16px 20px;font-size:14.5px;color:var(--ink2);border-top:1px solid var(--line)}
+.el p b{display:block;color:var(--ink);font-family:var(--serif);font-size:22px}
+
+/* applications */
+.apps{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;align-items:start}
+.post{grid-column:span 4;aspect-ratio:1;border-radius:18px;background:var(--night);color:var(--linen);padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;box-shadow:0 30px 60px -36px rgba(20,17,13,.6)}
+.post q{font-family:var(--serif);font-size:clamp(22px,2.3vw,32px);line-height:1.12;quotes:"„" "“"}
+.post .ft{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#a89a87}
+.post .ft svg{height:26px;width:auto}
+.post.m{--i:var(--linen);--v:var(--night)}
+.post.lin{background:var(--linen);color:var(--ink);border:1px solid var(--line)}
+.post.lin.m{--i:var(--ink);--v:var(--linen)}
+.post.ember{background:var(--ember);color:var(--night)}
+.post.ember.m{--i:var(--night);--a:var(--linen);--v:var(--ember)}
+.post.ember .ft{color:rgba(20,17,13,.7)}
+.story{grid-column:span 3;aspect-ratio:9/16;border-radius:22px;overflow:hidden;position:relative;color:var(--linen);box-shadow:0 30px 60px -36px rgba(20,17,13,.6)}
+.story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%;filter:grayscale(.2)}
+.story::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,13,.35),transparent 30%,transparent 50%,rgba(20,17,13,.9))}
+.story .in{position:absolute;inset:0;z-index:2;padding:22px;display:flex;flex-direction:column;justify-content:space-between}
+.story .in svg{height:22px;width:auto}
+.story h5{font-family:var(--serif);font-weight:500;font-size:34px;line-height:.98}
+.story h5 em{color:var(--ember)}
+.story .pill{display:inline-block;margin-top:14px;background:var(--ember);color:var(--night);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600}
+.cards{grid-column:span 5;display:flex;flex-direction:column;gap:16px}
+.bc{aspect-ratio:85/55;border-radius:14px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 50px -30px rgba(20,17,13,.55)}
+.bc.f{background:var(--night);display:grid;place-items:center}
+.bc.f .lock-v{width:46%}
+.bc.f .lock-v .tg{color:#a89a87}
+.bc.b{background:var(--paper);border:1px solid var(--line)}
+.bc.b .nm{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1}
+.bc.b .nm small{display:block;font-family:var(--sans);font-size:12px;font-weight:400;color:var(--muted);margin-top:8px}
+.bc.b .ct{display:flex;justify-content:space-between;align-items:flex-end;font-size:12.5px;color:var(--ink2)}
+.bc.b .ct svg{width:44px}
+.web{grid-column:span 12;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px -50px rgba(20,17,13,.6)}
+.web .bar{height:34px;background:#e2d6c3;display:flex;align-items:center;gap:7px;padding:0 14px}
+.web .bar i{width:10px;height:10px;border-radius:50%;background:rgba(28,23,18,.2)}
+.web .bar span{margin-left:12px;font-size:12px;color:var(--ink2);background:rgba(255,255,255,.5);padding:3px 12px;border-radius:8px}
+.web .pg{background:var(--night);color:var(--linen);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:380px}
+.web .pg .l{padding:26px 34px;display:flex;flex-direction:column}
+.web .nv{display:flex;align-items:center;justify-content:space-between}
+.web .nv svg{height:28px;width:auto}
+.web .nv span{font-size:12px;color:#a89a87}
+.web h6{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4vw,58px);line-height:.95;margin-top:auto}
+.web h6 em{color:var(--ember)}
+.web .pg p{font-size:14px;color:#a89a87;margin-top:14px;max-width:340px}
+.web .r{position:relative}
+.web .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;filter:grayscale(1) brightness(.85);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.sticker{grid-column:span 12;display:flex;gap:16px;flex-wrap:wrap}
+.stk{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;box-shadow:0 20px 40px -24px rgba(20,17,13,.6)}
+.stk svg{width:58%}
+
+/* downloads */
+.dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.dl a{display:flex;flex-direction:column;gap:12px;border-radius:18px;background:rgba(242,235,223,.05);border:1px solid var(--lined);padding:18px;text-decoration:none;transition:background .3s}
+.dl a:hover{background:rgba(242,235,223,.1)}
+.dl .pv{height:90px;display:grid;place-items:center;border-radius:12px}
+.dl .pv img{max-height:70px;max-width:85%}
+.dl b{font-weight:500;font-size:14px}
+.dl small{font-size:12px;color:#a89a87}
+footer{background:var(--night);color:#a89a87;font-size:13px;padding:24px 0;border-top:1px solid var(--lined)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+@media (max-width:980px){
+  .sec-head,.cover,.cons,.type,.photo,.web .pg{grid-template-columns:minmax(0,1fr)}
+  .symbols,.grid3,.bgs,.mis,.pal{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sup,.traits{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .els,.dl,.pairs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .post{grid-column:span 6}.story{grid-column:span 6}.cards{grid-column:span 12;flex-direction:row}.bc{flex:1}
+  .web .r{min-height:240px}
+  .cover{padding:40px var(--g) 70px}
+}
+@media (max-width:600px){
+  section{padding:80px 0}
+  .symbols,.grid2,.grid3,.bgs,.mis,.pal,.name-do,.saynot,.dodo{grid-template-columns:minmax(0,1fr)}
+  .sup,.traits,.els,.dl,.pairs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .post,.story{grid-column:span 12}.cards{flex-direction:column}
+  .row{grid-template-columns:minmax(0,1fr);gap:6px}
+  .face .aa{font-size:100px}
+  .ok li,.no li{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mk" viewBox="11 2 78 88">
+    <path d="M68.31 20.70 L69.14 20.88 L69.87 21.23 L70.58 21.62 L71.27 22.04 L71.95 22.48 L72.62 22.95 L73.28 23.43 L73.92 23.93 L74.55 24.45 L75.16 24.98 L75.77 25.53 L76.36 26.10 L76.94 26.68 L77.50 27.28 L78.05 27.89 L78.58 28.51 L79.10 29.15 L79.60 29.81 L80.09 30.47 L80.56 31.15 L81.02 31.84 L81.46 32.54 L81.89 33.25 L82.29 33.97 L82.68 34.70 L83.05 35.44 L83.41 36.20 L83.75 36.96 L84.07 37.72 L84.37 38.50 L84.65 39.29 L84.91 40.08 L85.16 40.87 L85.39 41.68 L85.59 42.49 L85.78 43.30 L85.95 44.12 L86.10 44.95 L86.23 45.78 L86.34 46.61 L86.43 47.44 L86.50 48.28 L86.55 49.12 L86.58 49.96 L86.59 50.80 L86.58 51.64 L86.55 52.48 L86.51 53.32 L86.44 54.16 L86.35 55.00 L86.24 55.84 L86.11 56.67 L85.96 57.50 L85.79 58.33 L85.60 59.15 L85.40 59.97 L85.17 60.79 L84.92 61.59 L84.66 62.40 L84.37 63.19 L84.07 63.98 L83.75 64.77 L83.41 65.54 L83.05 66.31 L82.67 67.07 L82.28 67.82 L81.86 68.56 L81.43 69.29 L80.98 70.01 L80.52 70.72 L80.04 71.41 L79.54 72.10 L79.03 72.77 L78.50 73.44 L77.95 74.09 L77.39 74.72 L76.82 75.35 L76.23 75.95 L75.62 76.55 L75.01 77.13 L74.38 77.70 L73.73 78.25 L73.07 78.78 L72.40 79.30 L71.72 79.81 L71.03 80.29 L70.33 80.77 L69.61 81.22 L68.88 81.66 L68.15 82.08 L67.40 82.48 L66.65 82.87 L65.89 83.23 L65.12 83.58 L64.34 83.91 L63.55 84.22 L62.76 84.52 L61.96 84.79 L61.15 85.05 L60.34 85.29 L59.52 85.50 L58.70 85.70 L57.88 85.88 L57.05 86.04 L56.22 86.18 L55.38 86.30 L54.55 86.40 L53.71 86.49 L52.87 86.55 L52.02 86.59 L51.18 86.61 L50.34 86.62 L49.50 86.60 L48.66 86.57 L47.82 86.51 L46.98 86.44 L46.15 86.34 L45.32 86.23 L44.49 86.10 L43.66 85.95 L42.84 85.77 L42.02 85.59 L41.21 85.38 L40.41 85.15 L39.61 84.90 L38.81 84.64 L38.02 84.36 L37.24 84.06 L36.47 83.74 L35.70 83.41 L34.95 83.05 L34.20 82.68 L33.46 82.30 L32.73 81.90 L32.01 81.48 L31.30 81.04 L30.60 80.59 L29.91 80.12 L29.24 79.64 L28.57 79.14 L27.92 78.62 L27.27 78.10 L26.65 77.55 L26.03 77.00 L25.43 76.43 L24.84 75.85 L24.26 75.25 L23.70 74.64 L23.15 74.02 L22.62 73.38 L22.10 72.74 L21.60 72.08 L21.11 71.42 L20.64 70.74 L20.18 70.05 L19.74 69.35 L19.32 68.64 L18.91 67.93 L18.52 67.20 L18.15 66.46 L17.79 65.72 L17.45 64.97 L17.12 64.22 L16.82 63.45 L16.53 62.68 L16.26 61.90 L16.01 61.12 L15.77 60.33 L15.56 59.54 L15.36 58.74 L15.18 57.94 L15.02 57.14 L14.87 56.33 L14.75 55.52 L14.64 54.71 L14.55 53.89 L14.48 53.08 L14.43 52.26 L14.40 51.44 L14.39 50.62 L14.39 49.80 L14.42 48.99 L14.46 48.17 L14.52 47.35 L14.60 46.54 L14.69 45.73 L14.81 44.92 L14.94 44.11 L15.10 43.31 L15.27 42.51 L15.46 41.72 L15.66 40.93 L15.89 40.14 L16.13 39.36 L16.39 38.59 L16.67 37.82 L16.96 37.06 L17.28 36.31 L17.61 35.57 L17.95 34.83 L18.32 34.10 L18.69 33.38 L19.09 32.67 L19.50 31.96 L19.93 31.27 L20.37 30.59 L20.83 29.92 L21.31 29.26 L21.80 28.61 L22.30 27.97 L22.82 27.34 L23.35 26.73 L23.90 26.13 L24.46 25.54 L25.04 24.96 L25.62 24.40 L26.22 23.86 L26.84 23.32 L27.46 22.80 L28.10 22.30 L28.75 21.81 L29.41 21.34 L30.08 20.88 L30.76 20.44 L31.45 20.02 L32.15 19.61 L32.86 19.22 L33.58 18.85 L34.31 18.50 L35.04 18.16 L35.79 17.85 L36.54 17.55 L37.30 17.27 L38.06 17.02 L38.83 16.78 L39.61 16.57 L40.39 16.39 L41.18 16.23 L41.98 16.12 L42.82 16.21 L43.05 17.28 L42.36 17.73 L41.65 18.03 L40.95 18.32 L40.24 18.61 L39.55 18.91 L38.86 19.22 L38.17 19.54 L37.50 19.87 L36.83 20.22 L36.17 20.57 L35.52 20.94 L34.88 21.32 L34.25 21.72 L33.62 22.13 L33.01 22.55 L32.41 22.98 L31.81 23.42 L31.23 23.88 L30.66 24.35 L30.10 24.83 L29.55 25.32 L29.01 25.82 L28.48 26.34 L27.97 26.86 L27.47 27.40 L26.98 27.95 L26.50 28.50 L26.03 29.07 L25.58 29.64 L25.14 30.23 L24.72 30.82 L24.31 31.43 L23.91 32.04 L23.53 32.65 L23.16 33.28 L22.80 33.92 L22.46 34.56 L22.14 35.20 L21.82 35.86 L21.53 36.52 L21.24 37.19 L20.98 37.86 L20.73 38.54 L20.49 39.22 L20.27 39.91 L20.06 40.60 L19.87 41.29 L19.70 41.99 L19.54 42.70 L19.39 43.40 L19.26 44.11 L19.15 44.82 L19.06 45.53 L18.97 46.25 L18.91 46.96 L18.86 47.68 L18.83 48.39 L18.81 49.11 L18.81 49.83 L18.82 50.54 L18.85 51.26 L18.90 51.97 L18.96 52.69 L19.04 53.40 L19.13 54.11 L19.24 54.82 L19.37 55.52 L19.51 56.22 L19.66 56.92 L19.83 57.61 L20.02 58.31 L20.22 58.99 L20.44 59.67 L20.67 60.35 L20.92 61.02 L21.18 61.68 L21.45 62.34 L21.75 63.00 L22.05 63.64 L22.37 64.28 L22.70 64.91 L23.05 65.54 L23.41 66.15 L23.79 66.76 L24.18 67.36 L24.58 67.95 L24.99 68.54 L25.42 69.11 L25.86 69.67 L26.32 70.23 L26.78 70.77 L27.26 71.30 L27.75 71.82 L28.25 72.34 L28.77 72.84 L29.29 73.32 L29.83 73.80 L30.37 74.27 L30.93 74.72 L31.50 75.16 L32.07 75.59 L32.66 76.00 L33.26 76.40 L33.86 76.79 L34.47 77.16 L35.10 77.52 L35.73 77.87 L36.37 78.20 L37.01 78.52 L37.67 78.82 L38.33 79.11 L38.99 79.39 L39.67 79.65 L40.35 79.89 L41.03 80.12 L41.72 80.33 L42.42 80.53 L43.12 80.71 L43.82 80.87 L44.53 81.02 L45.24 81.15 L45.96 81.27 L46.67 81.37 L47.40 81.46 L48.12 81.52 L48.84 81.58 L49.57 81.61 L50.29 81.63 L51.02 81.63 L51.75 81.61 L52.48 81.58 L53.20 81.53 L53.93 81.47 L54.65 81.39 L55.38 81.29 L56.10 81.17 L56.82 81.04 L57.53 80.89 L58.24 80.73 L58.95 80.55 L59.66 80.35 L60.36 80.13 L61.05 79.90 L61.74 79.66 L62.43 79.39 L63.11 79.12 L63.78 78.82 L64.44 78.51 L65.10 78.19 L65.75 77.84 L66.40 77.49 L67.03 77.12 L67.66 76.73 L68.28 76.33 L68.89 75.92 L69.49 75.49 L70.08 75.05 L70.66 74.59 L71.23 74.12 L71.78 73.63 L72.33 73.14 L72.87 72.63 L73.39 72.11 L73.90 71.57 L74.40 71.03 L74.89 70.47 L75.36 69.90 L75.82 69.32 L76.27 68.73 L76.70 68.12 L77.12 67.51 L77.53 66.89 L77.92 66.26 L78.29 65.62 L78.66 64.97 L79.00 64.31 L79.33 63.65 L79.65 62.97 L79.95 62.29 L80.23 61.60 L80.50 60.91 L80.75 60.21 L80.99 59.50 L81.20 58.79 L81.41 58.07 L81.59 57.35 L81.76 56.63 L81.91 55.90 L82.05 55.16 L82.17 54.43 L82.27 53.69 L82.35 52.94 L82.42 52.20 L82.47 51.46 L82.50 50.71 L82.51 49.96 L82.51 49.21 L82.49 48.47 L82.46 47.72 L82.40 46.98 L82.33 46.23 L82.24 45.49 L82.14 44.75 L82.01 44.01 L81.87 43.27 L81.72 42.54 L81.54 41.81 L81.35 41.09 L81.15 40.37 L80.92 39.65 L80.68 38.94 L80.43 38.24 L80.16 37.54 L79.87 36.85 L79.57 36.16 L79.25 35.48 L78.91 34.81 L78.56 34.14 L78.20 33.49 L77.82 32.84 L77.43 32.20 L77.02 31.57 L76.60 30.95 L76.16 30.33 L75.72 29.73 L75.25 29.13 L74.78 28.55 L74.29 27.97 L73.79 27.41 L73.28 26.86 L72.75 26.31 L72.22 25.78 L71.67 25.26 L71.12 24.74 L70.55 24.24 L69.98 23.74 L69.40 23.25 L68.81 22.76 L68.23 22.27 L67.73 21.63Z" style="fill:var(--i)"/>
+    <path d="M42.41 17.04 C43.96 8.53 50.59 4.01 59.39 7.24 C56.79 14.75 49.56 18.23 42.41 17.04Z" style="fill:var(--i)"/>
+    <path d="M44.28 16.08 Q49.56 12.22 56.30 8.91" style="fill:none;stroke:var(--v);stroke-width:.7;stroke-linecap:round"/>
+    <circle cx="50" cy="50" r="5.2" style="fill:var(--a)"/>
+  </symbol>
+  <symbol id="wm" viewBox="-4 -75 355.2 101">
+    <path d="M18.6 1.3Q15.4 1.3 13.15 -0.6Q10.9 -2.5 9.9 -5.55Q8.9 -8.6 9.200000000000001 -11.9Q9.8 -16.3 12.15 -20.950000000000003Q14.5 -25.6 16.6 -30.1Q17.2 -31.5 17.05 -32.150000000000006Q16.900000000000002 -32.800000000000004 15.8 -32.800000000000004H10.8Q8.3 -32.800000000000004 6.950000000000001 -32.400000000000006Q5.6000000000000005 -32.0 4.800000000000001 -30.9Q4.0 -29.8 3.3000000000000003 -27.8Q3.1 -27.400000000000002 2.55 -27.550000000000004Q2.0 -27.700000000000003 2.2 -28.200000000000003Q3.7 -32.5 4.85 -34.75Q6.0 -37.0 7.7 -37.85Q9.4 -38.7 12.3 -38.7H21.3Q22.200000000000003 -38.7 22.35 -38.5Q22.5 -38.300000000000004 22.1 -37.5Q19.900000000000002 -32.5 17.85 -26.75Q15.8 -21.0 15.3 -16.7Q14.5 -11.0 16.5 -7.75Q18.5 -4.5 22.1 -4.5Q25.1 -4.5 27.900000000000002 -6.3500000000000005Q30.700000000000003 -8.200000000000001 32.95 -11.600000000000001Q35.2 -15.0 36.2 -19.6Q37.1 -23.5 36.75 -25.75Q36.4 -28.0 35.5 -29.35Q34.6 -30.700000000000003 33.7 -31.5Q33.1 -32.2 32.2 -33.25Q31.3 -34.300000000000004 31.3 -35.7Q31.3 -37.800000000000004 32.75 -38.7Q34.2 -39.6 35.7 -39.6Q37.9 -39.6 39.0 -37.75Q40.1 -35.9 40.35 -32.65Q40.6 -29.400000000000002 40.1 -25.3Q39.400000000000006 -19.400000000000002 37.2 -14.55Q35.0 -9.700000000000001 31.85 -6.15Q28.700000000000003 -2.6 25.25 -0.65Q21.8 1.3 18.6 1.3Z M58.400000000000006 1.2000000000000002Q52.900000000000006 1.2000000000000002 49.800000000000004 -1.6Q46.7 -4.4 45.75 -8.9Q44.800000000000004 -13.4 45.7 -18.5Q46.400000000000006 -22.3 48.5 -26.1Q50.6 -29.900000000000002 53.7 -33.0Q56.800000000000004 -36.1 60.7 -38.0Q64.60000000000001 -39.900000000000006 69.0 -39.900000000000006Q72.80000000000001 -39.900000000000006 74.65 -38.45Q76.5 -37.0 76.2 -34.5Q75.80000000000001 -32.1 73.45000000000002 -29.8Q71.10000000000001 -27.5 67.4 -25.700000000000003Q63.7 -23.900000000000002 59.1 -22.6Q54.5 -21.3 49.7 -20.8L49.900000000000006 -22.1Q57.400000000000006 -23.200000000000003 62.50000000000001 -25.650000000000002Q67.60000000000001 -28.1 68.4 -32.4Q69.0 -34.9 67.65 -36.05Q66.30000000000001 -37.2 64.30000000000001 -37.2Q61.300000000000004 -37.2 59.0 -35.1Q56.7 -33.0 55.2 -29.5Q53.7 -26.0 53.0 -21.8Q52.0 -16.400000000000002 52.8 -12.05Q53.6 -7.7 56.1 -5.1Q58.6 -2.5 62.800000000000004 -2.5Q65.10000000000001 -2.5 67.65 -3.2Q70.2 -3.9000000000000004 72.60000000000001 -5.800000000000001Q72.80000000000001 -6.0 73.15 -5.6Q73.5 -5.2 73.30000000000001 -4.9Q69.5 -1.6 65.75 -0.19999999999999996Q62.0 1.2000000000000002 58.400000000000006 1.2000000000000002Z M85.60000000000001 0.9Q82.7 0.9 82.0 -1.4000000000000001Q81.30000000000001 -3.7 82.2 -8.9L91.9 -61.0Q92.60000000000001 -64.9 91.25 -65.85Q89.9 -66.8 85.5 -64.60000000000001Q85.10000000000001 -64.5 84.85000000000001 -65.1Q84.60000000000001 -65.7 85.0 -65.8L98.7 -72.5Q99.2 -72.7 99.6 -72.30000000000001Q100.0 -71.9 99.9 -71.7L88.4 -8.9Q87.80000000000001 -5.9 88.30000000000001 -4.65Q88.80000000000001 -3.4000000000000004 89.9 -3.4000000000000004Q91.0 -3.4000000000000004 92.55000000000001 -4.6000000000000005Q94.10000000000001 -5.800000000000001 96.10000000000001 -7.7Q96.5 -8.1 96.9 -7.7Q97.30000000000001 -7.300000000000001 96.9 -6.9Q93.7 -3.2 91.0 -1.1500000000000001Q88.30000000000001 0.9 85.60000000000001 0.9Z" style="fill:var(--i)"/>
+    <circle cx="57.25" cy="-51.90" r="5.6" style="fill:var(--a)"/>
+    <path d="M144.8 -54.300000000000004V-8.5Q144.8 -5.9 145.35000000000002 -4.550000000000001Q145.9 -3.2 147.45 -2.75Q149.0 -2.3000000000000003 152.10000000000002 -2.3000000000000003H160.60000000000002Q167.10000000000002 -2.3000000000000003 171.20000000000002 -6.1000000000000005Q175.3 -9.9 176.60000000000002 -16.2Q176.60000000000002 -16.5 177.15000000000003 -16.450000000000003Q177.70000000000002 -16.400000000000002 177.70000000000002 -16.1Q177.4 -13.200000000000001 177.10000000000002 -9.100000000000001Q176.8 -5.0 176.8 -1.5Q176.8 0.0 175.3 0.0H128.70000000000002Q128.5 0.0 128.5 -0.6000000000000001Q128.5 -1.2000000000000002 128.70000000000002 -1.2000000000000002Q132.20000000000002 -1.2000000000000002 133.95000000000002 -1.7000000000000002Q135.70000000000002 -2.2 136.3 -3.7Q136.9 -5.2 136.9 -8.1V-54.400000000000006Q136.9 -57.300000000000004 136.3 -58.75Q135.70000000000002 -60.2 133.95000000000002 -60.75Q132.20000000000002 -61.300000000000004 128.70000000000002 -61.300000000000004Q128.5 -61.300000000000004 128.5 -61.900000000000006Q128.5 -62.5 128.70000000000002 -62.5Q131.1 -62.5 134.25 -62.35Q137.4 -62.2 140.8 -62.2Q144.4 -62.2 147.45 -62.35Q150.5 -62.5 152.9 -62.5Q153.10000000000002 -62.5 153.10000000000002 -61.900000000000006Q153.10000000000002 -61.300000000000004 152.9 -61.300000000000004Q149.4 -61.300000000000004 147.7 -60.75Q146.0 -60.2 145.4 -58.7Q144.8 -57.2 144.8 -54.300000000000004Z M210.20000000000002 0.6000000000000001Q209.8 0.8 209.3 0.8Q207.8 0.8 206.45000000000002 -1.4500000000000002Q205.10000000000002 -3.7 205.10000000000002 -7.9V-26.200000000000003Q205.10000000000002 -32.4 203.55 -35.05Q202.00000000000003 -37.7 199.3 -37.7Q196.8 -37.7 195.3 -36.35Q193.8 -35.0 193.15000000000003 -33.25Q192.50000000000003 -31.5 192.20000000000002 -30.0Q192.00000000000003 -28.1 191.05 -26.8Q190.10000000000002 -25.5 187.90000000000003 -25.5Q185.90000000000003 -25.5 185.00000000000003 -26.5Q184.10000000000002 -27.5 184.10000000000002 -28.700000000000003Q184.10000000000002 -30.8 186.05 -32.7Q188.00000000000003 -34.6 191.00000000000003 -36.2Q194.00000000000003 -37.800000000000004 197.25000000000003 -38.7Q200.50000000000003 -39.6 203.10000000000002 -39.6Q207.20000000000002 -39.6 209.55 -36.95Q211.90000000000003 -34.300000000000004 211.90000000000003 -29.200000000000003V-10.8Q211.90000000000003 -7.5 212.8 -5.9Q213.70000000000002 -4.3 215.70000000000002 -4.3Q217.40000000000003 -4.3 220.10000000000002 -5.4Q220.50000000000003 -5.6000000000000005 220.75000000000003 -5.050000000000001Q221.00000000000003 -4.5 220.50000000000003 -4.3ZM191.8 0.7000000000000001Q187.8 0.7000000000000001 185.75 -1.3Q183.70000000000002 -3.3000000000000003 183.70000000000002 -6.300000000000001Q183.70000000000002 -8.700000000000001 185.0 -10.350000000000001Q186.3 -12.0 188.75 -13.3Q191.20000000000002 -14.600000000000001 194.70000000000002 -15.9L206.10000000000002 -20.1L206.40000000000003 -18.8L197.3 -15.100000000000001Q195.8 -14.5 194.55 -13.7Q193.3 -12.9 192.5 -11.75Q191.70000000000002 -10.600000000000001 191.70000000000002 -9.0Q191.70000000000002 -6.6000000000000005 193.3 -5.050000000000001Q194.90000000000003 -3.5 197.20000000000002 -3.5Q198.10000000000002 -3.5 199.10000000000002 -3.8000000000000003Q200.10000000000002 -4.1000000000000005 201.50000000000003 -4.9L207.40000000000003 -8.6L207.60000000000002 -7.2L200.3 -2.4000000000000004Q198.00000000000003 -0.7000000000000001 196.05 0.0Q194.10000000000002 0.7000000000000001 191.8 0.7000000000000001Z M238.60000000000002 0.9Q233.50000000000003 0.9 230.55 -2.35Q227.60000000000002 -5.6000000000000005 227.60000000000002 -11.4V-26.5Q227.60000000000002 -30.3 226.95000000000002 -32.0Q226.3 -33.7 224.60000000000002 -33.7Q223.3 -33.7 221.50000000000003 -32.800000000000004Q221.10000000000002 -32.6 220.85000000000002 -33.2Q220.60000000000002 -33.800000000000004 221.00000000000003 -33.9L232.8 -39.400000000000006Q233.00000000000003 -39.5 233.20000000000002 -39.5Q233.60000000000002 -39.5 234.00000000000003 -39.2Q234.40000000000003 -38.900000000000006 234.40000000000003 -38.5V-15.200000000000001Q234.40000000000003 -9.4 236.45000000000005 -6.65Q238.50000000000003 -3.9000000000000004 242.70000000000002 -3.9000000000000004Q246.3 -3.9000000000000004 249.85000000000002 -6.0Q253.40000000000003 -8.1 255.90000000000003 -11.5L256.40000000000003 -10.4Q252.20000000000002 -4.800000000000001 247.85000000000002 -1.9500000000000004Q243.50000000000003 0.9 238.60000000000002 0.9ZM260.8 -38.5V-11.0Q260.8 -7.6000000000000005 261.55 -6.1000000000000005Q262.3 -4.6000000000000005 264.1 -4.6000000000000005Q265.0 -4.6000000000000005 266.15 -4.950000000000001Q267.3 -5.300000000000001 269.0 -6.0Q269.40000000000003 -6.2 269.65000000000003 -5.65Q269.90000000000003 -5.1000000000000005 269.6 -4.9L257.20000000000005 1.0Q257.0 1.1 256.70000000000005 1.1Q255.90000000000003 1.1 254.95000000000005 -1.1500000000000001Q254.00000000000003 -3.4000000000000004 254.00000000000003 -7.6000000000000005V-26.5Q254.00000000000003 -30.3 253.3 -32.0Q252.60000000000002 -33.7 251.00000000000003 -33.7Q249.70000000000002 -33.7 247.8 -32.800000000000004Q247.50000000000003 -32.6 247.25000000000003 -33.2Q247.00000000000003 -33.800000000000004 247.40000000000003 -33.9L259.20000000000005 -39.400000000000006Q259.40000000000003 -39.5 259.6 -39.5Q259.90000000000003 -39.5 260.35 -39.2Q260.8 -38.900000000000006 260.8 -38.5Z M284.2 -27.1 283.6 -28.200000000000003Q287.40000000000003 -32.800000000000004 289.90000000000003 -35.2Q292.40000000000003 -37.6 294.20000000000005 -38.55Q296.0 -39.5 297.6 -39.5Q299.7 -39.5 301.8 -38.2Q303.90000000000003 -36.9 303.90000000000003 -34.9Q303.90000000000003 -33.4 302.90000000000003 -32.35Q301.90000000000003 -31.3 300.2 -31.3Q298.6 -31.3 297.65 -32.2Q296.7 -33.1 295.75 -33.95Q294.8 -34.800000000000004 293.2 -34.800000000000004Q292.40000000000003 -34.800000000000004 291.40000000000003 -34.300000000000004Q290.40000000000003 -33.800000000000004 288.75 -32.150000000000006Q287.1 -30.5 284.2 -27.1ZM273.6 0.0Q273.3 0.0 273.3 -0.6000000000000001Q273.3 -1.2000000000000002 273.6 -1.2000000000000002Q277.2 -1.2000000000000002 278.35 -2.5500000000000003Q279.5 -3.9000000000000004 279.5 -8.1V-27.6Q279.5 -30.8 278.75 -32.300000000000004Q278.0 -33.800000000000004 276.2 -33.800000000000004Q275.2 -33.800000000000004 273.9 -33.45Q272.6 -33.1 270.90000000000003 -32.4Q270.5 -32.2 270.3 -32.75Q270.1 -33.300000000000004 270.40000000000003 -33.5L282.7 -39.400000000000006Q283.1 -39.5 283.3 -39.5Q284.2 -39.5 285.3 -37.3Q286.40000000000003 -35.1 286.40000000000003 -31.0V-8.1Q286.40000000000003 -5.300000000000001 287.15000000000003 -3.8000000000000007Q287.90000000000003 -2.3000000000000003 289.95000000000005 -1.7500000000000002Q292.0 -1.2000000000000002 295.90000000000003 -1.2000000000000002Q296.2 -1.2000000000000002 296.2 -0.6000000000000001Q296.2 0.0 295.90000000000003 0.0Q293.3 0.0 290.0 -0.1Q286.7 -0.2 283.0 -0.2Q280.3 -0.2 277.85 -0.1Q275.40000000000003 0.0 273.6 0.0Z M337.3 0.6000000000000001Q336.9 0.8 336.4 0.8Q334.9 0.8 333.54999999999995 -1.4500000000000002Q332.2 -3.7 332.2 -7.9V-26.200000000000003Q332.2 -32.4 330.65 -35.05Q329.09999999999997 -37.7 326.4 -37.7Q323.9 -37.7 322.4 -36.35Q320.9 -35.0 320.25 -33.25Q319.59999999999997 -31.5 319.3 -30.0Q319.09999999999997 -28.1 318.15 -26.8Q317.2 -25.5 315.0 -25.5Q313.0 -25.5 312.1 -26.5Q311.2 -27.5 311.2 -28.700000000000003Q311.2 -30.8 313.15 -32.7Q315.09999999999997 -34.6 318.09999999999997 -36.2Q321.09999999999997 -37.800000000000004 324.34999999999997 -38.7Q327.59999999999997 -39.6 330.2 -39.6Q334.3 -39.6 336.65 -36.95Q339.0 -34.300000000000004 339.0 -29.200000000000003V-10.8Q339.0 -7.5 339.9 -5.9Q340.8 -4.3 342.8 -4.3Q344.5 -4.3 347.2 -5.4Q347.6 -5.6000000000000005 347.85 -5.050000000000001Q348.1 -4.5 347.6 -4.3ZM318.9 0.7000000000000001Q314.9 0.7000000000000001 312.85 -1.3Q310.8 -3.3000000000000003 310.8 -6.300000000000001Q310.8 -8.700000000000001 312.1 -10.350000000000001Q313.4 -12.0 315.85 -13.3Q318.3 -14.600000000000001 321.8 -15.9L333.2 -20.1L333.5 -18.8L324.4 -15.100000000000001Q322.9 -14.5 321.65 -13.7Q320.4 -12.9 319.6 -11.75Q318.8 -10.600000000000001 318.8 -9.0Q318.8 -6.6000000000000005 320.4 -5.050000000000001Q322.0 -3.5 324.3 -3.5Q325.2 -3.5 326.2 -3.8000000000000003Q327.2 -4.1000000000000005 328.59999999999997 -4.9L334.5 -8.6L334.7 -7.2L327.4 -2.4000000000000004Q325.09999999999997 -0.7000000000000001 323.15 0.0Q321.2 0.7000000000000001 318.9 0.7000000000000001Z" style="fill:var(--i)"/>
+  </symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand m" href="#virselis" aria-label="vėl Laura"><svg viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></a>
+    <nav class="scroll" aria-label="Skyriai">
+      <a href="#ideja">Idėja</a><a href="#vardas">Vardas</a><a href="#logotipas">Logotipas</a><a href="#konstrukcija">Konstrukcija</a><a href="#fonai">Fonai</a><a href="#klaidos">Klaidos</a><a href="#spalvos">Spalvos</a><a href="#sriftai">Šriftai</a><a href="#balsas">Balsas</a><a href="#fotografija">Fotografija</a><a href="#elementai">Elementai</a><a href="#pritaikymas">Pritaikymas</a><a href="#failai">Failai</a>
+    </nav>
+  </div>
+</header>
+
+<!-- COVER -->
+<section class="dark" id="virselis" style="padding:0">
+  <div class="wrap cover">
+    <div>
+      <div class="m"><svg class="wm" viewBox="0 0 355.2 101" role="img" aria-label="vėl Laura"><use href="#wm"/></svg></div>
+      <h1>Prekės ženklo knyga</h1>
+      <p class="lead">Kaip atrodo, kalba ir jaučiasi „vėl Laura“. Viena vieta logotipui, spalvoms, šriftams, balsui ir vaizdams, kad kiekvienas įrašas, plakatas ir svetainė būtų atpažįstamai Lauros.</p>
+      <div class="meta"><span><b>Versija</b>1.0</span><span><b>Data</b>2026 m. gruodis</span><span><b>Statusas</b>Pasiūlymas tvirtinimui</span></div>
+    </div>
+    <div class="big m"><svg viewBox="0 0 78 88" role="img" aria-label="vėl Laura ženklas"><use href="#mk"/></svg></div>
+  </div>
+</section>
+
+<!-- IDEA -->
+<section id="ideja">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">01</span><h2>Idėja</h2></div>
+      <div>
+        <p class="lead">„Vėl“ – tai sugrįžimas. Ne tapimas kažkuo kitu, o grįžimas pas save: be kaukių, be vaidmenų, be melo sau. Laura vis iš naujo tyrinėja, suklumpa, atsistoja ir vėl atranda. Ženklas pasakoja būtent tai – ratą, kuris grįžta į pradžią ir kiekvieną kartą išaugina kažką naujo.</p>
+        <span class="note">Simbolių reikšmės – dizaino pasiūlymas, paremtas Lauros kontekstu. Tvirtina Laura.</span>
+      </div>
+    </div>
+    <div class="symbols">
+      <div class="sym m">
+        <svg viewBox="11 2 78 88" aria-hidden="true"><path d="M68.31 20.70 L69.14 20.88 L69.87 21.23 L70.58 21.62 L71.27 22.04 L71.95 22.48 L72.62 22.95 L73.28 23.43 L73.92 23.93 L74.55 24.45 L75.16 24.98 L75.77 25.53 L76.36 26.10 L76.94 26.68 L77.50 27.28 L78.05 27.89 L78.58 28.51 L79.10 29.15 L79.60 29.81 L80.09 30.47 L80.56 31.15 L81.02 31.84 L81.46 32.54 L81.89 33.25 L82.29 33.97 L82.68 34.70 L83.05 35.44 L83.41 36.20 L83.75 36.96 L84.07 37.72 L84.37 38.50 L84.65 39.29 L84.91 40.08 L85.16 40.87 L85.39 41.68 L85.59 42.49 L85.78 43.30 L85.95 44.12 L86.10 44.95 L86.23 45.78 L86.34 46.61 L86.43 47.44 L86.50 48.28 L86.55 49.12 L86.58 49.96 L86.59 50.80 L86.58 51.64 L86.55 52.48 L86.51 53.32 L86.44 54.16 L86.35 55.00 L86.24 55.84 L86.11 56.67 L85.96 57.50 L85.79 58.33 L85.60 59.15 L85.40 59.97 L85.17 60.79 L84.92 61.59 L84.66 62.40 L84.37 63.19 L84.07 63.98 L83.75 64.77 L83.41 65.54 L83.05 66.31 L82.67 67.07 L82.28 67.82 L81.86 68.56 L81.43 69.29 L80.98 70.01 L80.52 70.72 L80.04 71.41 L79.54 72.10 L79.03 72.77 L78.50 73.44 L77.95 74.09 L77.39 74.72 L76.82 75.35 L76.23 75.95 L75.62 76.55 L75.01 77.13 L74.38 77.70 L73.73 78.25 L73.07 78.78 L72.40 79.30 L71.72 79.81 L71.03 80.29 L70.33 80.77 L69.61 81.22 L68.88 81.66 L68.15 82.08 L67.40 82.48 L66.65 82.87 L65.89 83.23 L65.12 83.58 L64.34 83.91 L63.55 84.22 L62.76 84.52 L61.96 84.79 L61.15 85.05 L60.34 85.29 L59.52 85.50 L58.70 85.70 L57.88 85.88 L57.05 86.04 L56.22 86.18 L55.38 86.30 L54.55 86.40 L53.71 86.49 L52.87 86.55 L52.02 86.59 L51.18 86.61 L50.34 86.62 L49.50 86.60 L48.66 86.57 L47.82 86.51 L46.98 86.44 L46.15 86.34 L45.32 86.23 L44.49 86.10 L43.66 85.95 L42.84 85.77 L42.02 85.59 L41.21 85.38 L40.41 85.15 L39.61 84.90 L38.81 84.64 L38.02 84.36 L37.24 84.06 L36.47 83.74 L35.70 83.41 L34.95 83.05 L34.20 82.68 L33.46 82.30 L32.73 81.90 L32.01 81.48 L31.30 81.04 L30.60 80.59 L29.91 80.12 L29.24 79.64 L28.57 79.14 L27.92 78.62 L27.27 78.10 L26.65 77.55 L26.03 77.00 L25.43 76.43 L24.84 75.85 L24.26 75.25 L23.70 74.64 L23.15 74.02 L22.62 73.38 L22.10 72.74 L21.60 72.08 L21.11 71.42 L20.64 70.74 L20.18 70.05 L19.74 69.35 L19.32 68.64 L18.91 67.93 L18.52 67.20 L18.15 66.46 L17.79 65.72 L17.45 64.97 L17.12 64.22 L16.82 63.45 L16.53 62.68 L16.26 61.90 L16.01 61.12 L15.77 60.33 L15.56 59.54 L15.36 58.74 L15.18 57.94 L15.02 57.14 L14.87 56.33 L14.75 55.52 L14.64 54.71 L14.55 53.89 L14.48 53.08 L14.43 52.26 L14.40 51.44 L14.39 50.62 L14.39 49.80 L14.42 48.99 L14.46 48.17 L14.52 47.35 L14.60 46.54 L14.69 45.73 L14.81 44.92 L14.94 44.11 L15.10 43.31 L15.27 42.51 L15.46 41.72 L15.66 40.93 L15.89 40.14 L16.13 39.36 L16.39 38.59 L16.67 37.82 L16.96 37.06 L17.28 36.31 L17.61 35.57 L17.95 34.83 L18.32 34.10 L18.69 33.38 L19.09 32.67 L19.50 31.96 L19.93 31.27 L20.37 30.59 L20.83 29.92 L21.31 29.26 L21.80 28.61 L22.30 27.97 L22.82 27.34 L23.35 26.73 L23.90 26.13 L24.46 25.54 L25.04 24.96 L25.62 24.40 L26.22 23.86 L26.84 23.32 L27.46 22.80 L28.10 22.30 L28.75 21.81 L29.41 21.34 L30.08 20.88 L30.76 20.44 L31.45 20.02 L32.15 19.61 L32.86 19.22 L33.58 18.85 L34.31 18.50 L35.04 18.16 L35.79 17.85 L36.54 17.55 L37.30 17.27 L38.06 17.02 L38.83 16.78 L39.61 16.57 L40.39 16.39 L41.18 16.23 L41.98 16.12 L42.82 16.21 L43.05 17.28 L42.36 17.73 L41.65 18.03 L40.95 18.32 L40.24 18.61 L39.55 18.91 L38.86 19.22 L38.17 19.54 L37.50 19.87 L36.83 20.22 L36.17 20.57 L35.52 20.94 L34.88 21.32 L34.25 21.72 L33.62 22.13 L33.01 22.55 L32.41 22.98 L31.81 23.42 L31.23 23.88 L30.66 24.35 L30.10 24.83 L29.55 25.32 L29.01 25.82 L28.48 26.34 L27.97 26.86 L27.47 27.40 L26.98 27.95 L26.50 28.50 L26.03 29.07 L25.58 29.64 L25.14 30.23 L24.72 30.82 L24.31 31.43 L23.91 32.04 L23.53 32.65 L23.16 33.28 L22.80 33.92 L22.46 34.56 L22.14 35.20 L21.82 35.86 L21.53 36.52 L21.24 37.19 L20.98 37.86 L20.73 38.54 L20.49 39.22 L20.27 39.91 L20.06 40.60 L19.87 41.29 L19.70 41.99 L19.54 42.70 L19.39 43.40 L19.26 44.11 L19.15 44.82 L19.06 45.53 L18.97 46.25 L18.91 46.96 L18.86 47.68 L18.83 48.39 L18.81 49.11 L18.81 49.83 L18.82 50.54 L18.85 51.26 L18.90 51.97 L18.96 52.69 L19.04 53.40 L19.13 54.11 L19.24 54.82 L19.37 55.52 L19.51 56.22 L19.66 56.92 L19.83 57.61 L20.02 58.31 L20.22 58.99 L20.44 59.67 L20.67 60.35 L20.92 61.02 L21.18 61.68 L21.45 62.34 L21.75 63.00 L22.05 63.64 L22.37 64.28 L22.70 64.91 L23.05 65.54 L23.41 66.15 L23.79 66.76 L24.18 67.36 L24.58 67.95 L24.99 68.54 L25.42 69.11 L25.86 69.67 L26.32 70.23 L26.78 70.77 L27.26 71.30 L27.75 71.82 L28.25 72.34 L28.77 72.84 L29.29 73.32 L29.83 73.80 L30.37 74.27 L30.93 74.72 L31.50 75.16 L32.07 75.59 L32.66 76.00 L33.26 76.40 L33.86 76.79 L34.47 77.16 L35.10 77.52 L35.73 77.87 L36.37 78.20 L37.01 78.52 L37.67 78.82 L38.33 79.11 L38.99 79.39 L39.67 79.65 L40.35 79.89 L41.03 80.12 L41.72 80.33 L42.42 80.53 L43.12 80.71 L43.82 80.87 L44.53 81.02 L45.24 81.15 L45.96 81.27 L46.67 81.37 L47.40 81.46 L48.12 81.52 L48.84 81.58 L49.57 81.61 L50.29 81.63 L51.02 81.63 L51.75 81.61 L52.48 81.58 L53.20 81.53 L53.93 81.47 L54.65 81.39 L55.38 81.29 L56.10 81.17 L56.82 81.04 L57.53 80.89 L58.24 80.73 L58.95 80.55 L59.66 80.35 L60.36 80.13 L61.05 79.90 L61.74 79.66 L62.43 79.39 L63.11 79.12 L63.78 78.82 L64.44 78.51 L65.10 78.19 L65.75 77.84 L66.40 77.49 L67.03 77.12 L67.66 76.73 L68.28 76.33 L68.89 75.92 L69.49 75.49 L70.08 75.05 L70.66 74.59 L71.23 74.12 L71.78 73.63 L72.33 73.14 L72.87 72.63 L73.39 72.11 L73.90 71.57 L74.40 71.03 L74.89 70.47 L75.36 69.90 L75.82 69.32 L76.27 68.73 L76.70 68.12 L77.12 67.51 L77.53 66.89 L77.92 66.26 L78.29 65.62 L78.66 64.97 L79.00 64.31 L79.33 63.65 L79.65 62.97 L79.95 62.29 L80.23 61.60 L80.50 60.91 L80.75 60.21 L80.99 59.50 L81.20 58.79 L81.41 58.07 L81.59 57.35 L81.76 56.63 L81.91 55.90 L82.05 55.16 L82.17 54.43 L82.27 53.69 L82.35 52.94 L82.42 52.20 L82.47 51.46 L82.50 50.71 L82.51 49.96 L82.51 49.21 L82.49 48.47 L82.46 47.72 L82.40 46.98 L82.33 46.23 L82.24 45.49 L82.14 44.75 L82.01 44.01 L81.87 43.27 L81.72 42.54 L81.54 41.81 L81.35 41.09 L81.15 40.37 L80.92 39.65 L80.68 38.94 L80.43 38.24 L80.16 37.54 L79.87 36.85 L79.57 36.16 L79.25 35.48 L78.91 34.81 L78.56 34.14 L78.20 33.49 L77.82 32.84 L77.43 32.20 L77.02 31.57 L76.60 30.95 L76.16 30.33 L75.72 29.73 L75.25 29.13 L74.78 28.55 L74.29 27.97 L73.79 27.41 L73.28 26.86 L72.75 26.31 L72.22 25.78 L71.67 25.26 L71.12 24.74 L70.55 24.24 L69.98 23.74 L69.40 23.25 L68.81 22.76 L68.23 22.27 L67.73 21.63Z" style="fill:var(--ink)"/><path d="M42.41 17.04 C43.96 8.53 50.59 4.01 59.39 7.24 C56.79 14.75 49.56 18.23 42.41 17.04Z" style="fill:var(--sand)"/><circle cx="50" cy="50" r="5.2" style="fill:var(--sand)"/></svg>
+        <h3>Ratas</h3>
+        <p>Ciklas ir sugrįžimas – „vėl ir vėl“. Rankos brūkšnys, ne tobulas kompasu brėžtas apskritimas: gyvas, šiek tiek netolygus, kaip ir pats kelias. Ratas neužsidaro – visada palieka vietos pokyčiui.</p>
+      </div>
+      <div class="sym m">
+        <svg viewBox="11 2 78 88" aria-hidden="true"><path d="M68.31 20.70 L69.14 20.88 L69.87 21.23 L70.58 21.62 L71.27 22.04 L71.95 22.48 L72.62 22.95 L73.28 23.43 L73.92 23.93 L74.55 24.45 L75.16 24.98 L75.77 25.53 L76.36 26.10 L76.94 26.68 L77.50 27.28 L78.05 27.89 L78.58 28.51 L79.10 29.15 L79.60 29.81 L80.09 30.47 L80.56 31.15 L81.02 31.84 L81.46 32.54 L81.89 33.25 L82.29 33.97 L82.68 34.70 L83.05 35.44 L83.41 36.20 L83.75 36.96 L84.07 37.72 L84.37 38.50 L84.65 39.29 L84.91 40.08 L85.16 40.87 L85.39 41.68 L85.59 42.49 L85.78 43.30 L85.95 44.12 L86.10 44.95 L86.23 45.78 L86.34 46.61 L86.43 47.44 L86.50 48.28 L86.55 49.12 L86.58 49.96 L86.59 50.80 L86.58 51.64 L86.55 52.48 L86.51 53.32 L86.44 54.16 L86.35 55.00 L86.24 55.84 L86.11 56.67 L85.96 57.50 L85.79 58.33 L85.60 59.15 L85.40 59.97 L85.17 60.79 L84.92 61.59 L84.66 62.40 L84.37 63.19 L84.07 63.98 L83.75 64.77 L83.41 65.54 L83.05 66.31 L82.67 67.07 L82.28 67.82 L81.86 68.56 L81.43 69.29 L80.98 70.01 L80.52 70.72 L80.04 71.41 L79.54 72.10 L79.03 72.77 L78.50 73.44 L77.95 74.09 L77.39 74.72 L76.82 75.35 L76.23 75.95 L75.62 76.55 L75.01 77.13 L74.38 77.70 L73.73 78.25 L73.07 78.78 L72.40 79.30 L71.72 79.81 L71.03 80.29 L70.33 80.77 L69.61 81.22 L68.88 81.66 L68.15 82.08 L67.40 82.48 L66.65 82.87 L65.89 83.23 L65.12 83.58 L64.34 83.91 L63.55 84.22 L62.76 84.52 L61.96 84.79 L61.15 85.05 L60.34 85.29 L59.52 85.50 L58.70 85.70 L57.88 85.88 L57.05 86.04 L56.22 86.18 L55.38 86.30 L54.55 86.40 L53.71 86.49 L52.87 86.55 L52.02 86.59 L51.18 86.61 L50.34 86.62 L49.50 86.60 L48.66 86.57 L47.82 86.51 L46.98 86.44 L46.15 86.34 L45.32 86.23 L44.49 86.10 L43.66 85.95 L42.84 85.77 L42.02 85.59 L41.21 85.38 L40.41 85.15 L39.61 84.90 L38.81 84.64 L38.02 84.36 L37.24 84.06 L36.47 83.74 L35.70 83.41 L34.95 83.05 L34.20 82.68 L33.46 82.30 L32.73 81.90 L32.01 81.48 L31.30 81.04 L30.60 80.59 L29.91 80.12 L29.24 79.64 L28.57 79.14 L27.92 78.62 L27.27 78.10 L26.65 77.55 L26.03 77.00 L25.43 76.43 L24.84 75.85 L24.26 75.25 L23.70 74.64 L23.15 74.02 L22.62 73.38 L22.10 72.74 L21.60 72.08 L21.11 71.42 L20.64 70.74 L20.18 70.05 L19.74 69.35 L19.32 68.64 L18.91 67.93 L18.52 67.20 L18.15 66.46 L17.79 65.72 L17.45 64.97 L17.12 64.22 L16.82 63.45 L16.53 62.68 L16.26 61.90 L16.01 61.12 L15.77 60.33 L15.56 59.54 L15.36 58.74 L15.18 57.94 L15.02 57.14 L14.87 56.33 L14.75 55.52 L14.64 54.71 L14.55 53.89 L14.48 53.08 L14.43 52.26 L14.40 51.44 L14.39 50.62 L14.39 49.80 L14.42 48.99 L14.46 48.17 L14.52 47.35 L14.60 46.54 L14.69 45.73 L14.81 44.92 L14.94 44.11 L15.10 43.31 L15.27 42.51 L15.46 41.72 L15.66 40.93 L15.89 40.14 L16.13 39.36 L16.39 38.59 L16.67 37.82 L16.96 37.06 L17.28 36.31 L17.61 35.57 L17.95 34.83 L18.32 34.10 L18.69 33.38 L19.09 32.67 L19.50 31.96 L19.93 31.27 L20.37 30.59 L20.83 29.92 L21.31 29.26 L21.80 28.61 L22.30 27.97 L22.82 27.34 L23.35 26.73 L23.90 26.13 L24.46 25.54 L25.04 24.96 L25.62 24.40 L26.22 23.86 L26.84 23.32 L27.46 22.80 L28.10 22.30 L28.75 21.81 L29.41 21.34 L30.08 20.88 L30.76 20.44 L31.45 20.02 L32.15 19.61 L32.86 19.22 L33.58 18.85 L34.31 18.50 L35.04 18.16 L35.79 17.85 L36.54 17.55 L37.30 17.27 L38.06 17.02 L38.83 16.78 L39.61 16.57 L40.39 16.39 L41.18 16.23 L41.98 16.12 L42.82 16.21 L43.05 17.28 L42.36 17.73 L41.65 18.03 L40.95 18.32 L40.24 18.61 L39.55 18.91 L38.86 19.22 L38.17 19.54 L37.50 19.87 L36.83 20.22 L36.17 20.57 L35.52 20.94 L34.88 21.32 L34.25 21.72 L33.62 22.13 L33.01 22.55 L32.41 22.98 L31.81 23.42 L31.23 23.88 L30.66 24.35 L30.10 24.83 L29.55 25.32 L29.01 25.82 L28.48 26.34 L27.97 26.86 L27.47 27.40 L26.98 27.95 L26.50 28.50 L26.03 29.07 L25.58 29.64 L25.14 30.23 L24.72 30.82 L24.31 31.43 L23.91 32.04 L23.53 32.65 L23.16 33.28 L22.80 33.92 L22.46 34.56 L22.14 35.20 L21.82 35.86 L21.53 36.52 L21.24 37.19 L20.98 37.86 L20.73 38.54 L20.49 39.22 L20.27 39.91 L20.06 40.60 L19.87 41.29 L19.70 41.99 L19.54 42.70 L19.39 43.40 L19.26 44.11 L19.15 44.82 L19.06 45.53 L18.97 46.25 L18.91 46.96 L18.86 47.68 L18.83 48.39 L18.81 49.11 L18.81 49.83 L18.82 50.54 L18.85 51.26 L18.90 51.97 L18.96 52.69 L19.04 53.40 L19.13 54.11 L19.24 54.82 L19.37 55.52 L19.51 56.22 L19.66 56.92 L19.83 57.61 L20.02 58.31 L20.22 58.99 L20.44 59.67 L20.67 60.35 L20.92 61.02 L21.18 61.68 L21.45 62.34 L21.75 63.00 L22.05 63.64 L22.37 64.28 L22.70 64.91 L23.05 65.54 L23.41 66.15 L23.79 66.76 L24.18 67.36 L24.58 67.95 L24.99 68.54 L25.42 69.11 L25.86 69.67 L26.32 70.23 L26.78 70.77 L27.26 71.30 L27.75 71.82 L28.25 72.34 L28.77 72.84 L29.29 73.32 L29.83 73.80 L30.37 74.27 L30.93 74.72 L31.50 75.16 L32.07 75.59 L32.66 76.00 L33.26 76.40 L33.86 76.79 L34.47 77.16 L35.10 77.52 L35.73 77.87 L36.37 78.20 L37.01 78.52 L37.67 78.82 L38.33 79.11 L38.99 79.39 L39.67 79.65 L40.35 79.89 L41.03 80.12 L41.72 80.33 L42.42 80.53 L43.12 80.71 L43.82 80.87 L44.53 81.02 L45.24 81.15 L45.96 81.27 L46.67 81.37 L47.40 81.46 L48.12 81.52 L48.84 81.58 L49.57 81.61 L50.29 81.63 L51.02 81.63 L51.75 81.61 L52.48 81.58 L53.20 81.53 L53.93 81.47 L54.65 81.39 L55.38 81.29 L56.10 81.17 L56.82 81.04 L57.53 80.89 L58.24 80.73 L58.95 80.55 L59.66 80.35 L60.36 80.13 L61.05 79.90 L61.74 79.66 L62.43 79.39 L63.11 79.12 L63.78 78.82 L64.44 78.51 L65.10 78.19 L65.75 77.84 L66.40 77.49 L67.03 77.12 L67.66 76.73 L68.28 76.33 L68.89 75.92 L69.49 75.49 L70.08 75.05 L70.66 74.59 L71.23 74.12 L71.78 73.63 L72.33 73.14 L72.87 72.63 L73.39 72.11 L73.90 71.57 L74.40 71.03 L74.89 70.47 L75.36 69.90 L75.82 69.32 L76.27 68.73 L76.70 68.12 L77.12 67.51 L77.53 66.89 L77.92 66.26 L78.29 65.62 L78.66 64.97 L79.00 64.31 L79.33 63.65 L79.65 62.97 L79.95 62.29 L80.23 61.60 L80.50 60.91 L80.75 60.21 L80.99 59.50 L81.20 58.79 L81.41 58.07 L81.59 57.35 L81.76 56.63 L81.91 55.90 L82.05 55.16 L82.17 54.43 L82.27 53.69 L82.35 52.94 L82.42 52.20 L82.47 51.46 L82.50 50.71 L82.51 49.96 L82.51 49.21 L82.49 48.47 L82.46 47.72 L82.40 46.98 L82.33 46.23 L82.24 45.49 L82.14 44.75 L82.01 44.01 L81.87 43.27 L81.72 42.54 L81.54 41.81 L81.35 41.09 L81.15 40.37 L80.92 39.65 L80.68 38.94 L80.43 38.24 L80.16 37.54 L79.87 36.85 L79.57 36.16 L79.25 35.48 L78.91 34.81 L78.56 34.14 L78.20 33.49 L77.82 32.84 L77.43 32.20 L77.02 31.57 L76.60 30.95 L76.16 30.33 L75.72 29.73 L75.25 29.13 L74.78 28.55 L74.29 27.97 L73.79 27.41 L73.28 26.86 L72.75 26.31 L72.22 25.78 L71.67 25.26 L71.12 24.74 L70.55 24.24 L69.98 23.74 L69.40 23.25 L68.81 22.76 L68.23 22.27 L67.73 21.63Z" style="fill:var(--sand)"/><path d="M42.41 17.04 C43.96 8.53 50.59 4.01 59.39 7.24 C56.79 14.75 49.56 18.23 42.41 17.04Z" style="fill:var(--moss)"/><circle cx="50" cy="50" r="5.2" style="fill:var(--sand)"/></svg>
+        <h3>Lapas</h3>
+        <p>Nauja pradžia, užauganti iš to paties rato. Augalai, vantos, žolynai, gamta. Ir „išdrįsk keisti“ – lapas auga ten, kur ratas lieka atviras.</p>
+      </div>
+      <div class="sym m">
+        <svg viewBox="11 2 78 88" aria-hidden="true"><path d="M68.31 20.70 L69.14 20.88 L69.87 21.23 L70.58 21.62 L71.27 22.04 L71.95 22.48 L72.62 22.95 L73.28 23.43 L73.92 23.93 L74.55 24.45 L75.16 24.98 L75.77 25.53 L76.36 26.10 L76.94 26.68 L77.50 27.28 L78.05 27.89 L78.58 28.51 L79.10 29.15 L79.60 29.81 L80.09 30.47 L80.56 31.15 L81.02 31.84 L81.46 32.54 L81.89 33.25 L82.29 33.97 L82.68 34.70 L83.05 35.44 L83.41 36.20 L83.75 36.96 L84.07 37.72 L84.37 38.50 L84.65 39.29 L84.91 40.08 L85.16 40.87 L85.39 41.68 L85.59 42.49 L85.78 43.30 L85.95 44.12 L86.10 44.95 L86.23 45.78 L86.34 46.61 L86.43 47.44 L86.50 48.28 L86.55 49.12 L86.58 49.96 L86.59 50.80 L86.58 51.64 L86.55 52.48 L86.51 53.32 L86.44 54.16 L86.35 55.00 L86.24 55.84 L86.11 56.67 L85.96 57.50 L85.79 58.33 L85.60 59.15 L85.40 59.97 L85.17 60.79 L84.92 61.59 L84.66 62.40 L84.37 63.19 L84.07 63.98 L83.75 64.77 L83.41 65.54 L83.05 66.31 L82.67 67.07 L82.28 67.82 L81.86 68.56 L81.43 69.29 L80.98 70.01 L80.52 70.72 L80.04 71.41 L79.54 72.10 L79.03 72.77 L78.50 73.44 L77.95 74.09 L77.39 74.72 L76.82 75.35 L76.23 75.95 L75.62 76.55 L75.01 77.13 L74.38 77.70 L73.73 78.25 L73.07 78.78 L72.40 79.30 L71.72 79.81 L71.03 80.29 L70.33 80.77 L69.61 81.22 L68.88 81.66 L68.15 82.08 L67.40 82.48 L66.65 82.87 L65.89 83.23 L65.12 83.58 L64.34 83.91 L63.55 84.22 L62.76 84.52 L61.96 84.79 L61.15 85.05 L60.34 85.29 L59.52 85.50 L58.70 85.70 L57.88 85.88 L57.05 86.04 L56.22 86.18 L55.38 86.30 L54.55 86.40 L53.71 86.49 L52.87 86.55 L52.02 86.59 L51.18 86.61 L50.34 86.62 L49.50 86.60 L48.66 86.57 L47.82 86.51 L46.98 86.44 L46.15 86.34 L45.32 86.23 L44.49 86.10 L43.66 85.95 L42.84 85.77 L42.02 85.59 L41.21 85.38 L40.41 85.15 L39.61 84.90 L38.81 84.64 L38.02 84.36 L37.24 84.06 L36.47 83.74 L35.70 83.41 L34.95 83.05 L34.20 82.68 L33.46 82.30 L32.73 81.90 L32.01 81.48 L31.30 81.04 L30.60 80.59 L29.91 80.12 L29.24 79.64 L28.57 79.14 L27.92 78.62 L27.27 78.10 L26.65 77.55 L26.03 77.00 L25.43 76.43 L24.84 75.85 L24.26 75.25 L23.70 74.64 L23.15 74.02 L22.62 73.38 L22.10 72.74 L21.60 72.08 L21.11 71.42 L20.64 70.74 L20.18 70.05 L19.74 69.35 L19.32 68.64 L18.91 67.93 L18.52 67.20 L18.15 66.46 L17.79 65.72 L17.45 64.97 L17.12 64.22 L16.82 63.45 L16.53 62.68 L16.26 61.90 L16.01 61.12 L15.77 60.33 L15.56 59.54 L15.36 58.74 L15.18 57.94 L15.02 57.14 L14.87 56.33 L14.75 55.52 L14.64 54.71 L14.55 53.89 L14.48 53.08 L14.43 52.26 L14.40 51.44 L14.39 50.62 L14.39 49.80 L14.42 48.99 L14.46 48.17 L14.52 47.35 L14.60 46.54 L14.69 45.73 L14.81 44.92 L14.94 44.11 L15.10 43.31 L15.27 42.51 L15.46 41.72 L15.66 40.93 L15.89 40.14 L16.13 39.36 L16.39 38.59 L16.67 37.82 L16.96 37.06 L17.28 36.31 L17.61 35.57 L17.95 34.83 L18.32 34.10 L18.69 33.38 L19.09 32.67 L19.50 31.96 L19.93 31.27 L20.37 30.59 L20.83 29.92 L21.31 29.26 L21.80 28.61 L22.30 27.97 L22.82 27.34 L23.35 26.73 L23.90 26.13 L24.46 25.54 L25.04 24.96 L25.62 24.40 L26.22 23.86 L26.84 23.32 L27.46 22.80 L28.10 22.30 L28.75 21.81 L29.41 21.34 L30.08 20.88 L30.76 20.44 L31.45 20.02 L32.15 19.61 L32.86 19.22 L33.58 18.85 L34.31 18.50 L35.04 18.16 L35.79 17.85 L36.54 17.55 L37.30 17.27 L38.06 17.02 L38.83 16.78 L39.61 16.57 L40.39 16.39 L41.18 16.23 L41.98 16.12 L42.82 16.21 L43.05 17.28 L42.36 17.73 L41.65 18.03 L40.95 18.32 L40.24 18.61 L39.55 18.91 L38.86 19.22 L38.17 19.54 L37.50 19.87 L36.83 20.22 L36.17 20.57 L35.52 20.94 L34.88 21.32 L34.25 21.72 L33.62 22.13 L33.01 22.55 L32.41 22.98 L31.81 23.42 L31.23 23.88 L30.66 24.35 L30.10 24.83 L29.55 25.32 L29.01 25.82 L28.48 26.34 L27.97 26.86 L27.47 27.40 L26.98 27.95 L26.50 28.50 L26.03 29.07 L25.58 29.64 L25.14 30.23 L24.72 30.82 L24.31 31.43 L23.91 32.04 L23.53 32.65 L23.16 33.28 L22.80 33.92 L22.46 34.56 L22.14 35.20 L21.82 35.86 L21.53 36.52 L21.24 37.19 L20.98 37.86 L20.73 38.54 L20.49 39.22 L20.27 39.91 L20.06 40.60 L19.87 41.29 L19.70 41.99 L19.54 42.70 L19.39 43.40 L19.26 44.11 L19.15 44.82 L19.06 45.53 L18.97 46.25 L18.91 46.96 L18.86 47.68 L18.83 48.39 L18.81 49.11 L18.81 49.83 L18.82 50.54 L18.85 51.26 L18.90 51.97 L18.96 52.69 L19.04 53.40 L19.13 54.11 L19.24 54.82 L19.37 55.52 L19.51 56.22 L19.66 56.92 L19.83 57.61 L20.02 58.31 L20.22 58.99 L20.44 59.67 L20.67 60.35 L20.92 61.02 L21.18 61.68 L21.45 62.34 L21.75 63.00 L22.05 63.64 L22.37 64.28 L22.70 64.91 L23.05 65.54 L23.41 66.15 L23.79 66.76 L24.18 67.36 L24.58 67.95 L24.99 68.54 L25.42 69.11 L25.86 69.67 L26.32 70.23 L26.78 70.77 L27.26 71.30 L27.75 71.82 L28.25 72.34 L28.77 72.84 L29.29 73.32 L29.83 73.80 L30.37 74.27 L30.93 74.72 L31.50 75.16 L32.07 75.59 L32.66 76.00 L33.26 76.40 L33.86 76.79 L34.47 77.16 L35.10 77.52 L35.73 77.87 L36.37 78.20 L37.01 78.52 L37.67 78.82 L38.33 79.11 L38.99 79.39 L39.67 79.65 L40.35 79.89 L41.03 80.12 L41.72 80.33 L42.42 80.53 L43.12 80.71 L43.82 80.87 L44.53 81.02 L45.24 81.15 L45.96 81.27 L46.67 81.37 L47.40 81.46 L48.12 81.52 L48.84 81.58 L49.57 81.61 L50.29 81.63 L51.02 81.63 L51.75 81.61 L52.48 81.58 L53.20 81.53 L53.93 81.47 L54.65 81.39 L55.38 81.29 L56.10 81.17 L56.82 81.04 L57.53 80.89 L58.24 80.73 L58.95 80.55 L59.66 80.35 L60.36 80.13 L61.05 79.90 L61.74 79.66 L62.43 79.39 L63.11 79.12 L63.78 78.82 L64.44 78.51 L65.10 78.19 L65.75 77.84 L66.40 77.49 L67.03 77.12 L67.66 76.73 L68.28 76.33 L68.89 75.92 L69.49 75.49 L70.08 75.05 L70.66 74.59 L71.23 74.12 L71.78 73.63 L72.33 73.14 L72.87 72.63 L73.39 72.11 L73.90 71.57 L74.40 71.03 L74.89 70.47 L75.36 69.90 L75.82 69.32 L76.27 68.73 L76.70 68.12 L77.12 67.51 L77.53 66.89 L77.92 66.26 L78.29 65.62 L78.66 64.97 L79.00 64.31 L79.33 63.65 L79.65 62.97 L79.95 62.29 L80.23 61.60 L80.50 60.91 L80.75 60.21 L80.99 59.50 L81.20 58.79 L81.41 58.07 L81.59 57.35 L81.76 56.63 L81.91 55.90 L82.05 55.16 L82.17 54.43 L82.27 53.69 L82.35 52.94 L82.42 52.20 L82.47 51.46 L82.50 50.71 L82.51 49.96 L82.51 49.21 L82.49 48.47 L82.46 47.72 L82.40 46.98 L82.33 46.23 L82.24 45.49 L82.14 44.75 L82.01 44.01 L81.87 43.27 L81.72 42.54 L81.54 41.81 L81.35 41.09 L81.15 40.37 L80.92 39.65 L80.68 38.94 L80.43 38.24 L80.16 37.54 L79.87 36.85 L79.57 36.16 L79.25 35.48 L78.91 34.81 L78.56 34.14 L78.20 33.49 L77.82 32.84 L77.43 32.20 L77.02 31.57 L76.60 30.95 L76.16 30.33 L75.72 29.73 L75.25 29.13 L74.78 28.55 L74.29 27.97 L73.79 27.41 L73.28 26.86 L72.75 26.31 L72.22 25.78 L71.67 25.26 L71.12 24.74 L70.55 24.24 L69.98 23.74 L69.40 23.25 L68.81 22.76 L68.23 22.27 L67.73 21.63Z" style="fill:var(--sand)"/><path d="M42.41 17.04 C43.96 8.53 50.59 4.01 59.39 7.24 C56.79 14.75 49.56 18.23 42.41 17.04Z" style="fill:var(--sand)"/><circle cx="50" cy="50" r="5.2" style="fill:var(--ember)"/></svg>
+        <h3>Žarija</h3>
+        <p>Branduolys – tikroji tu, kuri lieka po visais vaidmenimis. Pirties ugnis ir šiluma. Tas pats taškas dega ir virš raidės „ė“ žodyje „vėl“.</p>
+      </div>
+    </div>
+    <p class="quote">„Jeigu nori turėti tai, ko niekada neturėjai, turi daryti tai, ko niekada nedarei.“<small>Lauros mintis, kuria remiasi prekės ženklas</small></p>
+  </div>
+</section>
+
+<!-- NAME -->
+<section id="vardas" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">02</span><h2>Vardo rašyba</h2></div>
+      <p class="lead">Vardas visada rašomas taip, kaip ištariamas – ramiai, be šauksmo. „vėl“ – mažąja raide ir su „ė“, „Laura“ – didžiąja. Tekste logotipo nekopijuojame: rašome paprastu šriftu.</p>
+    </div>
+    <div class="name-do">
+      <div class="ok"><h4>Taip</h4><ul><li><i>vėl</i> Laura <small>logotipe</small></li><li>vėl Laura <small>tekste</small></li></ul></div>
+      <div class="no"><h4>Ne</h4><ul><li>Vėl Laura <small>didžioji V</small></li><li>VĖL LAURA <small>vien didžiosios</small></li><li>Vel Laura <small>be „ė“</small></li><li>#VelLaura <small>žymoje – #vėllaura</small></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGO -->
+<section class="dark" id="logotipas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">03</span><h2>Logotipas</h2></div>
+      <p class="lead">Keturios versijos. Pagrindinė – horizontali. Vertikali – kai erdvė kvadratinė ar aukšta. Ženklas atskirai – profilio nuotraukoms, antspaudams, mažiems plotams. Žodinis ženklas – kai ženklas jau matosi šalia.</p>
+    </div>
+    <div class="grid2">
+      <div class="ver m" style="background:var(--linen);--i:var(--ink);--v:var(--linen)"><div class="lock-h"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span class="cap">Pagrindinis · horizontalus</span></div>
+      <div class="ver m" style="background:var(--linen);--i:var(--ink);--v:var(--linen)"><div class="lock-v"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg><span class="tg">TYRINĖJU</span></div><span class="cap">Vertikalus su šūkiu</span></div>
+      <div class="ver m"><svg viewBox="0 0 78 88" style="width:150px"><use href="#mk"/></svg><span class="cap">Ženklas</span></div>
+      <div class="ver m"><svg viewBox="0 0 355.2 101" style="width:min(100%,360px)"><use href="#wm"/></svg><span class="cap">Žodinis ženklas</span></div>
+    </div>
+    <p class="small" style="margin-top:16px">Šūkis „Tyrinėju“ – Lauros žodis apie save. Naudojamas tik vertikalioje versijoje ir neprivalomai.</p>
+  </div>
+</section>
+
+<!-- CONSTRUCTION -->
+<section id="konstrukcija">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">04</span><h2>Konstrukcija ir erdvė</h2></div>
+      <p class="lead">Ženklas paremtas vienu apskritimu. Matavimo vienetas <b>x</b> – žarijos skersmuo. Aplink logotipą visada paliekame bent 2x tuščios erdvės.</p>
+    </div>
+    <div class="cons">
+      <div class="board m">
+        <svg viewBox="-6 -6 112 112" aria-label="Ženklo konstrukcija">
+          <defs><pattern id="gr" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0V5" fill="none" stroke="rgba(28,23,18,.07)" stroke-width=".3"/></pattern></defs>
+          <rect x="-6" y="-6" width="112" height="112" fill="url(#gr)"/>
+          <circle cx="50" cy="50" r="34" fill="none" stroke="#d9823b" stroke-width=".35" stroke-dasharray="1.2 1.2"/>
+          <line x1="50" y1="2" x2="50" y2="98" stroke="#d9823b" stroke-width=".25"/>
+          <line x1="2" y1="50" x2="98" y2="50" stroke="#d9823b" stroke-width=".25"/>
+          <g transform="translate(0 0)"><path d="M68.31 20.70 L69.14 20.88 L69.87 21.23 L70.58 21.62 L71.27 22.04 L71.95 22.48 L72.62 22.95 L73.28 23.43 L73.92 23.93 L74.55 24.45 L75.16 24.98 L75.77 25.53 L76.36 26.10 L76.94 26.68 L77.50 27.28 L78.05 27.89 L78.58 28.51 L79.10 29.15 L79.60 29.81 L80.09 30.47 L80.56 31.15 L81.02 31.84 L81.46 32.54 L81.89 33.25 L82.29 33.97 L82.68 34.70 L83.05 35.44 L83.41 36.20 L83.75 36.96 L84.07 37.72 L84.37 38.50 L84.65 39.29 L84.91 40.08 L85.16 40.87 L85.39 41.68 L85.59 42.49 L85.78 43.30 L85.95 44.12 L86.10 44.95 L86.23 45.78 L86.34 46.61 L86.43 47.44 L86.50 48.28 L86.55 49.12 L86.58 49.96 L86.59 50.80 L86.58 51.64 L86.55 52.48 L86.51 53.32 L86.44 54.16 L86.35 55.00 L86.24 55.84 L86.11 56.67 L85.96 57.50 L85.79 58.33 L85.60 59.15 L85.40 59.97 L85.17 60.79 L84.92 61.59 L84.66 62.40 L84.37 63.19 L84.07 63.98 L83.75 64.77 L83.41 65.54 L83.05 66.31 L82.67 67.07 L82.28 67.82 L81.86 68.56 L81.43 69.29 L80.98 70.01 L80.52 70.72 L80.04 71.41 L79.54 72.10 L79.03 72.77 L78.50 73.44 L77.95 74.09 L77.39 74.72 L76.82 75.35 L76.23 75.95 L75.62 76.55 L75.01 77.13 L74.38 77.70 L73.73 78.25 L73.07 78.78 L72.40 79.30 L71.72 79.81 L71.03 80.29 L70.33 80.77 L69.61 81.22 L68.88 81.66 L68.15 82.08 L67.40 82.48 L66.65 82.87 L65.89 83.23 L65.12 83.58 L64.34 83.91 L63.55 84.22 L62.76 84.52 L61.96 84.79 L61.15 85.05 L60.34 85.29 L59.52 85.50 L58.70 85.70 L57.88 85.88 L57.05 86.04 L56.22 86.18 L55.38 86.30 L54.55 86.40 L53.71 86.49 L52.87 86.55 L52.02 86.59 L51.18 86.61 L50.34 86.62 L49.50 86.60 L48.66 86.57 L47.82 86.51 L46.98 86.44 L46.15 86.34 L45.32 86.23 L44.49 86.10 L43.66 85.95 L42.84 85.77 L42.02 85.59 L41.21 85.38 L40.41 85.15 L39.61 84.90 L38.81 84.64 L38.02 84.36 L37.24 84.06 L36.47 83.74 L35.70 83.41 L34.95 83.05 L34.20 82.68 L33.46 82.30 L32.73 81.90 L32.01 81.48 L31.30 81.04 L30.60 80.59 L29.91 80.12 L29.24 79.64 L28.57 79.14 L27.92 78.62 L27.27 78.10 L26.65 77.55 L26.03 77.00 L25.43 76.43 L24.84 75.85 L24.26 75.25 L23.70 74.64 L23.15 74.02 L22.62 73.38 L22.10 72.74 L21.60 72.08 L21.11 71.42 L20.64 70.74 L20.18 70.05 L19.74 69.35 L19.32 68.64 L18.91 67.93 L18.52 67.20 L18.15 66.46 L17.79 65.72 L17.45 64.97 L17.12 64.22 L16.82 63.45 L16.53 62.68 L16.26 61.90 L16.01 61.12 L15.77 60.33 L15.56 59.54 L15.36 58.74 L15.18 57.94 L15.02 57.14 L14.87 56.33 L14.75 55.52 L14.64 54.71 L14.55 53.89 L14.48 53.08 L14.43 52.26 L14.40 51.44 L14.39 50.62 L14.39 49.80 L14.42 48.99 L14.46 48.17 L14.52 47.35 L14.60 46.54 L14.69 45.73 L14.81 44.92 L14.94 44.11 L15.10 43.31 L15.27 42.51 L15.46 41.72 L15.66 40.93 L15.89 40.14 L16.13 39.36 L16.39 38.59 L16.67 37.82 L16.96 37.06 L17.28 36.31 L17.61 35.57 L17.95 34.83 L18.32 34.10 L18.69 33.38 L19.09 32.67 L19.50 31.96 L19.93 31.27 L20.37 30.59 L20.83 29.92 L21.31 29.26 L21.80 28.61 L22.30 27.97 L22.82 27.34 L23.35 26.73 L23.90 26.13 L24.46 25.54 L25.04 24.96 L25.62 24.40 L26.22 23.86 L26.84 23.32 L27.46 22.80 L28.10 22.30 L28.75 21.81 L29.41 21.34 L30.08 20.88 L30.76 20.44 L31.45 20.02 L32.15 19.61 L32.86 19.22 L33.58 18.85 L34.31 18.50 L35.04 18.16 L35.79 17.85 L36.54 17.55 L37.30 17.27 L38.06 17.02 L38.83 16.78 L39.61 16.57 L40.39 16.39 L41.18 16.23 L41.98 16.12 L42.82 16.21 L43.05 17.28 L42.36 17.73 L41.65 18.03 L40.95 18.32 L40.24 18.61 L39.55 18.91 L38.86 19.22 L38.17 19.54 L37.50 19.87 L36.83 20.22 L36.17 20.57 L35.52 20.94 L34.88 21.32 L34.25 21.72 L33.62 22.13 L33.01 22.55 L32.41 22.98 L31.81 23.42 L31.23 23.88 L30.66 24.35 L30.10 24.83 L29.55 25.32 L29.01 25.82 L28.48 26.34 L27.97 26.86 L27.47 27.40 L26.98 27.95 L26.50 28.50 L26.03 29.07 L25.58 29.64 L25.14 30.23 L24.72 30.82 L24.31 31.43 L23.91 32.04 L23.53 32.65 L23.16 33.28 L22.80 33.92 L22.46 34.56 L22.14 35.20 L21.82 35.86 L21.53 36.52 L21.24 37.19 L20.98 37.86 L20.73 38.54 L20.49 39.22 L20.27 39.91 L20.06 40.60 L19.87 41.29 L19.70 41.99 L19.54 42.70 L19.39 43.40 L19.26 44.11 L19.15 44.82 L19.06 45.53 L18.97 46.25 L18.91 46.96 L18.86 47.68 L18.83 48.39 L18.81 49.11 L18.81 49.83 L18.82 50.54 L18.85 51.26 L18.90 51.97 L18.96 52.69 L19.04 53.40 L19.13 54.11 L19.24 54.82 L19.37 55.52 L19.51 56.22 L19.66 56.92 L19.83 57.61 L20.02 58.31 L20.22 58.99 L20.44 59.67 L20.67 60.35 L20.92 61.02 L21.18 61.68 L21.45 62.34 L21.75 63.00 L22.05 63.64 L22.37 64.28 L22.70 64.91 L23.05 65.54 L23.41 66.15 L23.79 66.76 L24.18 67.36 L24.58 67.95 L24.99 68.54 L25.42 69.11 L25.86 69.67 L26.32 70.23 L26.78 70.77 L27.26 71.30 L27.75 71.82 L28.25 72.34 L28.77 72.84 L29.29 73.32 L29.83 73.80 L30.37 74.27 L30.93 74.72 L31.50 75.16 L32.07 75.59 L32.66 76.00 L33.26 76.40 L33.86 76.79 L34.47 77.16 L35.10 77.52 L35.73 77.87 L36.37 78.20 L37.01 78.52 L37.67 78.82 L38.33 79.11 L38.99 79.39 L39.67 79.65 L40.35 79.89 L41.03 80.12 L41.72 80.33 L42.42 80.53 L43.12 80.71 L43.82 80.87 L44.53 81.02 L45.24 81.15 L45.96 81.27 L46.67 81.37 L47.40 81.46 L48.12 81.52 L48.84 81.58 L49.57 81.61 L50.29 81.63 L51.02 81.63 L51.75 81.61 L52.48 81.58 L53.20 81.53 L53.93 81.47 L54.65 81.39 L55.38 81.29 L56.10 81.17 L56.82 81.04 L57.53 80.89 L58.24 80.73 L58.95 80.55 L59.66 80.35 L60.36 80.13 L61.05 79.90 L61.74 79.66 L62.43 79.39 L63.11 79.12 L63.78 78.82 L64.44 78.51 L65.10 78.19 L65.75 77.84 L66.40 77.49 L67.03 77.12 L67.66 76.73 L68.28 76.33 L68.89 75.92 L69.49 75.49 L70.08 75.05 L70.66 74.59 L71.23 74.12 L71.78 73.63 L72.33 73.14 L72.87 72.63 L73.39 72.11 L73.90 71.57 L74.40 71.03 L74.89 70.47 L75.36 69.90 L75.82 69.32 L76.27 68.73 L76.70 68.12 L77.12 67.51 L77.53 66.89 L77.92 66.26 L78.29 65.62 L78.66 64.97 L79.00 64.31 L79.33 63.65 L79.65 62.97 L79.95 62.29 L80.23 61.60 L80.50 60.91 L80.75 60.21 L80.99 59.50 L81.20 58.79 L81.41 58.07 L81.59 57.35 L81.76 56.63 L81.91 55.90 L82.05 55.16 L82.17 54.43 L82.27 53.69 L82.35 52.94 L82.42 52.20 L82.47 51.46 L82.50 50.71 L82.51 49.96 L82.51 49.21 L82.49 48.47 L82.46 47.72 L82.40 46.98 L82.33 46.23 L82.24 45.49 L82.14 44.75 L82.01 44.01 L81.87 43.27 L81.72 42.54 L81.54 41.81 L81.35 41.09 L81.15 40.37 L80.92 39.65 L80.68 38.94 L80.43 38.24 L80.16 37.54 L79.87 36.85 L79.57 36.16 L79.25 35.48 L78.91 34.81 L78.56 34.14 L78.20 33.49 L77.82 32.84 L77.43 32.20 L77.02 31.57 L76.60 30.95 L76.16 30.33 L75.72 29.73 L75.25 29.13 L74.78 28.55 L74.29 27.97 L73.79 27.41 L73.28 26.86 L72.75 26.31 L72.22 25.78 L71.67 25.26 L71.12 24.74 L70.55 24.24 L69.98 23.74 L69.40 23.25 L68.81 22.76 L68.23 22.27 L67.73 21.63Z" fill="#1c1712" opacity=".88"/><path d="M42.41 17.04 C43.96 8.53 50.59 4.01 59.39 7.24 C56.79 14.75 49.56 18.23 42.41 17.04Z" fill="#1c1712" opacity=".88"/><circle cx="50" cy="50" r="5.2" fill="#d9823b"/></g>
+          <line x1="44.8" y1="60" x2="55.2" y2="60" stroke="#1c1712" stroke-width=".35"/><text x="50" y="64.5" text-anchor="middle" font-size="3.4" font-family="Inter,Arial" fill="#1c1712">x</text>
+          <text x="86" y="44" font-size="3.2" font-family="Inter,Arial" fill="#a5623a">r = 6,5x</text>
+          <text x="58" y="12" font-size="3.2" font-family="Inter,Arial" fill="#a5623a">atviras tarpas ≈ 36°</text>
+        </svg>
+      </div>
+      <div class="specs">
+        <div class="spec"><b>Apsaugos erdvė – 2x</b><p>Jokio teksto, kraštų ar kitų logotipų arčiau nei dviejų žarijų skersmenų.</p></div>
+        <div class="spec"><b>Mažiausias dydis</b><p>Ženklas – 24 px ekrane / 8 mm spaudoje. Horizontalus logotipas – 120 px / 30 mm. Mažiau – lapas ir žarija nebeįskaitomi.</p>
+          <div class="minis m"><div><svg viewBox="0 0 78 88" style="height:24px;width:auto"><use href="#mk"/></svg><span class="small">24 px</span></div><div><div class="lock-h" style="width:120px"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span class="small">120 px</span></div></div>
+        </div>
+        <div class="spec"><b>Proporcijos</b><p>Ratas – 6,5x spindulio, brūkšnys plonėja galuose kaip teptuko. Lapas visada auga iš rato galo į atvirą tarpą.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BACKGROUNDS -->
+<section id="fonai" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">05</span><h2>Ant kokių fonų</h2></div>
+      <p class="lead">Žarija lieka oranžinė visur, kur ji matosi. Ant žarijos spalvos fono ji tampa lino spalva. Vienspalvė versija – tik kai spauda ar medžiaga neleidžia spalvų (graviravimas, antspaudas, siuvinėjimas).</p>
+    </div>
+    <div class="bgs">
+      <div class="bg m" style="background:var(--linen);border:1px solid var(--line);--i:var(--ink);--v:var(--linen)"><div class="lock-h"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span class="cap">Linas</span></div>
+      <div class="bg m" style="background:var(--night);color:var(--linen);--i:var(--linen);--v:var(--night)"><div class="lock-h"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span class="cap">Naktis</span></div>
+      <div class="bg m" style="background:var(--ember);--i:var(--night);--a:var(--linen);--v:var(--ember)"><div class="lock-h"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span class="cap">Žarija</span></div>
+      <div class="bg m" style="background:var(--moss);color:var(--linen);--i:var(--linen);--v:var(--moss)"><div class="lock-h"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span class="cap">Samanos</span></div>
+      <div class="bg m" style="background:#fff;border:1px solid var(--line);--i:var(--ink);--a:var(--ink);--v:#fff"><div class="lock-h"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span class="cap">Vienspalvis tamsus</span></div>
+      <div class="bg m" style="background:#2a2119;color:var(--linen);--i:var(--linen);--a:var(--linen);--v:#2a2119"><div class="lock-h"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span class="cap">Vienspalvis šviesus</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MISUSE -->
+<section id="klaidos" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">06</span><h2>Ko nedaryti</h2></div>
+      <p class="lead">Logotipas – kaip parašas. Jo nekeičiame, nepuošiame ir nedėliojame iš naujo.</p>
+    </div>
+    <div class="mis m">
+      <div class="mi"><div class="st"><div class="lock-h" style="transform:scaleX(1.45)"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div></div><p>Netempti ir nespausti.</p></div>
+      <div class="mi"><div class="st"><div class="lock-h" style="transform:rotate(-14deg)"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div></div><p>Nepasukti.</p></div>
+      <div class="mi"><div class="st"><div class="lock-h" style="--i:#7b4fd6;--a:#28b4c8"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div></div><p>Nekeisti spalvų į ne prekės ženklo.</p></div>
+      <div class="mi"><div class="st"><div class="lock-h" style="filter:drop-shadow(4px 6px 4px rgba(0,0,0,.45))"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div></div><p>Be šešėlių, blizgesio ir efektų.</p></div>
+      <div class="mi"><div class="st"><div class="lock-h" style="flex-direction:row-reverse"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div></div><p>Nekeisti dalių vietomis.</p></div>
+      <div class="mi"><div class="st" style="background:url(assets/laura.jpg) 50% 30%/cover"><div class="lock-h" style="--i:#6b5d4f"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div></div><p>Nedėti ant margo fono be kontrasto.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COLOUR -->
+<section class="dark" id="spalvos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">07</span><h2>Spalvos</h2></div>
+      <p class="lead">Spalvos paimtos iš pirties ir miško: nakties tamsa, natūralus linas, žarijos šviesa. Papildomos – samanos, molis, viržiai, medus, smėlis. Žarijos spalva naudojama taupiai – kaip ugnelė, ne kaip gaisras.</p>
+    </div>
+    <div class="pal" id="pal"></div>
+    <div class="sup" id="sup"></div>
+    <div class="prop" aria-label="Spalvų proporcija">
+      <div style="flex:50;background:var(--linen);color:var(--ink)">Linas 50%</div>
+      <div style="flex:30;background:#2a2119;color:var(--linen)">Naktis 30%</div>
+      <div style="flex:10;background:var(--moss);color:var(--linen)">Papildomos 10%</div>
+      <div style="flex:10;background:var(--ember);color:var(--night)">Žarija 10%</div>
+    </div>
+    <p class="lbl" style="margin-top:34px;color:#a89a87">Patikrintos teksto ir fono poros</p>
+    <div class="pairs" id="pairs"></div>
+    <p class="small" style="margin-top:14px">CMYK reikšmės apytikslės – prieš spaudą patikrinkite su spaustuve pagal jų popierių.</p>
+  </div>
+</section>
+
+<!-- TYPE -->
+<section id="sriftai">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">08</span><h2>Šriftai</h2></div>
+      <p class="lead">Dvi šeimos, abi nemokamos (Google Fonts) ir su visomis lietuviškomis raidėmis. Cormorant Garamond – antraštėms ir citatoms, su kursyvu jausmui. Inter – tekstui, mygtukams ir smulkiai informacijai.</p>
+    </div>
+    <div class="type">
+      <div class="face"><p class="lbl">Antraštės ir citatos</p><h3 style="font-size:34px">Cormorant Garamond</h3><p class="aa" style="font-family:var(--serif);font-weight:500">Ąą <i>Ėė</i></p><p class="set" style="font-family:var(--serif)">AĄBCČDEĘĖFGHIĮYJKLMNOPRSŠTUŲŪVZŽ<br><i>aąbcčdeęėfghiįyjklmnoprsštuųūvzž</i><br>0123456789 „“ – !?</p><p class="small" style="margin-top:14px">Medium 500 · SemiBold 600 · Italic 500</p></div>
+      <div class="face"><p class="lbl">Tekstas</p><h3 style="font-size:34px;font-family:var(--sans);font-weight:600;letter-spacing:-.01em">Inter</h3><p class="aa" style="font-family:var(--sans);font-weight:500;letter-spacing:-.04em">Ąą Ėė</p><p class="set" style="font-family:var(--sans);font-size:17px">AĄBCČDEĘĖFGHIĮYJKLMNOPRSŠTUŲŪVZŽ<br>aąbcčdeęėfghiįyjklmnoprsštuųūvzž<br>0123456789 „“ – !?</p><p class="small" style="margin-top:14px">Regular 400 · Medium 500 · SemiBold 600</p></div>
+    </div>
+    <div class="scale">
+      <div class="row"><span class="k">Antraštė 1 · Cormorant 500 · 64–96 px</span><span style="font-family:var(--serif);font-size:clamp(40px,5vw,72px);line-height:1">Apsinuogink prieš save</span></div>
+      <div class="row"><span class="k">Akcentas · Cormorant Italic 500</span><span style="font-family:var(--serif);font-style:italic;font-size:clamp(28px,3vw,42px);line-height:1.1;color:var(--clay)">Vien suprasti neužtenka. Reikia išjausti.</span></div>
+      <div class="row"><span class="k">Antraštė 2 · Cormorant 600 · 28–36 px</span><span style="font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.1">Keturios savaitės. Keturi susitikimai.</span></div>
+      <div class="row"><span class="k">Tekstas · Inter 400 · 16–18 px</span><span style="font-size:17px;color:var(--ink2);max-width:640px">Tai nėra vien pirties programa ar dar vienas saviugdos kursas. Pagrindas – tavo santykis su savimi.</span></div>
+      <div class="row"><span class="k">Smulkus · Inter 500 · 12–13 px</span><span style="font-size:13px;font-weight:500;color:var(--muted)">Sausio 9 · 16 · 23 · 30 · Arminų I k., prie Alytaus</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE -->
+<section id="balsas" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">09</span><h2>Balsas</h2></div>
+      <p class="lead">Laura kalba taip, kaip kalbasi su drauge prie arbatos po pirties: atvirai, šiltai ir tiesiai. Dalinasi tuo, ką patyrė savo oda – ne tuo, ką „reikia“ sakyti.</p>
+    </div>
+    <div class="traits">
+      <div class="trait"><b>Gyvas</b><p>Kartais šnekamasis, neperdėtai nugludintas.</p></div>
+      <div class="trait"><b>Žemiškas</b><p>Konkretu, kūniška, iš kasdienybės.</p></div>
+      <div class="trait"><b>Jautrus</b><p>Švelnumas moteriai, atjauta jos patirtims.</p></div>
+      <div class="trait"><b>Atviras</b><p>Pripažįsta šešėlius, klaidas, netobulumą.</p></div>
+      <div class="trait"><b>Tiesus</b><p>Drąsa pasakyti tiesą – be gėdinimo.</p></div>
+    </div>
+    <div class="saynot">
+      <div class="card ok"><h4>Sakome</h4><ul><li>„Dalinuosi tuo, ką pati patyriau.“</li><li>„Nereikia kalbėti, kai norisi tylėti.“</li><li>„Kiekvienos tempas bus skirtingas.“</li><li>„Aš tavęs netaisysiu.“</li></ul></div>
+      <div class="card no"><h4>Nesakome</h4><ul><li>„Išgydysiu tavo traumas.“</li><li>„Garantuotas rezultatas per 4 savaites.“</li><li>„Atrask savo dieviškąją moteriškąją energiją.“</li><li>„Psichologė, terapeutė“ – Laura ja nėra.</li></ul></div>
+    </div>
+    <p class="lbl" style="margin-top:40px">Pasikartojančios mintys</p>
+    <div class="phr"><span>Be kaukių. Be vaidmenų. Be melo sau.</span><span>Pažink. Priimk. Išdrįsk keisti.</span><span>Vien suprasti neužtenka. Reikia išjausti.</span><span>Kūnas dažnai pasako tai, ko protas dar nemoka įvardyti.</span><span>Tyrinėju.</span></div>
+  </div>
+</section>
+
+<!-- PHOTO -->
+<section class="dark" id="fotografija">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">10</span><h2>Fotografija</h2></div>
+      <p class="lead">Laura – laisva, žemiška, patyrusi moteris gamtoje, pirtyje, tarp augalų. Šilta šviesa, garas, žvakės, linas ir vilna. Tikras veidas, rami laikysena. Ne kostiumas ir ne guru.</p>
+    </div>
+    <div class="photo">
+      <div class="ph"><img src="assets/laura.jpg" alt="Laura miško pirties aplinkoje su žolynų vainiku"><img class="bw" src="assets/laura.jpg" alt=""><span class="split"></span><div class="tags"><span>Nespalvota – „kaukė“</span><span>Spalvota – tikroji</span></div></div>
+      <div>
+        <div class="dodo">
+          <div class="card ok"><h4>Taip</h4><ul><li>Natūrali, šilta šviesa: ugnis, žvakės, rytas</li><li>Miško, medžio, žemės tekstūros</li><li>Vantos, džiovinti žolynai, gėlės</li><li>Linas, vilna, rankų darbo detalės</li><li>Tikras veidas, ramus žvilgsnis</li><li>Nespalvota + spalvota kaip „kaukės“ motyvas</li></ul></div>
+          <div class="card no"><h4>Ne</h4><ul><li>Blizgu, prabangu, sterilu</li><li>Saldūs „moteriškumo“ simboliai</li><li>Perdėtas ezoterinis kostiumas</li><li>Dirbtinai tobulas guru įvaizdis</li><li>„Pirties raganos“ teatrališkumas</li><li>Šalti, mėlyni filtrai</li></ul></div>
+        </div>
+        <p class="small" style="margin-top:16px">Apdorojimas: šiltas baltos balansas, prislopinti žalumynai, gilūs šešėliai be juodo „užspaudimo“, lengvas grūdėtumas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ELEMENTS -->
+<section id="elementai">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">11</span><h2>Grafiniai elementai</h2></div>
+      <p class="lead">Keli paprasti motyvai, kilę iš ženklo ir pirties. Jie suteikia ritmą įrašams ir puslapiams, bet niekada nekonkuruoja su logotipu.</p>
+    </div>
+    <div class="els">
+      <div class="el"><div class="art" style="background:var(--sand)"><svg viewBox="0 0 200 200" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" id="rings"></svg></div><p><b>Rievės</b>Medžio rievės iš rato – patirtys, kurios mus augina. Fonams ir skirtukams.</p></div>
+      <div class="el"><div class="art" style="background:var(--night)"><canvas id="steam" style="width:100%;height:100%;display:block"></canvas></div><p><b>Garas</b>Švelnūs, kylantys debesėliai ant tamsaus fono. Pirties nuotaikai.</p></div>
+      <div class="el"><div class="art" style="background:var(--linen);display:grid;place-items:center"><div style="display:flex;gap:18px;align-items:center"><span style="width:14px;height:14px;border-radius:50%;background:var(--ember)"></span><span style="font-family:var(--serif);font-size:24px">Pažink</span><span style="width:14px;height:14px;border-radius:50%;background:var(--ember)"></span><span style="font-family:var(--serif);font-size:24px">Priimk</span></div></div><p><b>Žarijos taškas</b>Ženklo branduolys kaip skyriklis, sąrašo žymė ar „gyvas“ indikatorius.</p></div>
+      <div class="el"><div class="art" style="background:#e9e1d3;position:relative"><div style="position:absolute;inset:0;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .1  0 0 0 0 .08  0 0 0 0 .05  0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;)"></div></div><p><b>Lino grūdėtumas</b>Subtili tekstūra ant visų fonų – kad niekas neatrodytų sterilu.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section id="pritaikymas" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">12</span><h2>Pritaikymas</h2></div>
+      <p class="lead">Kaip prekės ženklas gyvena socialiniuose tinkluose, spaudoje ir svetainėje.</p>
+    </div>
+    <div class="apps">
+      <div class="post m"><q>Vien suprasti neužtenka. Reikia išjausti.</q><div class="ft"><svg viewBox="0 0 78 88"><use href="#mk"/></svg><span>vėl Laura</span></div></div>
+      <div class="post lin m"><q>Pažink. Priimk. Išdrįsk keisti.</q><div class="ft"><svg viewBox="0 0 78 88"><use href="#mk"/></svg><span>vėl Laura</span></div></div>
+      <div class="post ember m"><q>Kūnas dažnai pasako tai, ko protas dar nemoka įvardyti.</q><div class="ft"><svg viewBox="0 0 78 88"><use href="#mk"/></svg><span>vėl Laura</span></div></div>
+      <div class="story m" style="--i:var(--linen);--v:var(--night)"><img src="assets/laura.jpg" alt=""><div class="in"><svg viewBox="0 0 355.2 101"><use href="#wm"/></svg><div><h5>Apsinuogink<br><em>prieš save</em></h5><p style="font-size:13px;margin-top:10px;opacity:.85">Sausio 9–30 · 6 vietos</p><span class="pill">Registruokis žinute</span></div></div></div>
+      <div class="cards">
+        <div class="bc f m" style="--i:var(--linen);--v:var(--night)"><div class="lock-v"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg><span class="tg">TYRINĖJU</span></div></div>
+        <div class="bc b m"><div class="nm">Laura<small>Pirtys · asmeninės sesijos · moterų kelionės</small></div><div class="ct"><span>Arminų I k., prie Alytaus<br>Kontaktai – įrašyti</span><svg viewBox="0 0 78 88"><use href="#mk"/></svg></div></div>
+      </div>
+      <div class="post m" style="grid-column:span 4;background:var(--moss);--v:var(--moss)"><q>Tyrinėju.</q><div class="ft" style="color:rgba(242,235,223,.7)"><svg viewBox="0 0 78 88"><use href="#mk"/></svg><span>vėl Laura</span></div></div>
+      <div class="web">
+        <div class="bar"><i></i><i></i><i></i><span>vellaura.lt</span></div>
+        <div class="pg m" style="--i:var(--linen);--v:var(--night)">
+          <div class="l"><div class="nv"><div class="lock-h" style="width:170px"><svg class="mk" viewBox="0 0 78 88"><use href="#mk"/></svg><svg class="wm" viewBox="0 0 355.2 101"><use href="#wm"/></svg></div><span>Kelionė · Pirtis · Apie</span></div><h6>Apsinuogink<br><em>prieš save</em></h6><p>Keturių savaičių kelionė į save. Be kaukių. Be vaidmenų. Be melo sau.</p></div>
+          <div class="r"><img src="assets/laura.jpg" alt=""></div>
+        </div>
+      </div>
+      <div class="sticker">
+        <div class="stk m" style="background:var(--night);--i:var(--linen);--v:var(--night)"><svg viewBox="0 0 78 88"><use href="#mk"/></svg></div>
+        <div class="stk m" style="background:var(--ember);--i:var(--night);--a:var(--linen);--v:var(--ember)"><svg viewBox="0 0 78 88"><use href="#mk"/></svg></div>
+        <div class="stk m" style="background:var(--linen);border:1px solid var(--line)"><svg viewBox="0 0 78 88"><use href="#mk"/></svg></div>
+        <div class="stk m" style="background:var(--moss);--i:var(--linen);--v:var(--moss)"><svg viewBox="0 0 78 88"><use href="#mk"/></svg></div>
+        <p class="small" style="align-self:center;max-width:260px">Profilio nuotrauka, antspaudas, lipdukas ant vantų ar arbatos pakuotės.</p>
+      </div>
+    </div>
+    <p class="small" style="margin-top:20px">Domenas vellaura.lt ir vizitinės kortelės turinys – tik iliustracija, ne patikrinti duomenys.</p>
+  </div>
+</section>
+
+<!-- FILES -->
+<section class="dark" id="failai">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="n">13</span><h2>Logotipo failai</h2></div>
+      <p class="lead">Vektoriniai SVG failai – svetainei, spaudai ir dizaineriui. Atsidaro naršyklėje, Figma, Illustrator ar Canva.</p>
+    </div>
+    <div class="dl" id="dl"></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>vėl Laura · Prekės ženklo knyga v1.0 · 2026</span><span>Šriftai: Cormorant Garamond, Inter (SIL Open Font License)</span></div></footer>
+
+<script>
+{
+  const hexRgb = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
+  const cmyk = ([r,g,b]) => { const R=r/255,G=g/255,B=b/255,k=1-Math.max(R,G,B); if(k>=1) return [0,0,0,100]; return [(1-R-k)/(1-k),(1-G-k)/(1-k),(1-B-k)/(1-k),k].map(v=>Math.round(v*100)); };
+  const lum = h => hexRgb(h).map(v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
+  const contrast = (a,b) => { const x=lum(a),y=lum(b); return ((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(1); };
+  const main = [
+    ['Naktis','#14110d','#f2ebdf','Pagrindinis tamsus fonas ir tekstas. Pirties tamsa.'],
+    ['Linas','#f2ebdf','#1c1712','Pagrindinis šviesus fonas. Natūralus audinys.'],
+    ['Žarija','#d9823b','#14110d','Akcentas: ženklo branduolys, mygtukai, svarbiausias žodis.'],
+  ];
+  const sup = [['Samanos','#5f6b44','#f2ebdf'],['Molis','#a5623a','#f2ebdf'],['Viržiai','#8d6a8c','#f2ebdf'],['Medus','#d9a74a','#14110d'],['Smėlis','#e6dac6','#1c1712']];
+  const sw = ([n,h,fg,role]) => { const rgb=hexRgb(h); return `<div class="sw"><div class="chip" style="background:${h};color:${fg}">${n}</div><dl><dt>HEX</dt><dd>${h.toUpperCase()}</dd><dt>RGB</dt><dd>${rgb.join(' ')}</dd><dt>CMYK</dt><dd>${cmyk(rgb).join(' ')}</dd></dl>${role?`<p class="role">${role}</p>`:''}</div>`; };
+  document.getElementById('pal').innerHTML = main.map(sw).join('');
+  document.getElementById('sup').innerHTML = sup.map(sw).join('');
+  const pairs = [['#f2ebdf','#14110d','Linas ant nakties'],['#1c1712','#f2ebdf','Tamsus ant lino'],['#14110d','#d9823b','Naktis ant žarijos'],['#f2ebdf','#5f6b44','Linas ant samanų']];
+  document.getElementById('pairs').innerHTML = pairs.map(([f,b,n])=>`<div style="background:${b};color:${f}">Aa<small>${n} · ${contrast(f,b)}:1</small></div>`).join('');
+
+  const files = [['logo-horizontal','Horizontalus','#f2ebdf'],['logo-horizontal-light','Horizontalus, šviesus','#14110d'],['logo-stacked','Vertikalus su šūkiu','#f2ebdf'],['logo-stacked-light','Vertikalus, šviesus','#14110d'],['mark','Ženklas','#f2ebdf'],['mark-light','Ženklas, šviesus','#14110d'],['mark-ember','Ženklas ant žarijos','#d9823b'],['mark-mono','Ženklas, vienspalvis','#f2ebdf'],['wordmark','Žodinis ženklas','#f2ebdf'],['wordmark-light','Žodinis, šviesus','#14110d']];
+  document.getElementById('dl').innerHTML = files.map(([f,n,bg])=>`<a href="logo/${f}.svg" target="_blank" rel="noopener"><span class="pv" style="background:${bg}"><img src="logo/${f}.svg" alt=""></span><b>${n}</b><small>${f}.svg</small></a>`).join('');
+
+  // rings pattern
+  const rs = document.getElementById('rings'); let d='', seed=3; const rnd=()=>((seed=seed*16807%2147483647)/2147483647);
+  for (let i=0;i<14;i++){ const r0=8+i*11, ph=rnd()*6.3; let p=''; for(let a=0;a<=72;a++){const t=a/72*Math.PI*2, r=r0+Math.sin(t*3+ph)*(1+i*.35); p+=(a?'L':'M')+(70+Math.cos(t)*r).toFixed(1)+' '+(120+Math.sin(t)*r).toFixed(1);} d+=`<path d="${p}Z" fill="none" stroke="${i%3?'#a5623a':'#5f6b44'}" stroke-width="${.8+(i%3)*.4}" opacity=".7"/>`; }
+  rs.innerHTML = d + '<circle cx="70" cy="120" r="4" fill="#d9823b"/>';
+
+  // steam
+  const cv = document.getElementById('steam'), cx = cv.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W=0,H=0,puffs=[];
+  const sprite = (()=>{const c=document.createElement('canvas');c.width=c.height=96;const x=c.getContext('2d'),g=x.createRadialGradient(48,48,0,48,48,48);g.addColorStop(0,'rgba(242,235,223,.25)');g.addColorStop(1,'rgba(242,235,223,0)');x.fillStyle=g;x.fillRect(0,0,96,96);return c;})();
+  const spawn = y => ({x:Math.random()*W,y:y??H+30,r:30+Math.random()*50,vy:8+Math.random()*14,life:0,max:8+Math.random()*6,ph:Math.random()*6});
+  function size(){ const d=Math.min(devicePixelRatio||1,2); W=cv.clientWidth; H=cv.clientHeight; cv.width=W*d; cv.height=H*d; cx.setTransform(d,0,0,d,0,0); puffs=Array.from({length:14},()=>{const p=spawn(Math.random()*H);p.life=Math.random()*p.max;return p;}); }
+  function draw(dt){ cx.clearRect(0,0,W,H); for(const p of puffs){ p.life+=dt; p.y-=p.vy*dt; p.x+=Math.sin(p.life+p.ph)*6*dt; p.r+=4*dt; const k=p.life/p.max; if(k>=1) Object.assign(p,spawn()); cx.globalAlpha=Math.sin(Math.min(1,k)*Math.PI); cx.drawImage(sprite,p.x-p.r,p.y-p.r,p.r*2,p.r*2);} cx.globalAlpha=1; }
+  let last=0, on=false;
+  function loop(t){ if(!on) return; draw(Math.min(.05,(t-(last||t))/1000)); last=t; requestAnimationFrame(loop); }
+  const steamResize = new ResizeObserver(()=>{ size(); draw(0); }); steamResize.observe(cv);
+  if (!reduce){ const steamIO = new IntersectionObserver(es=>es.forEach(e=>{ on=e.isIntersecting; if(on){last=0;requestAnimationFrame(loop);} })); steamIO.observe(cv); }
+}
+</script>
+</body>
+</html>
