@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vėl Laura · Aboreto ir Tenor Sans</title>
+<meta name="claude:search" content="Vėl Laura logotipas, prabangūs šriftai, palyginimas, Bodoni, Playfair, Cinzel, Gilda, Bellefair, Noto Serif Display, Aboreto, Tenor Sans">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Tenor+Sans&family=Marcellus&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d0c0a;--night2:#151310;--emerald:#163328;--emerald2:#1f4436;--ivory:#f5efe3;--gold:#c9a45a;--gold-hi:#f4e2aa;--gold-lo:#8a6a2e;--champ:#efe2c2;--ink:#1a1712;--g:clamp(18px,4.5vw,64px)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--night);color:var(--champ);font-family:"Inter",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1320px;margin:0 auto;padding-left:var(--g);padding-right:var(--g)}
+.k{font-family:"Marcellus",serif;font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+header.top{padding:96px 0 50px}
+h1{font-family:"Tenor Sans",sans-serif;font-weight:400;letter-spacing:.02em;font-size:clamp(34px,4.6vw,64px);line-height:1.02;margin-top:14px}
+h1 i{font-style:normal;color:var(--gold)}
+.lead{max-width:640px;margin-top:20px;color:rgba(239,226,194,.72);font-size:17px}
+.bar{position:sticky;top:0;z-index:5;background:rgba(13,12,10,.86);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,164,90,.14)}
+.bar .wrap{display:flex;gap:10px;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.bar span{font-size:13px;color:rgba(239,226,194,.6);margin-right:6px}
+.bar button{font:inherit;font-size:13px;padding:7px 15px;border-radius:999px;border:1px solid rgba(201,164,90,.35);background:none;color:var(--champ);cursor:pointer;display:flex;align-items:center;gap:8px}
+.bar button i{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.25)}
+.bar button[aria-pressed="true"]{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-top:20px;padding-bottom:70px}
+.sec{padding-top:70px}
+.sec h2{font-family:"Marcellus",serif;font-weight:400;font-size:clamp(28px,3vw,40px);letter-spacing:.02em}
+.sec p{color:rgba(239,226,194,.66);max-width:680px;margin-top:6px}
+.tile{border-radius:8px;overflow:hidden;border:1px solid rgba(201,164,90,.14);background:var(--night2);display:flex;flex-direction:column}
+.stage{--bg:var(--night);--fg:var(--champ);background:radial-gradient(70% 70% at 50% 40%,rgba(201,164,90,.08),transparent 70%),var(--bg);color:var(--fg);aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(16px,2.4vw,28px);padding:30px;transition:background .5s,color .5s}
+body.em .stage{--bg:var(--emerald);background:radial-gradient(70% 80% at 50% 40%,var(--emerald2),var(--emerald))}
+body.iv .stage{--bg:var(--ivory);--fg:var(--ink);background:var(--ivory)}
+body.iv .stage .mk use{--s:url(#goldD)}
+.stage .mk{height:clamp(84px,10vw,130px);width:auto;aspect-ratio:100/124}
+.stage .wm{font-size:calc(clamp(38px,5.2vw,72px) * var(--sc,1));line-height:1.1;white-space:nowrap}
+.tag{font-family:"Marcellus",serif;font-size:11px;letter-spacing:.55em;padding-left:.55em;text-transform:uppercase;color:var(--gold)}
+body.iv .tag{color:var(--gold-lo)}
+.row{display:flex;align-items:center;justify-content:center;gap:18px;padding:26px 20px;background:var(--ivory);color:var(--ink);border-top:1px solid rgba(201,164,90,.14)}
+.row .mk{height:52px;width:auto;aspect-ratio:100/124}
+.row .mk use{--s:url(#goldD)}
+.row .wm{font-size:calc(34px * var(--sc,1));line-height:1.1;white-space:nowrap}
+body.iv .row{background:var(--night);color:var(--champ)}
+body.iv .row .mk use{--s:url(#goldA)}
+.tile footer{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:22px 24px 26px}
+.tile footer b{font-family:"Marcellus",serif;font-weight:400;font-size:22px;line-height:1;color:var(--gold)}
+.tile h3{font-family:"Marcellus",serif;font-weight:400;font-size:19px;letter-spacing:.02em}
+.tile p{font-size:14px;color:rgba(239,226,194,.62);margin-top:3px}
+/* auksinis taškas: viršutinė raidės dalis (taškas) nudažoma auksu */
+.d{background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold) calc(var(--cut) - 4%),var(--gold-lo) var(--cut),currentColor var(--cut));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.f-aboA .wm{font-family:"Aboreto",serif;letter-spacing:.02em;--sc:0.78}.f-aboA .d{--cut:15.6%}
+.f-aboB .wm{font-family:"Aboreto",serif;letter-spacing:.1em;--sc:0.7176}.f-aboB .d{--cut:15.6%}
+.f-aboC .wm{font-family:"Aboreto",serif;letter-spacing:.2em;--sc:0.6396}.f-aboC .d{--cut:15.6%}
+.f-aboD .wm{font-family:"Aboreto",serif;letter-spacing:.32em;--sc:0.5616}.f-aboD .d{--cut:15.6%}
+.f-tenA .wm{font-family:"Tenor Sans",serif;letter-spacing:.02em;--sc:1.0}.f-tenA .d{--cut:31.0%}
+.f-tenB .wm{font-family:"Tenor Sans",serif;letter-spacing:.1em;--sc:0.92}.f-tenB .d{--cut:31.0%}
+.f-tenC .wm{font-family:"Tenor Sans",serif;letter-spacing:.2em;--sc:0.82}.f-tenC .d{--cut:31.0%}
+.f-tenD .wm{font-family:"Tenor Sans",serif;letter-spacing:.32em;--sc:0.72}.f-tenD .d{--cut:31.0%}
+
+.mk{display:block;overflow:visible}
+.mk use{--s:url(#goldA)}
+.note{padding:0 0 110px;color:rgba(239,226,194,.7);max-width:760px;font-size:17px}
+.note b{color:var(--champ)}
+.rv{opacity:0;transform:translateY(20px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.stage .wm{font-size:calc(clamp(34px,10vw,64px) * var(--sc,1))}}
+@media (max-width:420px){.row .wm{font-size:calc(26px * var(--sc,1))}.row .mk{height:40px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="goldA" gradientUnits="userSpaceOnUse" x1="-60" y1="0" x2="160" y2="124"><stop offset="0" stop-color="#7d5f27"/><stop offset=".3" stop-color="#c9a45a"/><stop offset=".46" stop-color="#f7e8b6"/><stop offset=".56" stop-color="#d9b86e"/><stop offset=".8" stop-color="#9c7834"/><stop offset="1" stop-color="#c9a45a"/></linearGradient>
+  <linearGradient id="goldD" gradientUnits="userSpaceOnUse" x1="-60" y1="0" x2="160" y2="124"><stop offset="0" stop-color="#6b4f1c"/><stop offset=".3" stop-color="#a9843d"/><stop offset=".46" stop-color="#d9bd78"/><stop offset=".56" stop-color="#b08a42"/><stop offset=".8" stop-color="#7d5f27"/><stop offset="1" stop-color="#a9843d"/></linearGradient>
+  <symbol id="m" viewBox="0 0 100 124"><g fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--s)" stroke-width="2.6"><path d="M50 30 V108 H64"/><path d="M38 34 L50 46 L62 34"/><path d="M32 50 L50 68 L68 50"/><path d="M26 66 L50 90 L74 66"/></g><circle cx="50" cy="15" r="4" style="fill:var(--s)"/></symbol>
+</defs></svg>
+
+<header class="wrap top">
+  <span class="k">Vėl Laura · 2 šriftai, 8 pločiai</span>
+  <h1>Daugiau <i>oro</i> ar daugiau tvirtumo?</h1>
+  <p class="lead">Du jums patikę šriftai, kiekvienas su keturiais tarpais tarp raidžių: nuo glausto iki labai erdvaus. Kuo daugiau tarpo, tuo tyliau ir prabangiau atrodo užrašas; kuo glausčiau, tuo stipriau jis skaitosi mažame dydyje. Viršuje galite perjungti foną.</p>
+</header>
+
+<div class="bar"><div class="wrap">
+  <span>Fonas:</span>
+  <button data-bg="" aria-pressed="true"><i style="background:#0d0c0a"></i>Naktis</button>
+  <button data-bg="em" aria-pressed="false"><i style="background:#163328"></i>Smaragdas</button>
+  <button data-bg="iv" aria-pressed="false"><i style="background:#f5efe3"></i>Dramblio kaulas</button>
+</div></div>
+
+<section class="wrap sec"><span class="k">07</span><h2>Aboreto</h2><p>Aboreto neturi įprastų mažųjų raidžių: jos atrodo kaip mažesnės didžiosios. Todėl „Vėl Laura“ šiuo šriftu visada skaitosi kaip didžiosios raidės.</p></section>
+<main class="wrap grid">
+<article class="tile f-aboA rv">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>7A</b><span><h3>Glaustas</h3><p>Tarpas tarp raidžių: .02 em</p></span></footer>
+</article>
+<article class="tile f-aboB rv">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>7B</b><span><h3>Vidutinis</h3><p>Tarpas tarp raidžių: .1 em</p></span></footer>
+</article>
+<article class="tile f-aboC rv">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>7C</b><span><h3>Platus</h3><p>Tarpas tarp raidžių: .2 em</p></span></footer>
+</article>
+<article class="tile f-aboD rv">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>7D</b><span><h3>Labai platus</h3><p>Tarpas tarp raidžių: .32 em</p></span></footer>
+</article>
+</main>
+<section class="wrap sec"><span class="k">08</span><h2>Tenor Sans</h2><p>Su mažosiomis raidėmis Tenor Sans tampa švelnesnis ir asmeniškesnis, bet išlieka modernus.</p></section>
+<main class="wrap grid">
+<article class="tile f-tenA rv">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>8A</b><span><h3>Glaustas</h3><p>Tarpas tarp raidžių: .02 em</p></span></footer>
+</article>
+<article class="tile f-tenB rv">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>8B</b><span><h3>Vidutinis</h3><p>Tarpas tarp raidžių: .1 em</p></span></footer>
+</article>
+<article class="tile f-tenC rv">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>8C</b><span><h3>Platus</h3><p>Tarpas tarp raidžių: .2 em</p></span></footer>
+</article>
+<article class="tile f-tenD rv">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>8D</b><span><h3>Labai platus</h3><p>Tarpas tarp raidžių: .32 em</p></span></footer>
+</article>
+</main>
+
+
+<section class="wrap note">
+  <p><b>Kuris variantas?</b> Parašykite numerį, pavyzdžiui „8C“. Jei norisi kažko tarp dviejų variantų, sureguliuosiu tiksliai.</p>
+</section>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.bar button').forEach(b=>b.addEventListener('click',()=>{
+  document.body.className=b.dataset.bg;
+  document.querySelectorAll('.bar button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+}));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const gs=[...document.querySelectorAll('#goldA,#goldD')],t0=performance.now();
+  (function f(t){const x=Math.sin(((t-t0)/6500)%1*Math.PI*2)*70;gs.forEach(g=>g.setAttribute('gradientTransform',`translate(${x.toFixed(1)} 0)`));requestAnimationFrame(f)})(t0);
+}
+</script>
+</body>
+</html>
