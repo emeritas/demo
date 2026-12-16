@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vėl Laura · Šriftų variantai</title>
+<meta name="claude:search" content="Vėl Laura logotipas, prabangūs šriftai, palyginimas, Bodoni, Playfair, Cinzel, Gilda, Bellefair, Noto Serif Display, Aboreto, Tenor Sans">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Noto+Serif+Display:wght@300&family=Playfair+Display:wght@400&family=Gilda+Display&family=Bellefair&family=Cinzel:wght@400&family=Aboreto&family=Tenor+Sans&family=Marcellus&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d0c0a;--night2:#151310;--emerald:#163328;--emerald2:#1f4436;--ivory:#f5efe3;--gold:#c9a45a;--gold-hi:#f4e2aa;--gold-lo:#8a6a2e;--champ:#efe2c2;--ink:#1a1712;--g:clamp(18px,4.5vw,64px)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--night);color:var(--champ);font-family:"Inter",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1320px;margin:0 auto;padding-left:var(--g);padding-right:var(--g)}
+.k{font-family:"Marcellus",serif;font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+header.top{padding:96px 0 50px}
+h1{font-family:"Bodoni Moda",serif;font-weight:400;font-size:clamp(40px,5.6vw,78px);line-height:1.02;margin-top:14px}
+h1 i{font-style:italic}
+.lead{max-width:640px;margin-top:20px;color:rgba(239,226,194,.72);font-size:17px}
+.bar{position:sticky;top:0;z-index:5;background:rgba(13,12,10,.86);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,164,90,.14)}
+.bar .wrap{display:flex;gap:10px;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.bar span{font-size:13px;color:rgba(239,226,194,.6);margin-right:6px}
+.bar button{font:inherit;font-size:13px;padding:7px 15px;border-radius:999px;border:1px solid rgba(201,164,90,.35);background:none;color:var(--champ);cursor:pointer;display:flex;align-items:center;gap:8px}
+.bar button i{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.25)}
+.bar button[aria-pressed="true"]{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-top:34px;padding-bottom:110px}
+.tile{border-radius:8px;overflow:hidden;border:1px solid rgba(201,164,90,.14);background:var(--night2);display:flex;flex-direction:column}
+.stage{--bg:var(--night);--fg:var(--champ);background:radial-gradient(70% 70% at 50% 40%,rgba(201,164,90,.08),transparent 70%),var(--bg);color:var(--fg);aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(16px,2.4vw,28px);padding:30px;transition:background .5s,color .5s}
+body.em .stage{--bg:var(--emerald);background:radial-gradient(70% 80% at 50% 40%,var(--emerald2),var(--emerald))}
+body.iv .stage{--bg:var(--ivory);--fg:var(--ink);background:var(--ivory)}
+body.iv .stage .mk use{--s:url(#goldD)}
+.stage .mk{height:clamp(84px,10vw,130px);width:auto;aspect-ratio:100/124}
+.stage .wm{font-size:calc(clamp(38px,5.2vw,72px) * var(--sc,1));line-height:1.1;white-space:nowrap}
+.tag{font-family:"Marcellus",serif;font-size:11px;letter-spacing:.55em;padding-left:.55em;text-transform:uppercase;color:var(--gold)}
+body.iv .tag{color:var(--gold-lo)}
+.row{display:flex;align-items:center;justify-content:center;gap:18px;padding:26px 20px;background:var(--ivory);color:var(--ink);border-top:1px solid rgba(201,164,90,.14)}
+.row .mk{height:52px;width:auto;aspect-ratio:100/124}
+.row .mk use{--s:url(#goldD)}
+.row .wm{font-size:calc(34px * var(--sc,1));line-height:1.1;white-space:nowrap}
+body.iv .row{background:var(--night);color:var(--champ)}
+body.iv .row .mk use{--s:url(#goldA)}
+.tile footer{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:22px 24px 26px}
+.tile footer b{font-family:"Bodoni Moda",serif;font-weight:400;font-style:italic;font-size:26px;line-height:1;color:var(--gold)}
+.tile h3{font-family:"Marcellus",serif;font-weight:400;font-size:19px;letter-spacing:.02em}
+.tile p{font-size:14px;color:rgba(239,226,194,.62);margin-top:3px}
+/* auksinis taškas: viršutinė raidės dalis (taškas) nudažoma auksu */
+.d{background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold) calc(var(--cut) - 4%),var(--gold-lo) var(--cut),currentColor var(--cut));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.f-bod .wm{font-family:"Bodoni Moda",serif;font-weight:400;letter-spacing:0;--sc:1}.f-bod .d{--cut:37.5%}
+.f-noto .wm{font-family:"Noto Serif Display",serif;font-weight:300;letter-spacing:0;--sc:1}.f-noto .d{--cut:37%}
+.f-pf .wm{font-family:"Playfair Display",serif;font-weight:400;letter-spacing:0;--sc:0.95}.f-pf .d{--cut:37.4%}
+.f-gil .wm{font-family:"Gilda Display",serif;font-weight:400;letter-spacing:.01em;--sc:1}.f-gil .d{--cut:30.4%}
+.f-bel .wm{font-family:"Bellefair",serif;font-weight:400;letter-spacing:.02em;--sc:1.05}.f-bel .d{--cut:38.1%}
+.f-cin .wm{font-family:"Cinzel",serif;font-weight:400;letter-spacing:.1em;--sc:0.82}.f-cin .d{--cut:24.9%}
+.f-abo .wm{font-family:"Aboreto",serif;font-weight:400;letter-spacing:.16em;--sc:0.72}.f-abo .d{--cut:15.6%}
+.f-ten .wm{font-family:"Tenor Sans",serif;font-weight:400;letter-spacing:.32em;--sc:0.66}.f-ten .d{--cut:14.4%}
+
+.mk{display:block;overflow:visible}
+.mk use{--s:url(#goldA)}
+.note{padding:0 0 110px;color:rgba(239,226,194,.7);max-width:760px;font-size:17px}
+.note b{color:var(--champ)}
+.rv{opacity:0;transform:translateY(20px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}.stage .wm{font-size:calc(clamp(34px,10vw,64px) * var(--sc,1))}}
+@media (max-width:420px){.row .wm{font-size:calc(26px * var(--sc,1))}.row .mk{height:40px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="goldA" gradientUnits="userSpaceOnUse" x1="-60" y1="0" x2="160" y2="124"><stop offset="0" stop-color="#7d5f27"/><stop offset=".3" stop-color="#c9a45a"/><stop offset=".46" stop-color="#f7e8b6"/><stop offset=".56" stop-color="#d9b86e"/><stop offset=".8" stop-color="#9c7834"/><stop offset="1" stop-color="#c9a45a"/></linearGradient>
+  <linearGradient id="goldD" gradientUnits="userSpaceOnUse" x1="-60" y1="0" x2="160" y2="124"><stop offset="0" stop-color="#6b4f1c"/><stop offset=".3" stop-color="#a9843d"/><stop offset=".46" stop-color="#d9bd78"/><stop offset=".56" stop-color="#b08a42"/><stop offset=".8" stop-color="#7d5f27"/><stop offset="1" stop-color="#a9843d"/></linearGradient>
+  <symbol id="m" viewBox="0 0 100 124"><g fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--s)" stroke-width="2.6"><path d="M50 30 V108 H64"/><path d="M38 34 L50 46 L62 34"/><path d="M32 50 L50 68 L68 50"/><path d="M26 66 L50 90 L74 66"/></g><circle cx="50" cy="15" r="4" style="fill:var(--s)"/></symbol>
+</defs></svg>
+
+<header class="wrap top">
+  <span class="k">Vėl Laura · šriftų variantai</span>
+  <h1>Tas pats ženklas, <i>aštuoni</i> balsai.</h1>
+  <p class="lead">Ženklas ir spalvos lieka tie patys, keičiasi tik užrašo šriftas. Visi šriftai turi lietuviškas raides. Viršuje galite perjungti foną: naktis, smaragdas arba dramblio kaulas.</p>
+</header>
+
+<div class="bar"><div class="wrap">
+  <span>Fonas:</span>
+  <button data-bg="" aria-pressed="true"><i style="background:#0d0c0a"></i>Naktis</button>
+  <button data-bg="em" aria-pressed="false"><i style="background:#163328"></i>Smaragdas</button>
+  <button data-bg="iv" aria-pressed="false"><i style="background:#f5efe3"></i>Dramblio kaulas</button>
+</div></div>
+
+<main class="wrap grid">
+<article class="tile f-bod rv" id="bod">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>01</b><span><h3>Bodoni Moda</h3><p>Dabartinis. Didelis kontrastas, mados žurnalų ir juvelyrikos klasika.</p></span></footer>
+</article>
+<article class="tile f-noto rv" id="noto">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>02</b><span><h3>Noto Serif Display Light</h3><p>Plonas, aukštas, ypač elegantiškas Didot tipo šriftas. Tylesnis ir lengvesnis už Bodoni.</p></span></footer>
+</article>
+<article class="tile f-pf rv" id="pf">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>03</b><span><h3>Playfair Display</h3><p>Šiltesnė prabanga: apvalesnės formos, daugiau minkštumo, bet išlieka iškilmingas.</p></span></footer>
+</article>
+<article class="tile f-gil rv" id="gil">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>04</b><span><h3>Gilda Display</h3><p>Rami, rafinuota elegancija. Primena butikų viešbučių ir parfumerijos ženklus.</p></span></footer>
+</article>
+<article class="tile f-bel rv" id="bel">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>05</b><span><h3>Bellefair</h3><p>Aukštos, lieknos raidės, daug oro. Trapi, beveik poetiška prabanga.</p></span></footer>
+</article>
+<article class="tile f-cin rv" id="cin">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>06</b><span><h3>Cinzel</h3><p>Romėniškos įrašų raidės. Mažosios raidės virsta mažomis didžiosiomis, todėl atrodo kaip iškalta akmenyje.</p></span></footer>
+</article>
+<article class="tile f-abo rv" id="abo">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">ė</span>l Laura</div></div>
+  <footer><b>07</b><span><h3>Aboreto</h3><p>Platus, ramus, šiuolaikiškas. Prabanga per erdvę, kaip aukštosios mados namų ženkluose.</p></span></footer>
+</article>
+<article class="tile f-ten rv" id="ten">
+  <div class="stage"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">Ė</span>L LAURA</div><div class="tag">Tyrinėju</div></div>
+  <div class="row"><svg class="mk" viewBox="0 0 100 124" aria-hidden="true"><use href="#m"/></svg><div class="wm">V<span class="d">Ė</span>L LAURA</div></div>
+  <footer><b>08</b><span><h3>Tenor Sans</h3><p>Vienintelis be serifų. Didžiosios raidės, plačiai išretintos: modernus, minimalistinis luksusas.</p></span></footer>
+</article>
+
+</main>
+
+<section class="wrap note">
+  <p><b>Kurį numerį renkatės?</b> Galima rinktis ir du ar tris, o aš juos dar patobulinsiu: tarpus tarp raidžių, storį, aukso taško dydį.</p>
+</section>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.bar button').forEach(b=>b.addEventListener('click',()=>{
+  document.body.className=b.dataset.bg;
+  document.querySelectorAll('.bar button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+}));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const gs=[...document.querySelectorAll('#goldA,#goldD')],t0=performance.now();
+  (function f(t){const x=Math.sin(((t-t0)/6500)%1*Math.PI*2)*70;gs.forEach(g=>g.setAttribute('gradientTransform',`translate(${x.toFixed(1)} 0)`));requestAnimationFrame(f)})(t0);
+}
+</script>
+</body>
+</html>
