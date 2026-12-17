@@ -320,15 +320,16 @@ footer a:hover{color:var(--cream)}
 .egl-bg.in{stroke-dashoffset:0}
 .about>*:not(.egl-bg){position:relative;z-index:1}
 .numbers>*:not(.egl-bg){position:relative;z-index:1}
-.p-egl{left:50%;top:50%;height:min(1400px,170vw);transform:translate(-50%,-50%)!important;animation:eglBreath 9s ease-in-out infinite}
-@keyframes eglBreath{50%{color:rgba(242,222,160,.14)}}
+.p-dot{position:absolute;right:12vw;top:0;z-index:1;pointer-events:none;transform:translate3d(0,var(--py,20vh),0);will-change:transform}
+.p-dot i{display:block;width:clamp(70px,8vw,130px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 42% 38%,rgba(242,222,160,.55),rgba(201,164,90,.22) 45%,rgba(201,164,90,0) 70%);box-shadow:0 0 80px 20px rgba(201,164,90,.10);animation:dotPulse 5.5s ease-in-out infinite}
+@keyframes dotPulse{50%{transform:scale(1.18);opacity:.75}}
 .pill-glass .short{display:none}
 
 /* pirtis v2 */
 .pirtis .lead b{color:var(--cream);font-weight:500}
 .p-intro{display:grid;grid-template-columns:1fr 1fr;gap:3vw;max-width:1180px}
 .p-intro .lead{max-width:none}
-.versus{margin-top:90px;display:grid;border-top:1px solid var(--line-d)}
+.versus{margin-top:90px;display:grid}
 .vs-row{display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(0,3fr) minmax(0,4fr);border-bottom:1px solid var(--line-d)}
 .vs-row>*{padding:24px 26px}
 .vs-row small{font-family:var(--serif);font-size:12px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:var(--honey);padding-left:0;padding-top:28px}
@@ -339,8 +340,8 @@ footer a:hover{color:var(--cream)}
 .vs-head .b{display:flex;align-items:center;gap:12px;color:var(--honey);font-size:13px;padding-top:18px;background:linear-gradient(90deg,rgba(201,164,90,.16),rgba(201,164,90,.04));border-radius:16px 16px 0 0}
 .vs-head .b svg{width:13px;height:20px;color:var(--honey);flex:0 0 auto}
 .versus .vs-row:last-child .b{border-radius:0 0 16px 0}
-.p-line{margin:110px auto 0;text-align:center;font-family:var(--serif);font-weight:200;font-size:clamp(36px,4.6vw,76px);line-height:1.12;letter-spacing:.01em;max-width:1100px}
-.p-line em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.p-line{margin:110px auto 0;text-align:center;font-family:var(--serif);font-weight:200;font-size:clamp(36px,4.6vw,76px);line-height:1.4;letter-spacing:.01em;max-width:1100px}
+.p-line em{display:inline-block;padding-top:.18em;line-height:1.25;font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .el-card li svg{flex:0 0 14px;width:14px;height:21px;color:var(--honey)}
 .el-card-b{background:linear-gradient(160deg,rgba(201,164,90,.12),rgba(201,164,90,.03));border-color:rgba(217,189,120,.32)}
 
@@ -434,6 +435,7 @@ footer a:hover{color:var(--cream)}
   .vs-row .a{padding:0 0 12px;position:relative}
   .vs-row .a::before{content:"Įprastai: ";color:rgba(239,226,194,.38)}
   .vs-row .b{padding:16px 18px;border-radius:14px;border-left:2px solid rgba(217,189,120,.6)}
+  .vs-row .b::before{content:"Pirtis šioje kelionėje";display:block;margin-bottom:8px;font-size:11px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;color:var(--honey)}
   .versus .vs-row:last-child .b{border-radius:14px}
   .versus{margin-top:60px}
   .p-line{margin-top:80px}
@@ -504,7 +506,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   .take li{grid-template-columns:44px 1fr}
 }
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media (prefers-reduced-motion:reduce){.egl-bg,.medal svg path,.done-mark{stroke-dashoffset:0!important}.medal svg circle{opacity:1}.p-egl{animation:none}.rv{opacity:1;transform:none}.live,.hint i::after,.hero-bar svg{animation:none}}
+@media (prefers-reduced-motion:reduce){.egl-bg,.medal svg path,.done-mark{stroke-dashoffset:0!important}.medal svg circle{opacity:1}.p-dot i{animation:none}.rv{opacity:1;transform:none}.live,.hint i::after,.hero-bar svg{animation:none}}
 </style>
 </head>
 <body>
@@ -763,7 +765,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   <section class="pirtis" id="pirtis">
     <canvas id="steam" aria-hidden="true"></canvas>
     <div class="glowfire" aria-hidden="true"></div>
-    <svg class="egl-bg rv p-egl" style="--sw:.4;color:rgba(217,189,120,.09)" aria-hidden="true"><use href="#eglb"/></svg>
+    <div class="p-dot" aria-hidden="true"><i></i></div>
     <div class="wrap inner">
       <span class="eyebrow rv"><i></i>Pirtis - patyrimo erdvė</span>
       <blockquote class="rv">„Kūnas dažnai pasako tai, ko protas <em>dar nemoka įvardyti.</em>“</blockquote>
@@ -788,30 +790,6 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
 
       <p class="p-line rv">Įprastoje pirtyje išeini švaresnė.<br><em>Čia - arčiau savęs.</em></p>
 
-      <div class="elements">
-        <div class="el-card rv">
-          <h4>Ką pirtis moka nuo seno</h4>
-          <p class="s">Tradicija, kurią gerbiame ir išlaikome.</p>
-          <ul>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Garas ir vanduo</li>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Vantos ir augalai</li>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Natūralūs aromatai</li>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Šilumos ir vėsos pojūčiai</li>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Užpylimai ir ritualiniai elementai</li>
-          </ul>
-        </div>
-        <div class="el-card el-card-b rv">
-          <h4>Ką pridedame čia</h4>
-          <p class="s">Sensorinė, meditacinė kryptis - pažinti save per kūną.</p>
-          <ul>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Muzika ir specialiai parinkti garsai</li>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Kvėpavimo praktikos</li>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Kūno pojūčių tyrinėjimas</li>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Vedamos meditacijos ir vizualizacijos</li>
-            <li><svg aria-hidden="true"><use href="#egls"/></svg>Tylos, savistabos ir emocijų atpažinimo akimirkos</li>
-          </ul>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -1327,7 +1305,8 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   /* ───────── kvietimas · daugiažingsnė forma ───────── */
   (function invite(){
     const f = document.getElementById('invite'); if(!f) return;
-    const FORM_ENDPOINT = ''; // TODO: įrašyti formų priėmimo adresą (pvz. Formspree / Make / el. pašto servisas)
+    const FORM_ENDPOINT = 'https://formsubmit.co/ajax/lauravelyviene@gmail.com';
+    const FORM_CC = 'mitruleviciute1992@gmail.com';
     const steps = [...f.querySelectorAll('.st')], dots = [...f.querySelectorAll('.inv-dots i')], cnt = f.querySelector('.inv-count');
     let cur = 0;
     const nameOf = () => (f.vardas.value.trim() || 'tau');
@@ -1374,16 +1353,45 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
         kas_atvede: [...f.querySelectorAll('input[name=kas]:checked')].map(i=>i.value),
         noras: f.noras.value, budas: f.budas.value, kontaktas: f.kontaktas.value.trim(), zinute: f.zinute.value.trim()
       };
+      const budai = {tel:'Telefonu', email:'El. paštu', msg:'Žinute'};
+      const mail = {
+        'Vardas': data.vardas,
+        'Ko nori': data.noras,
+        'Kas atvedė': data.kas_atvede.join(', ') || '-',
+        'Kaip susisiekti': budai[data.budas],
+        'Kontaktas': data.kontaktas,
+        'Žinutė': data.zinute || '-'
+      };
       if (FORM_ENDPOINT){
         f.classList.add('sending');
         try{
-          const r = await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
-          if(!r.ok) throw 0;
-        }catch(_){ f.classList.remove('sending'); err('Nepavyko išsiųsti - pabandyk dar kartą po akimirkos.'); return; }
+          const r = await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+            body:JSON.stringify(Object.assign({_subject:'Nauja žinutė: Apsinuogink prieš save - '+data.vardas, _cc:FORM_CC, _template:'table'}, mail))});
+          const j = await r.json().catch(()=>({}));
+          if(!r.ok || j.success===false || j.success==='false') throw 0;
+        }catch(_){
+          f.classList.remove('sending');
+          const body = Object.entries(mail).map(([k,v])=>k+': '+v).join('\n');
+          const href = 'mailto:lauravelyviene@gmail.com,'+FORM_CC+'?subject='+encodeURIComponent('Apsinuogink prieš save - '+data.vardas)+'&body='+encodeURIComponent(body);
+          const e = steps[cur].querySelector('.err');
+          e.innerHTML = 'Nepavyko išsiųsti. Pabandyk dar kartą arba <a href="'+href+'" style="text-decoration:underline">parašyk Laurai laišką</a> - jis jau paruoštas.';
+          return;
+        }
         f.classList.remove('sending');
       }
       go(4);
     });
+  })();
+
+  /* ───────── pirtis · burbuliukas slenka kartu ───────── */
+  (function pdot(){
+    const sec = document.getElementById('pirtis'), d = sec && sec.querySelector('.p-dot'); if(!d || reduce) return;
+    let t=false;
+    function upd(){ t=false; const r = sec.getBoundingClientRect(), vh = innerHeight;
+      if (r.bottom < 0 || r.top > vh) return;
+      const k = clamp01((vh - r.top) / (r.height + vh));
+      d.style.setProperty('--py', (vh*.15 + k*(r.height - vh*.45)).toFixed(1)+'px'); }
+    addEventListener('scroll', ()=>{ if(!t){ t=true; requestAnimationFrame(upd); } }, {passive:true}); upd();
   })();
 
   /* ───────── cursor spotlight on stance cards ───────── */
