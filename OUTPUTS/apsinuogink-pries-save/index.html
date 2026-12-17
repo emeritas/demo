@@ -64,11 +64,27 @@ section{position:relative}
 .hero .stage{position:absolute;inset:0;transition:filter 1.6s var(--ease),opacity 1.6s var(--ease),transform 1.8s var(--ease)}
 .hero.loading .stage{filter:blur(22px);opacity:.4;transform:scale(1.03)}
 .portrait{position:absolute;top:0;right:0;height:100%;width:min(60vw,calc(100svh * .752));z-index:1;pointer-events:none;transform-origin:60% 30%;will-change:transform}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block;user-select:none;-webkit-user-drag:none;
-  filter:grayscale(.45) contrast(1.04) brightness(.8);
+.portrait canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.portrait img,.portrait canvas{
   -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 26%),linear-gradient(0deg,transparent 0%,#000 22%);-webkit-mask-composite:source-in;
   mask-image:linear-gradient(90deg,transparent 0%,#000 26%),linear-gradient(0deg,transparent 0%,#000 22%);mask-composite:intersect}
-#reveal{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block;user-select:none;-webkit-user-drag:none;filter:grayscale(.45) contrast(1.04) brightness(.8)}
+.scratch{position:absolute;top:0;right:0;height:100%;width:min(60vw,calc(100svh * .752));z-index:3;touch-action:none;-webkit-user-select:none;user-select:none;
+  cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Ccircle cx='22' cy='22' r='19' fill='rgba(242,222,160,.12)' stroke='%23f2dea0' stroke-width='1.5'/%3E%3Ccircle cx='22' cy='22' r='2.5' fill='%23f2dea0'/%3E%3C/svg%3E") 22 22,crosshair}
+.hero.freed .scratch{pointer-events:none;touch-action:auto}
+.cue{position:absolute;left:58%;top:60%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:12px;padding:9px 18px 9px 9px;border-radius:999px;white-space:nowrap;pointer-events:none;
+  background:rgba(13,12,10,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(217,189,120,.4);color:var(--cream);font-size:13.5px;letter-spacing:.02em;
+  opacity:0;transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.cue.show{opacity:1}
+.hero.scratching .cue,.hero.freed .cue{opacity:0;transform:translate(-50%,-30%)}
+.cue i{position:relative;width:34px;height:34px;border-radius:50%;border:1px solid rgba(242,222,160,.55);overflow:hidden;flex:0 0 auto}
+.cue i::after{content:"";position:absolute;top:50%;left:50%;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:var(--gold-hi);box-shadow:0 0 12px 3px rgba(242,222,160,.7);animation:swipe 2.4s var(--ease) infinite}
+@keyframes swipe{0%{transform:translateX(-9px)}50%{transform:translateX(9px)}100%{transform:translateX(-9px)}}
+.cue .m{display:none}
+.freed-note{position:absolute;right:calc(min(60vw,calc(100svh * .752)) * .42);bottom:15%;transform:translate(50%,14px);z-index:3;pointer-events:none;font-family:var(--serif);font-weight:300;font-size:clamp(22px,2vw,30px);letter-spacing:.04em;color:var(--gold-hi);text-shadow:0 2px 24px rgba(0,0,0,.6);white-space:nowrap;opacity:0;transition:opacity 1.6s var(--ease) .9s,transform 1.6s var(--ease) .9s}
+.hero.freed .freed-note{opacity:1;transform:translate(50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sr:focus{position:absolute;width:auto;height:auto;clip:auto;z-index:6;right:20px;top:130px;padding:10px 16px;border-radius:999px;background:var(--ember);color:#1a120b}
 .wordmark{position:absolute;left:var(--gutter);bottom:calc(70px + 1vw);z-index:0;pointer-events:none;font-family:var(--serif);font-weight:300;
   font-size:clamp(80px,15vw,250px);line-height:.8;letter-spacing:-.02em;color:rgba(239,226,194,.045);white-space:nowrap;will-change:transform}
 .hero-ui{position:relative;z-index:4;padding:0 var(--gutter);min-height:100svh;display:flex;flex-direction:column;pointer-events:none}
@@ -469,12 +485,17 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   .hero-copy .eyebrow{letter-spacing:.14em;font-size:11px;gap:10px;white-space:nowrap}
   .hero-copy .eyebrow i{width:16px}
   .portrait{width:100%;height:68svh;top:0}
-  .portrait img{object-position:50% 12%;
+  .portrait img{object-position:50% 12%}
+  .portrait img,.portrait canvas{
     -webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 38%);mask-image:linear-gradient(0deg,transparent 0%,#000 38%);-webkit-mask-composite:source-over;mask-composite:add}
   .hero-ui{min-height:100svh}
   .hero-copy{margin-top:auto;padding-top:46svh}
   .hero-copy h1{font-size:clamp(52px,14vw,84px)}
   .hint{display:none}
+  .scratch{width:100%;height:50svh;top:56px}
+  .cue{left:50%;top:72%}
+  .cue .d{display:none}.cue .m{display:inline}
+  .freed-note{right:50%;bottom:auto;top:calc(50svh + 6px);font-size:22px}
   .hero-bar{height:auto;padding:18px 0 20px;margin-top:34px;flex-wrap:wrap;gap:10px 18px;justify-content:flex-start}
   .hero-bar span:last-child{display:none}
   .wordmark{bottom:auto;top:58svh;font-size:24vw}
@@ -531,9 +552,15 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     <div class="wordmark" aria-hidden="true">tyrinėju</div>
     <div class="portrait" id="portrait">
       <img id="laura" src="assets/laura-pavargusi.jpg" alt="Laura - pavargusi, susimąsčiusi, prie stalo su kompiuteriu ir puodeliu; šviesa atidengia ją šviečiančią, su žolynų vainiku, prie pirties" width="1087" height="1446" decoding="async" fetchpriority="high">
+      <canvas id="reveal" aria-hidden="true"></canvas>
     </div>
-    <canvas id="reveal" aria-hidden="true"></canvas>
   </div>
+
+  <div class="scratch" id="scratch" aria-hidden="true">
+    <span class="cue" id="cue"><i></i><span class="d">Paspausk ir nutrink nuovargį</span><span class="m">Vedžiok pirštu ir nutrink nuovargį</span></span>
+  </div>
+  <p class="freed-note" aria-live="polite">Ji visada buvo čia.</p>
+  <button class="sr" id="freeBtn" type="button">Atidengti šviečiančią Laurą</button>
 
   <div class="hero-ui">
     <nav class="nav" aria-label="Pagrindinė navigacija">
@@ -558,7 +585,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
         <a class="btn btn-ember" href="#registracija">Noriu į šią kelionę <span class="arr"><svg><use href="#arr"/></svg></span></a>
         <a class="btn btn-ghost" href="#kelione">Kaip vyks kelionė</a>
       </div>
-      <div class="hint"><i></i>Užvesk pelę ant nuotraukos - leisk šviesai sugrįžti</div>
+      <div class="hint"><i></i>Išlaisvink ją - paspausk ir nutrink nuovargį nuo nuotraukos</div>
     </div>
 
     <div class="hero-bar">
@@ -995,206 +1022,161 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   }
   tick(); setInterval(tick, 15000);
 
-  /* ═════════ HERO REVEAL ═════════
-     The photo sits in black & white - the mask. A soft blob follows the cursor;
-     inside it the real, warm colours come back. An ember → moss → heather glow trails behind. */
+  /* ═════════ HERO · NUTRINK NUOVARGĮ ═════════
+     Pavargusi moteris - pagrindas. Paspaudus ir vedant pele (telefone - pirštu) nuotrauka nusitrina
+     ir atsidengia šviečianti. Nutrynus pakankamai - atsiveria visa. Slenkant žemyn - sklandus perėjimas. */
+  const portrait = document.getElementById('portrait'), zone = document.getElementById('scratch'), cue = document.getElementById('cue');
   const cvs = document.getElementById('reveal'), ctx = cvs.getContext('2d');
-  const glow = document.createElement('canvas'), gctx = glow.getContext('2d');
-  const maskCvs = document.createElement('canvas'), mctx = maskCvs.getContext('2d');
-  const off = document.createElement('canvas'), octx = off.getContext('2d');
-  const portrait = document.getElementById('portrait');
+  const off = document.createElement('canvas'), octx = off.getContext('2d');     // šviesi nuotrauka
+  const mask = document.createElement('canvas'), mctx = mask.getContext('2d');   // nutrinta vieta
+  const eff = document.createElement('canvas'), ectx = eff.getContext('2d');     // kaukė + bendras atsidengimas
+  const probe = document.createElement('canvas'); probe.width = 40; probe.height = 54; const pctx = probe.getContext('2d', {willReadFrequently:true});
   const bright = new Image(); bright.decoding = 'async'; bright.src = 'assets/laura.jpg';
-  const N = 20;
-  let W=0,H=0,dpr=1,R=160,pr={x:0,y:0,w:0,h:0};
-  const pts = Array.from({length:N},()=>({x:-999,y:-999}));
-  const target = {x:-999,y:-999};
-  let active=false, strength=0, seeded=false, lastMove=0, demo=null;
-  const trailCols = ['#fff3cf','#f2dea0','#e3c27a','#c9a45a','#a37b30','#6b4f1c'].map(h=>{const n=parseInt(h.slice(1),16);return [n>>16,n>>8&255,n&255]});
-  function trailRGB(f){
-    const p = Math.min(.9999,Math.max(0,f))*(trailCols.length-1), i = Math.floor(p), k = p-i, a = trailCols[i], b = trailCols[i+1];
-    return [a[0]+(b[0]-a[0])*k, a[1]+(b[1]-a[1])*k, a[2]+(b[2]-a[2])*k];
-  }
-  const rgba = (c,a) => `rgba(${c[0]|0},${c[1]|0},${c[2]|0},${a})`;
   const mobile = () => matchMedia('(max-width:900px)').matches;
+  let bw = 0, bh = 0, dpr = 1, R = 80, ready2 = false, dirty = true;
+  let freed = false, freeT = 0, freeK = 0, scrollK = 0, flash = 0, coverage = 0, lastProbe = 0;
+  let drawing = false, last = null, glowAt = null, glowA = 0, interacted = false;
+  const sparks = [];
+
+  const brush = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');
+    const g = x.createRadialGradient(64,64,0,64,64,64);
+    [[0,1],[.35,.95],[.6,.7],[.8,.3],[1,0]].forEach(([s,a]) => g.addColorStop(s,`rgba(0,0,0,${a})`));
+    x.fillStyle = g; x.fillRect(0,0,128,128); return c; })();
 
   function layout(){
-    const hr = hero.getBoundingClientRect();
-    dpr = Math.min(devicePixelRatio||1, 2);
-    W = hr.width; H = hr.height;
-    cvs.width = Math.round(W*dpr); cvs.height = Math.round(H*dpr);
-    glow.width = Math.round(W*.5); glow.height = Math.round(H*.5);
-    maskCvs.width = cvs.width; maskCvs.height = cvs.height;
-    syncPR();
-    R = mobile() ? Math.max(130, W*.36) : Math.max(120, Math.min(260, Math.min(W, pr.w*1.3)*.24));
-    if (bright.complete && bright.naturalWidth) buildReveal();
+    const nw = portrait.offsetWidth, nh = portrait.offsetHeight; if (!nw || !nh) return;
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    const W = Math.round(nw*dpr), H = Math.round(nh*dpr);
+    // perkeliam jau nutrintą vietą į naują dydį
+    const keep = document.createElement('canvas'); keep.width = mask.width; keep.height = mask.height;
+    if (mask.width) keep.getContext('2d').drawImage(mask,0,0);
+    bw = nw; bh = nh;
+    [cvs, mask, eff].forEach(c => { c.width = W; c.height = H; });
+    if (keep.width) mctx.drawImage(keep,0,0,W,H);
+    R = mobile() ? Math.max(46, bw*.15) : Math.max(60, Math.min(110, bw*.13));
+    if (ready2) buildBright();
+    dirty = true;
   }
-  function syncPR(){
-    const hr = hero.getBoundingClientRect(), p = portrait.getBoundingClientRect();
-    pr.x = p.left-hr.left; pr.y = p.top-hr.top; pr.w = p.width; pr.h = p.height;
-  }
-
-  // colour version, cropped exactly like the CSS object-fit:cover / object-position
-  function buildReveal(){
-    const bw = portrait.offsetWidth, bh = portrait.offsetHeight;
-    const scale = Math.min(1.3*dpr, 2.4);
-    const w = Math.round(bw*scale), h = Math.round(bh*scale);
-    off.width = w; off.height = h;
-    const o = octx, iw = bright.naturalWidth, ih = bright.naturalHeight;
-    const s = Math.max(w/iw, h/ih), dw = iw*s, dh = ih*s;
+  function buildBright(){
+    const w = cvs.width, h = cvs.height; off.width = w; off.height = h;
+    const iw = bright.naturalWidth, ih = bright.naturalHeight, sc = Math.max(w/iw, h/ih), dw = iw*sc, dh = ih*sc;
     const posY = mobile() ? .12 : .18;
-    const dx = (w-dw)*.5, dy = (h-dh)*posY;
-    o.save();
-    o.filter = 'saturate(1.12) contrast(1.05) brightness(1.08)';
-    o.drawImage(bright, dx, dy, dw, dh);
-    o.filter = 'none';
-    // warm ember rim light from the candles' side, a little moss in the shade
-    o.globalCompositeOperation = 'soft-light';
-    const rl = o.createRadialGradient(w*.85,h*.55,0,w*.85,h*.55,w*.8);
-    rl.addColorStop(0,'rgba(242,222,160,.55)'); rl.addColorStop(1,'rgba(242,222,160,0)');
-    o.fillStyle = rl; o.fillRect(0,0,w,h);
-    // same soft edges as the CSS mask
-    o.globalCompositeOperation = 'destination-in';
-    if (mobile()){
-      const f = o.createLinearGradient(0,h,0,h*.62); f.addColorStop(0,'rgba(0,0,0,0)'); f.addColorStop(1,'#000');
-      o.fillStyle = f; o.fillRect(0,0,w,h);
-    } else {
-      const fx = o.createLinearGradient(0,0,w*.26,0); fx.addColorStop(0,'rgba(0,0,0,0)'); fx.addColorStop(1,'#000');
-      o.fillStyle = fx; o.fillRect(0,0,w,h);
-      const fy = o.createLinearGradient(0,h,0,h*.78); fy.addColorStop(0,'rgba(0,0,0,0)'); fy.addColorStop(1,'#000');
-      o.fillStyle = fy; o.fillRect(0,0,w,h);
+    octx.save();
+    octx.filter = 'saturate(1.12) contrast(1.05) brightness(1.08)';
+    octx.drawImage(bright, (w-dw)*.5, (h-dh)*posY, dw, dh);
+    octx.restore();
+  }
+  // ekrano taškas -> portreto koordinatės (portretas juda/didėja su parallax)
+  function local(e){
+    const r = portrait.getBoundingClientRect();
+    return {x:(e.clientX - r.left) * bw / r.width, y:(e.clientY - r.top) * bh / r.height};
+  }
+  function stamp(x, y, alpha){
+    mctx.globalAlpha = alpha; const r = R*dpr;
+    mctx.drawImage(brush, x*dpr - r, y*dpr - r, r*2, r*2);
+  }
+  function stroke(a, b, alpha){
+    const d = Math.hypot(b.x-a.x, b.y-a.y), step = Math.max(2, R*.22), n = Math.max(1, Math.ceil(d/step));
+    for (let i=1;i<=n;i++) stamp(a.x + (b.x-a.x)*i/n, a.y + (b.y-a.y)*i/n, alpha);
+    for (let i=0;i<Math.min(4, 1 + d/14);i++){
+      const t = Math.random();
+      sparks.push({x:a.x+(b.x-a.x)*t + (Math.random()-.5)*R*.8, y:a.y+(b.y-a.y)*t + (Math.random()-.5)*R*.8,
+        vx:(Math.random()-.5)*.5, vy:-.3-Math.random()*.9, r:.8+Math.random()*1.8, life:1, decay:.008+Math.random()*.014});
     }
-    o.restore();
+    glowAt = b; dirty = true;
+  }
+  function measure(){
+    pctx.clearRect(0,0,40,54); pctx.drawImage(mask,0,0,40,54);
+    const d = pctx.getImageData(0,0,40,54).data; let sum = 0, n = 0;
+    const x0 = mobile() ? 6 : 12, x1 = mobile() ? 34 : 36, y0 = 3, y1 = mobile() ? 38 : 40;   // veido ir kūno zona
+    for (let y=y0;y<y1;y++) for (let x=x0;x<x1;x++){ sum += d[(y*40+x)*4+3]/255; n++; }
+    coverage = sum/n;
+    if (!freed && coverage > .4) free();
+  }
+  function free(){
+    if (freed) return; freed = true; freeT = performance.now(); flash = 1;
+    hero.classList.add('freed'); hero.classList.remove('scratching'); dirty = true;
+    for (let i=0;i<70;i++){ const a = Math.random()*Math.PI*2, v = .6+Math.random()*2.4;
+      sparks.push({x:bw*(.35+Math.random()*.4), y:bh*(.2+Math.random()*.35), vx:Math.cos(a)*v, vy:Math.sin(a)*v-.6, r:.8+Math.random()*2.2, life:1, decay:.006+Math.random()*.01}); }
   }
 
-  const FALL = [[0,1],[.22,.96],[.42,.84],[.6,.62],[.74,.38],[.86,.16],[.95,.04],[1,0]];
-  function makeSprite(col, size){
-    const c = document.createElement('canvas'); c.width = c.height = size;
-    const x = c.getContext('2d'), h = size/2, g = x.createRadialGradient(h,h,0,h,h,h);
-    for (const [s,v] of FALL) g.addColorStop(s, rgba(col, v));
-    x.fillStyle = g; x.fillRect(0,0,size,size); return c;
+  zone.addEventListener('pointerdown', e => {
+    if (freed || !ready2) return;
+    e.preventDefault(); zone.setPointerCapture && zone.setPointerCapture(e.pointerId);
+    drawing = true; interacted = true; demo = null; hero.classList.add('scratching');
+    last = local(e); stroke(last, {x:last.x+.1, y:last.y}, .9);
+  });
+  zone.addEventListener('pointermove', e => {
+    if (!drawing){ if (e.pointerType==='mouse' && !freed){ glowAt = local(e); dirty = true; } return; }
+    const p = local(e); stroke(last, p, .9); last = p;
+    const now = performance.now(); if (now - lastProbe > 180){ lastProbe = now; measure(); }
+  });
+  const end = () => { if (!drawing) return; drawing = false; last = null; measure(); };
+  zone.addEventListener('pointerup', end); zone.addEventListener('pointercancel', end);
+  zone.addEventListener('pointerleave', () => { if (!drawing){ glowAt = null; dirty = true; } });
+  document.getElementById('freeBtn').addEventListener('click', free);
+
+  // trumpas parodomasis brūkštelėjimas - kad būtų aišku, ką daryti
+  let demo = null;
+  function startDemo(){
+    if (reduce || interacted || freed) { cue.classList.add('show'); return; }
+    demo = {t0: performance.now(), dur: 1500, prev: null};
   }
-  const maskSprite = makeSprite([0,0,0], 256);
-  const GLOW_STEPS = 40;
-  const glowSprites = Array.from({length:GLOW_STEPS}, (_,i) => makeSprite(trailRGB(i/(GLOW_STEPS-1)), 160));
-  const OVAL = 1.18;
-  function stampHead(c, sprite, x, y, r, alpha, angle, stretch){
-    c.globalAlpha = alpha;
-    c.save(); c.translate(x,y);
-    c.rotate(angle); c.scale(1+stretch, 1/(1+stretch*.5)); c.rotate(-angle);
-    c.scale(1,OVAL); c.drawImage(sprite,-r,-r,2*r,2*r); c.restore();
+  function runDemo(t){
+    const k = Math.min(1, (t - demo.t0)/demo.dur), e = k<.5 ? 2*k*k : 1-Math.pow(-2*k+2,2)/2;
+    const p = {x: bw*(.36 + .3*e), y: bh*(mobile() ? .3 : .27) + Math.sin(e*Math.PI)*bh*.05};
+    if (demo.prev) stroke(demo.prev, p, .38); demo.prev = p;
+    if (k >= 1){ demo = null; glowAt = null; cue.classList.add('show'); }
   }
-  function stampTrail(c, pick, rOf, aOf){
-    let total = 0;
-    for (let i=N-1;i>0;i--) total += Math.hypot(pts[i-1].x-pts[i].x, pts[i-1].y-pts[i].y);
-    if (total < 1) return;
-    const spacing = Math.max(3, R*.1), count = Math.min(160, Math.ceil(total/spacing)), step = total/count;
-    let i = N-1, segLen = Math.hypot(pts[i-1].x-pts[i].x, pts[i-1].y-pts[i].y), into = 0;
-    for (let k=0;k<count;k++){
-      let d = step;
-      while (into + d > segLen && i > 1){ d -= segLen-into; into = 0; i--; segLen = Math.hypot(pts[i-1].x-pts[i].x, pts[i-1].y-pts[i].y); }
-      into += d;
-      const u = segLen ? Math.min(1, into/segLen) : 1, a = pts[i], b = pts[i-1];
-      const x = a.x+(b.x-a.x)*u, y = a.y+(b.y-a.y)*u, f = (i-u)/(N-1);
-      const r = rOf(f);
-      c.globalAlpha = 1 - Math.pow(1 - aOf(f), step/r);
-      c.drawImage(pick(f), x-r, y-r*OVAL, 2*r, 2*r*OVAL);
-    }
-  }
-  const head = {x:0,y:0,vx:0,vy:0};
-  const OMEGA = 10.5;
-  function resetTo(p){ head.x=p.x; head.y=p.y; head.vx=head.vy=0; pts.forEach(q=>{q.x=p.x;q.y=p.y}); stretchS=0; }
-  let stretchS = 0, lastT = 0;
-  const ease = (k, dt) => 1 - Math.pow(1-k, dt/16.67);
+
   function frame(t){
     requestAnimationFrame(frame);
-    const dt = Math.min(50, lastT ? t-lastT : 16.67); lastT = t;
-    if (demo && demo.loop){
-      const k = ((t-demo.t0)/demo.dur) % 1, a = k*Math.PI*2;
-      target.x = pr.x + pr.w*(.5 + .3*Math.sin(a));
-      target.y = pr.y + pr.h*(.34 + .11*Math.sin(a*2 + .6));
-    } else if (demo){
-      const k = Math.min(1,(t-demo.t0)/demo.dur), e = k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
-      const ax = pr.x + pr.w*.25, bx = pr.x + pr.w*.75, y0 = pr.y + pr.h*.3;
-      target.x = ax + (bx-ax)*e; target.y = y0 + Math.sin(k*Math.PI*2)*pr.h*.04;
-      if (k>=1){ demo=null; active=false; }
-    }
-    if (scrollY > H) return;
-    const want = active ? 1 : 0;
-    strength += (want-strength)*(reduce?1:ease(.05,dt));
-    if (strength < .002 && !active){ if(strength!==0){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cvs.width,cvs.height);strength=0;} return; }
-    const vis = strength*strength*(3-2*strength);
-    if (reduce){ head.x=target.x; head.y=target.y; head.vx=head.vy=0; }
-    else {
-      const steps = Math.ceil(dt/8), h = dt/1000/steps, w2 = OMEGA*OMEGA, z = 2*OMEGA;
-      for (let s=0;s<steps;s++){
-        head.vx += (w2*(target.x-head.x) - z*head.vx)*h; head.vy += (w2*(target.y-head.y) - z*head.vy)*h;
-        head.x += head.vx*h; head.y += head.vy*h;
-      }
-    }
-    pts[0].x = head.x; pts[0].y = head.y;
-    const ft = reduce?1:ease(.3,dt);
-    for(let i=1;i<N;i++){ pts[i].x += (pts[i-1].x-pts[i].x)*ft; pts[i].y += (pts[i-1].y-pts[i].y)*ft; }
-    const speed = Math.hypot(head.vx,head.vy), angle = Math.atan2(head.vy,head.vx);
-    stretchS += (Math.min(.3, speed/2600) - stretchS)*ease(.12,dt);
-    const wob = 1 + Math.sin(t/800)*.025;
-    syncPR();
-    // 1. mask
-    mctx.setTransform(dpr,0,0,dpr,0,0);
-    mctx.globalCompositeOperation='source-over'; mctx.globalAlpha=1;
-    mctx.clearRect(0,0,W,H);
-    stampTrail(mctx, () => maskSprite, f => R*wob*(1-f*.6), f => .62*vis);
-    stampHead(mctx, maskSprite, head.x, head.y, R*wob, vis, angle, stretchS);
-    // 2. colour photo, clipped by the mask
-    ctx.setTransform(dpr,0,0,dpr,0,0);
-    ctx.globalCompositeOperation='source-over'; ctx.globalAlpha=1;
-    ctx.clearRect(0,0,W,H);
-    ctx.drawImage(off, pr.x, pr.y, pr.w, pr.h);
+    if (!ready2) return;
+    if (demo) runDemo(t);
+    // slinkimas žemyn - sklandus perėjimas į šviesią
+    const sk = Math.min(1, Math.max(0, scrollY / (hero.offsetHeight * .5)));
+    const skE = sk*sk*(3-2*sk);
+    if (Math.abs(skE - scrollK) > .001){ scrollK = skE; dirty = true; }
+    if (freed && freeK < 1){ const k = Math.min(1, (t - freeT)/1800); freeK = 1 - Math.pow(1-k, 3); dirty = true; }
+    if (flash > 0){ flash = Math.max(0, flash - .012); dirty = true; }
+    glowA += ((glowAt && !freed ? (drawing ? 1 : .55) : 0) - glowA) * .15;
+    if (glowA > .01 || sparks.length) dirty = true;
+    if (!dirty || scrollY > hero.offsetHeight) return;
+    dirty = false;
+    const W = cvs.width, H = cvs.height, full = Math.max(freeK, scrollK);
+    // bendra kaukė = nutrinta vieta ∪ bendras atsidengimas
+    ectx.globalCompositeOperation = 'source-over'; ectx.globalAlpha = 1;
+    ectx.clearRect(0,0,W,H); ectx.drawImage(mask,0,0);
+    if (full > 0){ ectx.fillStyle = `rgba(0,0,0,${full})`; ectx.fillRect(0,0,W,H); }
     ctx.setTransform(1,0,0,1,0,0);
-    ctx.globalCompositeOperation='destination-in';
-    ctx.drawImage(maskCvs,0,0);
+    ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1;
+    ctx.clearRect(0,0,W,H);
+    ctx.drawImage(off,0,0);
+    ctx.globalCompositeOperation = 'destination-in'; ctx.drawImage(eff,0,0);
+    ctx.globalCompositeOperation = 'lighter';
     ctx.setTransform(dpr,0,0,dpr,0,0);
-    // 3. ember glow trail behind
-    gctx.setTransform(.5,0,0,.5,0,0);
-    gctx.globalCompositeOperation='source-over'; gctx.globalAlpha=1;
-    gctx.clearRect(0,0,W,H);
-    stampTrail(gctx, f => glowSprites[Math.round(f*(GLOW_STEPS-1))], f => R*1.18*wob*(1-f*.5), f => .42);
-    stampHead(gctx, glowSprites[0], head.x, head.y, R*1.18*wob, .55, angle, stretchS);
-    ctx.globalCompositeOperation='destination-over';
-    ctx.globalAlpha = vis*.85;
-    ctx.drawImage(glow,0,0,W,H);
-    ctx.globalAlpha = 1; ctx.globalCompositeOperation='source-over';
+    // šilta šviesa po pirštu / pele
+    if (glowA > .01 && glowAt){
+      const g = ctx.createRadialGradient(glowAt.x, glowAt.y, 0, glowAt.x, glowAt.y, R*1.5);
+      g.addColorStop(0, `rgba(242,222,160,${.32*glowA})`); g.addColorStop(1, 'rgba(242,222,160,0)');
+      ctx.fillStyle = g; ctx.fillRect(glowAt.x-R*1.5, glowAt.y-R*1.5, R*3, R*3);
+    }
+    if (flash > 0){
+      const f = flash*flash, g = ctx.createRadialGradient(bw*.55, bh*.3, 0, bw*.55, bh*.3, bw*.9);
+      g.addColorStop(0, `rgba(255,236,180,${.4*f})`); g.addColorStop(1, 'rgba(255,236,180,0)');
+      ctx.fillStyle = g; ctx.fillRect(0,0,bw,bh);
+    }
+    // aukso dulkės
+    for (let i=sparks.length-1;i>=0;i--){
+      const p = sparks[i]; p.x += p.vx; p.y += p.vy; p.vy -= .006; p.vx *= .99; p.life -= p.decay;
+      if (p.life <= 0){ sparks.splice(i,1); continue; }
+      ctx.globalAlpha = Math.min(1, p.life*1.4);
+      ctx.fillStyle = '#f7e6b2'; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI*2); ctx.fill();
+    }
+    ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
   }
-  let resumeT = 0;
-  function toLocal(e){ const r = hero.getBoundingClientRect(); return {x:e.clientX-r.left, y:e.clientY-r.top}; }
-  let lastClient = null;
-  addEventListener('scroll', () => { if (!active || demo || !lastClient) return; const p = toLocal(lastClient); target.x = p.x; target.y = p.y; }, {passive:true});
-  hero.addEventListener('pointermove', e => {
-    if (!e.clientX && !e.clientY) return; // synthetic move at the page corner on load
-    lastClient = {clientX:e.clientX, clientY:e.clientY};
-    const p = toLocal(e); demo = null;
-    target.x=p.x; target.y=p.y; active=true; lastMove=performance.now();
-    if(!seeded || strength<.02){ resetTo(p); seeded=true; }
-  });
-  hero.addEventListener('pointerdown', e => { const p=toLocal(e); demo=null; clearTimeout(resumeT); target.x=p.x; target.y=p.y; active=true; if(strength<.02) resetTo(p); });
-  hero.addEventListener('pointerleave', () => { active=false; });
-  hero.addEventListener('pointerup', e => { if(e.pointerType!=='mouse'){ active=false; clearTimeout(resumeT); resumeT = setTimeout(startLoop, 1800); } });
-  // telefone - šviesos spindulys juda pats ir atidengia šviečiančią Laurą
-  const autoLight = () => mobile() || !matchMedia('(hover:hover)').matches;
-  function startLoop(){
-    if (!autoLight()) return;
-    const sx = pr.x + pr.w*.5, sy = pr.y + pr.h*.34;
-    if (strength < .02) resetTo({x:sx,y:sy});
-    active = true; demo = {loop:true, t0:performance.now(), dur:reduce?1e9:7000};
-  }
-  function startDemo(){
-    if (autoLight()) return startLoop();
-    if (reduce || lastMove) return;
-    const sx = pr.x + pr.w*.25, sy = pr.y + pr.h*.3;
-    resetTo({x:sx,y:sy}); target.x=sx; target.y=sy;
-    active=true; demo={t0:performance.now(), dur:3000};
-  }
-  const onImg = () => { layout(); setTimeout(startDemo, 1200); };
-  bright.complete && bright.naturalWidth ? onImg() : bright.addEventListener('load', onImg);
+  const onBright = () => { ready2 = true; layout(); setTimeout(startDemo, 1700); };
+  bright.complete && bright.naturalWidth ? onBright() : bright.addEventListener('load', onBright);
   addEventListener('resize', layout);
   requestAnimationFrame(frame);
 
