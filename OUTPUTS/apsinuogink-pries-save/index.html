@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apsinuogink prieš save · Laura · Moterų kelionė į save</title>
-<meta name="claude:search" content="A cinematic, scroll-driven landing page for a four-week self-discovery journey for women built around sauna rituals. A black-and-white portrait reveals its colours under the cursor, pinned chapters animate each weekly meeting, and the page ends with practical details and a registration call. Earthy dark and linen palette with serif headlines; a retreat or workshop website.">
+<meta name="claude:search" content="A cinematic, scroll-driven landing page for a four-week self-discovery journey for women built around sauna rituals. A portrait of a tired woman turns into her radiant self under a moving beam of light (cursor on desktop, automatic on mobile), pinned chapters animate each weekly meeting, and the page ends with practical details and a registration call. Earthy dark and linen palette with serif headlines; a retreat or workshop website.">
 <meta name="description" content="Keturių savaičių kelionė į save moterims. Be kaukių. Be vaidmenų. Be melo sau. Bendrystė, savaitės praktikos ir pirties ritualai. 2027 m. sausio 9-30 d., Arminų I k., prie Alytaus.">
 <meta property="og:title" content="Apsinuogink prieš save">
 <meta property="og:description" content="Keturių savaičių kelionė į save. Be kaukių. Be vaidmenų. Be melo sau.">
 <meta property="og:image" content="assets/og.jpg">
 <meta name="theme-color" content="#0d0c0a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0c0a'/%3E%3Cg fill='none' stroke='%23c9a45a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' transform='translate(12 6) scale(.4)'%3E%3Cpath d='M50 30V108H64'/%3E%3Cpath d='M38 34L50 46L62 34'/%3E%3Cpath d='M32 50L50 68L68 50'/%3E%3Cpath d='M26 66L50 90L74 66'/%3E%3C/g%3E%3Ccircle cx='32' cy='12' r='1.8' fill='%23c9a45a'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/laura.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,200;0,300;0,400;1,200&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -64,7 +65,7 @@ section{position:relative}
 .hero.loading .stage{filter:blur(22px);opacity:.4;transform:scale(1.03)}
 .portrait{position:absolute;top:0;right:0;height:100%;width:min(60vw,calc(100svh * .752));z-index:1;pointer-events:none;transform-origin:60% 30%;will-change:transform}
 .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block;user-select:none;-webkit-user-drag:none;
-  filter:grayscale(1) contrast(1.08) brightness(.82);
+  filter:grayscale(.45) contrast(1.04) brightness(.8);
   -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 26%),linear-gradient(0deg,transparent 0%,#000 22%);-webkit-mask-composite:source-in;
   mask-image:linear-gradient(90deg,transparent 0%,#000 26%),linear-gradient(0deg,transparent 0%,#000 22%);mask-composite:intersect}
 #reveal{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
@@ -529,7 +530,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   <div class="stage">
     <div class="wordmark" aria-hidden="true">tyrinėju</div>
     <div class="portrait" id="portrait">
-      <img id="laura" src="assets/laura.jpg" alt="Laura - ilgais rudais plaukais, su žolynų vainiku, šiltoje miško pirties aplinkoje tarp vantų, žolynų ir žvakių" width="1087" height="1446" decoding="async" fetchpriority="high">
+      <img id="laura" src="assets/laura-pavargusi.jpg" alt="Laura - pavargusi, susimąsčiusi, prie stalo su kompiuteriu ir puodeliu; šviesa atidengia ją šviečiančią, su žolynų vainiku, prie pirties" width="1087" height="1446" decoding="async" fetchpriority="high">
     </div>
     <canvas id="reveal" aria-hidden="true"></canvas>
   </div>
@@ -557,7 +558,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
         <a class="btn btn-ember" href="#registracija">Noriu į šią kelionę <span class="arr"><svg><use href="#arr"/></svg></span></a>
         <a class="btn btn-ghost" href="#kelione">Kaip vyks kelionė</a>
       </div>
-      <div class="hint"><i></i>Užvesk pelę ant nuotraukos - nusiimk kaukę</div>
+      <div class="hint"><i></i>Užvesk pelę ant nuotraukos - leisk šviesai sugrįžti</div>
     </div>
 
     <div class="hero-bar">
@@ -1002,12 +1003,13 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   const maskCvs = document.createElement('canvas'), mctx = maskCvs.getContext('2d');
   const off = document.createElement('canvas'), octx = off.getContext('2d');
   const portrait = document.getElementById('portrait');
+  const bright = new Image(); bright.decoding = 'async'; bright.src = 'assets/laura.jpg';
   const N = 20;
   let W=0,H=0,dpr=1,R=160,pr={x:0,y:0,w:0,h:0};
   const pts = Array.from({length:N},()=>({x:-999,y:-999}));
   const target = {x:-999,y:-999};
   let active=false, strength=0, seeded=false, lastMove=0, demo=null;
-  const trailCols = ['#f0b24f','#c9a45a','#b8613a','#2f5a47','#6f7d4c','#1f4436'].map(h=>{const n=parseInt(h.slice(1),16);return [n>>16,n>>8&255,n&255]});
+  const trailCols = ['#fff3cf','#f2dea0','#e3c27a','#c9a45a','#a37b30','#6b4f1c'].map(h=>{const n=parseInt(h.slice(1),16);return [n>>16,n>>8&255,n&255]});
   function trailRGB(f){
     const p = Math.min(.9999,Math.max(0,f))*(trailCols.length-1), i = Math.floor(p), k = p-i, a = trailCols[i], b = trailCols[i+1];
     return [a[0]+(b[0]-a[0])*k, a[1]+(b[1]-a[1])*k, a[2]+(b[2]-a[2])*k];
@@ -1023,8 +1025,8 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     glow.width = Math.round(W*.5); glow.height = Math.round(H*.5);
     maskCvs.width = cvs.width; maskCvs.height = cvs.height;
     syncPR();
-    R = Math.max(120, Math.min(260, Math.min(W, pr.w*1.3)*.24));
-    if (img.complete && img.naturalWidth) buildReveal();
+    R = mobile() ? Math.max(130, W*.36) : Math.max(120, Math.min(260, Math.min(W, pr.w*1.3)*.24));
+    if (bright.complete && bright.naturalWidth) buildReveal();
   }
   function syncPR(){
     const hr = hero.getBoundingClientRect(), p = portrait.getBoundingClientRect();
@@ -1037,13 +1039,13 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     const scale = Math.min(1.3*dpr, 2.4);
     const w = Math.round(bw*scale), h = Math.round(bh*scale);
     off.width = w; off.height = h;
-    const o = octx, iw = img.naturalWidth, ih = img.naturalHeight;
+    const o = octx, iw = bright.naturalWidth, ih = bright.naturalHeight;
     const s = Math.max(w/iw, h/ih), dw = iw*s, dh = ih*s;
     const posY = mobile() ? .12 : .18;
     const dx = (w-dw)*.5, dy = (h-dh)*posY;
     o.save();
-    o.filter = 'saturate(1.18) contrast(1.06) brightness(1.04)';
-    o.drawImage(img, dx, dy, dw, dh);
+    o.filter = 'saturate(1.12) contrast(1.05) brightness(1.08)';
+    o.drawImage(bright, dx, dy, dw, dh);
     o.filter = 'none';
     // warm ember rim light from the candles' side, a little moss in the shade
     o.globalCompositeOperation = 'soft-light';
@@ -1106,12 +1108,17 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   function frame(t){
     requestAnimationFrame(frame);
     const dt = Math.min(50, lastT ? t-lastT : 16.67); lastT = t;
-    if (demo){
+    if (demo && demo.loop){
+      const k = ((t-demo.t0)/demo.dur) % 1, a = k*Math.PI*2;
+      target.x = pr.x + pr.w*(.5 + .3*Math.sin(a));
+      target.y = pr.y + pr.h*(.34 + .11*Math.sin(a*2 + .6));
+    } else if (demo){
       const k = Math.min(1,(t-demo.t0)/demo.dur), e = k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
       const ax = pr.x + pr.w*.25, bx = pr.x + pr.w*.75, y0 = pr.y + pr.h*.3;
       target.x = ax + (bx-ax)*e; target.y = y0 + Math.sin(k*Math.PI*2)*pr.h*.04;
       if (k>=1){ demo=null; active=false; }
     }
+    if (scrollY > H) return;
     const want = active ? 1 : 0;
     strength += (want-strength)*(reduce?1:ease(.05,dt));
     if (strength < .002 && !active){ if(strength!==0){ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cvs.width,cvs.height);strength=0;} return; }
@@ -1157,6 +1164,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     ctx.drawImage(glow,0,0,W,H);
     ctx.globalAlpha = 1; ctx.globalCompositeOperation='source-over';
   }
+  let resumeT = 0;
   function toLocal(e){ const r = hero.getBoundingClientRect(); return {x:e.clientX-r.left, y:e.clientY-r.top}; }
   let lastClient = null;
   addEventListener('scroll', () => { if (!active || demo || !lastClient) return; const p = toLocal(lastClient); target.x = p.x; target.y = p.y; }, {passive:true});
@@ -1167,17 +1175,26 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     target.x=p.x; target.y=p.y; active=true; lastMove=performance.now();
     if(!seeded || strength<.02){ resetTo(p); seeded=true; }
   });
-  hero.addEventListener('pointerdown', e => { const p=toLocal(e); target.x=p.x; target.y=p.y; active=true; if(strength<.02) resetTo(p); });
+  hero.addEventListener('pointerdown', e => { const p=toLocal(e); demo=null; clearTimeout(resumeT); target.x=p.x; target.y=p.y; active=true; if(strength<.02) resetTo(p); });
   hero.addEventListener('pointerleave', () => { active=false; });
-  hero.addEventListener('pointerup', e => { if(e.pointerType!=='mouse') active=false; });
+  hero.addEventListener('pointerup', e => { if(e.pointerType!=='mouse'){ active=false; clearTimeout(resumeT); resumeT = setTimeout(startLoop, 1800); } });
+  // telefone - šviesos spindulys juda pats ir atidengia šviečiančią Laurą
+  const autoLight = () => mobile() || !matchMedia('(hover:hover)').matches;
+  function startLoop(){
+    if (!autoLight()) return;
+    const sx = pr.x + pr.w*.5, sy = pr.y + pr.h*.34;
+    if (strength < .02) resetTo({x:sx,y:sy});
+    active = true; demo = {loop:true, t0:performance.now(), dur:reduce?1e9:7000};
+  }
   function startDemo(){
+    if (autoLight()) return startLoop();
     if (reduce || lastMove) return;
     const sx = pr.x + pr.w*.25, sy = pr.y + pr.h*.3;
     resetTo({x:sx,y:sy}); target.x=sx; target.y=sy;
     active=true; demo={t0:performance.now(), dur:3000};
   }
-  const onImg = () => { layout(); setTimeout(startDemo, 1400); };
-  img.complete ? onImg() : img.addEventListener('load', onImg);
+  const onImg = () => { layout(); setTimeout(startDemo, 1200); };
+  bright.complete && bright.naturalWidth ? onImg() : bright.addEventListener('load', onImg);
   addEventListener('resize', layout);
   requestAnimationFrame(frame);
 
