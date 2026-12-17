@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vėl Laura · Prekės ženklo knyga</title>
+<meta name="claude:search" content="Vėl Laura prekės ženklo knyga, logotipas, eglutės ženklas, Josefin Sans, naktis ir auksas, spalvos, šriftai, logotipo failai">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;300;400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d0c0a;--night2:#141210;--night3:#1b1915;--champ:#efe2c2;--gold:#c9a45a;--gold-hi:#f2dea0;--gold-lo:#8a6a2e;--emerald:#163328;--emerald2:#1f4436;--ivory:#f5efe3;--ink:#1a1712;--line:rgba(201,164,90,.16);--sub:rgba(239,226,194,.66);--g:clamp(18px,4.5vw,64px)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--champ);font-family:"Inter",system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding-left:var(--g);padding-right:var(--g)}
+.k{font-family:"Josefin Sans",sans-serif;font-weight:300;font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:"Josefin Sans",sans-serif;font-weight:200;letter-spacing:.02em;line-height:1.08}
+h2{font-size:clamp(34px,4.4vw,58px);margin-top:14px}
+h3{font-weight:300;font-size:21px;letter-spacing:.03em}
+.lead{max-width:640px;margin-top:20px;color:var(--sub);font-size:17px}
+section{padding:120px 0;border-top:1px solid var(--line)}
+.num{font-family:"Josefin Sans";font-weight:200;color:var(--gold);font-size:15px;letter-spacing:.2em;margin-right:14px}
+
+/* navigacija */
+.toc{position:sticky;top:0;z-index:10;background:rgba(13,12,10,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.toc .wrap{display:flex;align-items:center;gap:22px;height:58px;overflow-x:auto;scrollbar-width:none}
+.toc img{height:26px;flex:none}
+.toc a{font-family:"Josefin Sans";font-weight:300;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--sub);white-space:nowrap}
+.toc a:hover{color:var(--gold)}
+.toc .sp{flex:1}
+
+/* viršelis */
+.cover{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;padding:80px var(--g);background:radial-gradient(55% 45% at 50% 44%,rgba(201,164,90,.10),transparent 70%),radial-gradient(80% 55% at 50% 115%,rgba(22,51,40,.85),transparent 70%),var(--night)}
+.cover img{width:min(440px,72vw);margin:0 auto}
+.cover .meta{position:absolute;left:var(--g);right:var(--g);bottom:32px;display:flex;justify-content:space-between;font-family:"Josefin Sans";font-weight:300;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:rgba(239,226,194,.5)}
+
+/* esmė */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:start}
+.quote{font-family:"Josefin Sans";font-weight:200;font-size:clamp(26px,2.8vw,38px);line-height:1.3;color:var(--champ)}
+.quote b{font-weight:200;color:var(--gold)}
+.vals{display:grid;gap:0;margin-top:36px}
+.vals div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.vals b{font-family:"Josefin Sans";font-weight:300;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--gold);padding-top:2px}
+.vals p{color:var(--sub)}
+
+/* anatomija */
+.anat{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:70px;align-items:center;margin-top:60px}
+.anat .fig{position:relative;aspect-ratio:1;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(201,164,90,.07),transparent 65%)}
+.anat .fig img{height:64%}
+.anat .pin{position:absolute;font-family:"Josefin Sans";font-weight:300;font-size:12px;letter-spacing:.3em;color:var(--gold)}
+.anat .pin::before{content:"";display:inline-block;width:34px;height:1px;background:var(--gold);opacity:.6;vertical-align:middle;margin-right:10px}
+.anat .p1{top:14%;left:58%}.anat .p2{top:41%;left:66%}.anat .p3{top:80%;left:56%}
+.parts{display:grid;gap:26px}
+.parts div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding-top:24px;border-top:1px solid var(--line)}
+.parts i{font-family:"Josefin Sans";font-style:normal;font-weight:200;font-size:40px;line-height:.9;color:var(--gold)}
+.parts p{color:var(--sub);margin-top:4px}
+
+/* versijos */
+.lk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:56px}
+.lk article{grid-column:span 2}
+.lk article.w3{grid-column:span 3}
+.lk article.w6{grid-column:span 6}
+.tile{border-radius:6px;border:1px solid var(--line);background:var(--night2);display:grid;place-items:center;padding:40px;aspect-ratio:4/3}
+.w6 .tile{aspect-ratio:auto;padding:90px 40px}
+.tile img{max-height:100%}
+.cap{padding:16px 2px 0}
+.cap h3{font-size:18px}
+.cap p{font-size:14px;color:var(--sub);margin-top:2px}
+.cap small{display:block;font-size:12px;color:rgba(239,226,194,.45);margin-top:6px}
+
+/* apsaugos zona */
+.zone{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:50px;margin-top:56px;align-items:center}
+.zbox{position:relative;border:1px solid var(--line);border-radius:6px;padding:70px 40px;background:var(--night2);display:grid;place-items:center}
+.zin{position:relative;outline:1px dashed rgba(201,164,90,.55);outline-offset:var(--x)}
+.zin img{width:min(440px,100%)}
+.zin .x{position:absolute;font-family:"Josefin Sans";font-weight:300;font-size:13px;color:var(--gold)}
+.zin .x1{top:calc(var(--x) * -1);left:50%;transform:translate(-50%,-100%)}
+.zin .x2{left:calc(var(--x) * -1 - 4px);top:50%;transform:translate(-100%,-50%)}
+.zbox{--x:38px;padding:calc(var(--x) + 50px) calc(var(--x) + 30px)}
+.mins{display:grid;gap:18px}
+.mins div{display:flex;align-items:flex-end;gap:22px;padding:20px 0;border-top:1px solid var(--line)}
+.mins img{flex:none}
+.mins p{color:var(--sub);font-size:14px}
+.mins b{display:block;font-family:"Josefin Sans";font-weight:300;letter-spacing:.06em;color:var(--champ);font-size:17px}
+
+/* spalvos */
+.sw{display:grid;grid-template-columns:2.2fr 1.2fr 1.2fr 1.2fr 1fr;gap:12px;margin-top:56px}
+.sw div{border-radius:6px;min-height:340px;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13px;line-height:1.55}
+.sw h3{font-size:24px;font-weight:300;margin-bottom:10px}
+.sw span{display:block;opacity:.78}
+.c1{background:var(--night);border:1px solid var(--line)}
+.c2{background:var(--champ);color:var(--ink)}
+.c3{background:linear-gradient(115deg,#8a6a2e 0%,#c9a45a 30%,#f2dea0 48%,#d4b064 62%,#9c7834 100%);background-size:220% 100%;animation:sheen 8s ease-in-out infinite;color:#2a2010}
+.c4{background:var(--emerald);color:var(--champ)}
+.c5{background:var(--ivory);color:var(--ink)}
+@keyframes sheen{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+.ratio{display:flex;height:12px;border-radius:6px;overflow:hidden;margin-top:30px}
+.ratio i:nth-child(1){flex:55;background:var(--night);outline:1px solid var(--line)}.ratio i:nth-child(2){flex:20;background:var(--champ)}.ratio i:nth-child(3){flex:15;background:var(--emerald)}.ratio i:nth-child(4){flex:5;background:var(--ivory)}.ratio i:nth-child(5){flex:5;background:var(--gold)}
+.ratio-l{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:rgba(239,226,194,.5);margin-top:10px}
+.note{margin-top:34px;padding:22px 26px;border:1px solid var(--line);border-radius:6px;color:var(--sub);font-size:15px;max-width:820px}
+.note b{color:var(--champ);font-weight:500}
+
+/* tipografija */
+.ty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px}
+.ty > div{border:1px solid var(--line);border-radius:6px;padding:30px;background:var(--night2)}
+.ty small{font-size:12px;color:rgba(239,226,194,.5);display:block;margin-bottom:18px}
+.ty .s1{font-family:"Josefin Sans";font-weight:200;font-size:74px;line-height:1;letter-spacing:.06em}
+.ty .s2{font-family:"Josefin Sans";font-weight:300;font-size:26px;letter-spacing:.4em;text-transform:uppercase;line-height:1.3;color:var(--gold)}
+.ty .s3{font-family:"Inter";font-size:16px;color:var(--sub)}
+.ty .chars{font-family:"Josefin Sans";font-weight:300;font-size:16px;color:var(--sub);margin-top:16px;letter-spacing:.06em}
+.ty p.d{font-size:14px;color:var(--sub);margin-top:16px}
+.hier{margin-top:18px;border:1px solid var(--line);border-radius:6px;padding:46px 50px;background:var(--night2);display:grid;grid-template-columns:1fr 240px;gap:40px}
+.hier .t{font-family:"Josefin Sans";font-weight:300;font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+.hier h4{font-family:"Josefin Sans";font-weight:200;font-size:clamp(36px,4vw,56px);line-height:1.08;margin:14px 0 18px;letter-spacing:.02em}
+.hier p{color:var(--sub);max-width:520px}
+.hier ul{list-style:none;font-size:13px;color:rgba(239,226,194,.55);display:grid;gap:12px;align-content:start;border-left:1px solid var(--line);padding-left:24px}
+.hier li b{display:block;color:var(--champ);font-weight:500}
+
+/* fonai */
+.bgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.bg{aspect-ratio:4/3;border-radius:6px;display:grid;place-items:center;padding:14%;position:relative;overflow:hidden}
+.bg img{position:relative;z-index:1;width:100%}
+.bg small{position:absolute;left:16px;bottom:12px;font-size:12px;opacity:.6;z-index:1}
+.b-night{background:var(--night);border:1px solid var(--line);color:var(--champ)}
+.b-em{background:radial-gradient(70% 80% at 50% 40%,var(--emerald2),var(--emerald));color:var(--champ)}
+.b-iv{background:var(--ivory);color:var(--ink)}
+.b-gold{background:linear-gradient(120deg,#b38d45,#e6cd8c 45%,#c49c52 70%,#9a7836);color:var(--ink)}
+.b-champ{background:var(--champ);color:var(--ink)}
+.b-photo{background:url(assets/laura.jpg) center 25%/cover;color:var(--champ)}
+.b-photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,10,.35),rgba(13,12,10,.78))}
+
+/* netinkamai */
+.dont{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.dont .bg{aspect-ratio:4/3}
+.dont .cap h3::before{content:"✕";color:#c2674d;margin-right:10px;font-weight:400}
+.dn1 img{transform:scaleX(1.45)}
+.dn2 img{filter:hue-rotate(150deg) saturate(2.2)}
+.dn3 img{filter:drop-shadow(6px 8px 6px rgba(201,164,90,.6))}
+.dn4 img{transform:rotate(-14deg)}
+.dn5{background:url(assets/laura.jpg) center 35%/cover}
+.dn6 span{font-family:"Times New Roman",serif;font-size:clamp(30px,3vw,44px);font-weight:700;font-style:italic;color:var(--champ)}
+
+/* pritaikymas */
+.apps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:56px}
+.site{grid-column:span 6;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:var(--night)}
+.site .nav{display:flex;align-items:center;gap:20px;padding:20px 32px;border-bottom:1px solid var(--line)}
+.site .nav img{height:32px}
+.site .links{margin-left:auto;display:flex;gap:28px;align-items:center;font-family:"Josefin Sans";font-weight:300;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--sub)}
+.site .links b{font-weight:300;color:var(--champ);border:1px solid var(--gold);padding:8px 18px;border-radius:999px}
+.site .hero{display:grid;grid-template-columns:1fr 1fr;min-height:480px}
+.site .ph{background:url(assets/laura.jpg) center 22%/cover;filter:saturate(.82) brightness(.92)}
+.site .tx{padding:60px 56px;display:flex;flex-direction:column;justify-content:center;gap:20px;background:radial-gradient(80% 70% at 30% 50%,rgba(201,164,90,.06),transparent),var(--night)}
+.site .tx .t{font-family:"Josefin Sans";font-weight:300;font-size:11px;letter-spacing:.45em;text-transform:uppercase;color:var(--gold)}
+.site h4{font-family:"Josefin Sans";font-weight:200;font-size:clamp(36px,4.2vw,58px);line-height:1.05;letter-spacing:.02em}
+.site p{color:var(--sub);max-width:360px}
+.site .btn{align-self:flex-start;font-family:"Josefin Sans";font-weight:400;font-size:12px;letter-spacing:.26em;text-transform:uppercase;padding:15px 28px;background:var(--champ);color:var(--night);border-radius:999px;margin-top:6px}
+.card{grid-column:span 2;aspect-ratio:85/55;border-radius:4px;display:grid;place-items:center;box-shadow:0 30px 60px -28px rgba(0,0,0,.8)}
+.card.f{background:linear-gradient(150deg,var(--emerald2),var(--emerald) 60%,#0f251c)}
+.card.f img{height:42%}
+.card.b{background:var(--ivory);color:var(--ink);padding:8% 9%;display:flex;flex-direction:column;justify-content:space-between;place-items:initial}
+.card.b img{width:56%}
+.card.b .r{display:flex;justify-content:space-between;align-items:flex-end;font-size:11px;color:rgba(26,23,18,.65);gap:10px}
+.card.b .r span:last-child{text-align:right}
+.post{grid-column:span 2;aspect-ratio:4/5;border-radius:4px;background:var(--night3);border:1px solid var(--line);padding:9%;display:flex;flex-direction:column;justify-content:space-between}
+.post p{font-family:"Josefin Sans";font-weight:200;font-size:clamp(22px,2.2vw,30px);line-height:1.25}
+.post img{width:44%}
+.story{grid-column:span 2;aspect-ratio:4/5;border-radius:4px;background:url(assets/laura.jpg) center 20%/cover;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:9%}
+.story::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(13,12,10,.9))}
+.story > *{position:relative}
+.story .t{font-family:"Josefin Sans";font-weight:300;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold)}
+.story h4{font-family:"Josefin Sans";font-weight:200;font-size:clamp(24px,2.4vw,32px);line-height:1.15;margin:8px 0 18px}
+.story img{width:46%}
+.env{grid-column:span 2;aspect-ratio:85/55;border-radius:4px;background:#e9e1d1;display:grid;place-items:center;position:relative;overflow:hidden}
+.env::before{content:"";position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(170deg,#efe8da,#e1d7c4);clip-path:polygon(0 0,100% 0,50% 100%)}
+.wax{position:relative;width:36%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 32%,var(--emerald2),var(--emerald) 60%,#0c1f17);box-shadow:0 10px 22px rgba(0,0,0,.35),inset 0 -6px 16px rgba(0,0,0,.4),inset 0 4px 8px rgba(255,255,255,.08);display:grid;place-items:center;margin-top:8%}
+.wax img{width:86%}
+.apps .cap{grid-column:span 2}
+
+/* balsas */
+.voice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:56px}
+.voice > div{border:1px solid var(--line);border-radius:6px;padding:30px;background:var(--night2)}
+.voice ul{list-style:none;display:grid;gap:12px;margin-top:16px}
+.voice li{color:var(--sub);padding-left:22px;position:relative}
+.voice li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:1px;background:var(--gold)}
+.voice .no li::before{background:#c2674d}
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:40px}
+.pr div{padding:22px 0;border-top:1px solid var(--line)}
+.pr p{color:var(--sub);font-size:15px;margin-top:4px}
+
+/* failai */
+.files{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:56px}
+.file{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--night2)}
+.file .pv{height:170px;padding:26px;background:var(--night)}
+.file .pv img{width:100%;height:100%;object-fit:contain}
+.file h3{font-size:16px;padding:16px 16px 6px}
+.file .dl{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 16px}
+.file .dl a{font-size:11px;text-decoration:none;padding:4px 9px;border:1px solid var(--line);border-radius:999px;color:var(--sub)}
+.file .dl a:hover{border-color:var(--gold);color:var(--gold)}
+footer{padding:26px var(--g);font-size:12px;color:rgba(239,226,194,.4);border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:980px){
+  .two,.anat,.zone{grid-template-columns:minmax(0,1fr);gap:40px}
+  .lk article,.lk article.w3{grid-column:span 6}
+  .sw{grid-template-columns:repeat(2,minmax(0,1fr))}.sw .c1{grid-column:1/-1}.sw div{min-height:180px}
+  .ty,.bgs,.dont,.voice,.pr{grid-template-columns:minmax(0,1fr)}
+  .hier{grid-template-columns:minmax(0,1fr);padding:30px}.hier ul{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:20px}
+  .files{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .site .hero{grid-template-columns:minmax(0,1fr)}.site .ph{min-height:300px}.site .links span{display:none}
+  .card,.post,.story,.env{grid-column:span 3}
+  .apps .cap{display:none}
+  section{padding:84px 0}
+  .anat .pin{display:none}
+}
+@media (max-width:600px){
+  .card,.post,.story,.env{grid-column:span 6}
+  .files{grid-template-columns:minmax(0,1fr)}
+  .site .nav{padding:16px 18px}.site .nav img{height:24px}.site .tx{padding:36px 24px}
+  .vals div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .zbox{--x:20px;padding:50px 30px}
+  .mins div{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.c3{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <img src="logo/vel-laura-vertical-dark.svg" alt="Vėl Laura · Tyrinėju">
+  <div class="meta"><span>Prekės ženklo knyga</span><span>2026 · v2</span></div>
+</header>
+
+<nav class="toc" aria-label="Turinys"><div class="wrap">
+  <img src="logo/vel-laura-mark-dark.svg" alt="">
+  <a href="#esme">Esmė</a><a href="#zenklas">Ženklas</a><a href="#versijos">Versijos</a><a href="#zona">Zona</a><a href="#spalvos">Spalvos</a><a href="#sriftai">Šriftai</a><a href="#fonai">Fonai</a><a href="#netinkamai">Netinkamai</a><a href="#pritaikymas">Pritaikymas</a><a href="#balsas">Balsas</a><span class="sp"></span><a href="#failai" style="color:var(--gold)">Failai ↓</a>
+</div></nav>
+
+<section id="esme">
+  <div class="wrap two">
+    <div class="rv">
+      <span class="k"><span class="num">01</span>Esmė</span>
+      <h2>Grįžti pas save. Vėl ir vėl.</h2>
+      <p class="lead">„Vėl Laura“ yra pažadas, kad prie savęs galima grįžti visada. Ne vieną kartą ir ne tobulai, o vis iš naujo, kiekvieną kartą šiek tiek giliau. Šūkis „Tyrinėju“ sako, kaip tai vyksta: smalsiai, švelniai, be skubėjimo.</p>
+    </div>
+    <div class="rv">
+      <p class="quote">Prabanga čia yra ne blizgesys, o <b>laikas sau</b>, ramybė ir tikrumas.</p>
+      <div class="vals">
+        <div><b>Gylis</b><p>Ne paviršius, o tai, kas po juo. Kiekviena forma turi priežastį.</p></div>
+        <div><b>Ramybė</b><p>Daug oro, ploni šriftai, jokio šauksmo.</p></div>
+        <div><b>Šiluma</b><p>Auksas kaip žarija, ne kaip papuošalas.</p></div>
+        <div><b>Tikrumas</b><p>Tikros nuotraukos, tikros medžiagos, tikri žodžiai.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="zenklas">
+  <div class="wrap">
+    <span class="k"><span class="num">02</span>Ženklas</span>
+    <h2 class="rv">Eglutė, kuri yra vardas.</h2>
+    <div class="anat">
+      <div class="fig rv"><img src="logo/vel-laura-mark-dark.svg" alt="Vėl Laura ženklas"><span class="pin p1">Ė</span><span class="pin p2">V · V · V</span><span class="pin p3">L</span></div>
+      <div class="parts rv">
+        <div><i>v</i><span><h3>Trys „v“, vis platesni</h3><p>Vėl, vėl ir vėl. Kiekvienas sugrįžimas šiek tiek platesnis už ankstesnį. Kartu jie suauga į eglutę – visada žalią, augančią į šviesą.</p></span></div>
+        <div><i>L</i><span><h3>Kamienas ir pėda</h3><p>Stiebas, apačioje pasisukantis į dešinę, yra raidė L – Laura. Tai šaknys ir atrama.</p></span></div>
+        <div><i>ė</i><span><h3>Aukso taškas</h3><p>Taškas viršūnėje yra „ė“ taškas, saulė ir žarija. Jis kartojasi užraše „Vėl“ ir sujungia ženklą su žodžiu.</p></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="versijos">
+  <div class="wrap">
+    <span class="k"><span class="num">03</span>Logotipo versijos</span>
+    <h2 class="rv">Viena linija – penkios formos.</h2>
+    <p class="lead rv">Užrašas: Josefin Sans ExtraLight (200), tarpas tarp raidžių 0,06 em. Failuose užrašas paverstas kreivėmis, todėl šrifto įdiegti nereikia.</p>
+    <div class="lk">
+      <article class="w6 rv"><div class="tile"><img src="logo/vel-laura-vertical-dark.svg" alt="Vertikalus logotipas" style="height:300px"></div><div class="cap"><h3>Pagrindinis · vertikalus</h3><p>Viršeliai, kvietimai, plakatai, svetainės pagrindinis vaizdas – visur, kur yra vietos.</p></div></article>
+      <article class="w3 rv"><div class="tile"><img src="logo/vel-laura-horizontal-dark.svg" alt="Horizontalus logotipas" style="width:86%"></div><div class="cap"><h3>Horizontalus</h3><p>Svetainės viršus, el. laiškų parašas, vizitinė, siauros juostos.</p></div></article>
+      <article class="w3 rv"><div class="tile"><img src="logo/vel-laura-wordmark-dark.svg" alt="Užrašas" style="width:78%"></div><div class="cap"><h3>Užrašas</h3><p>Kai ženklas jau yra šalia arba kai reikia tylesnio sprendimo.</p></div></article>
+      <article class="rv"><div class="tile"><img src="logo/vel-laura-mark-dark.svg" alt="Ženklas" style="height:72%"></div><div class="cap"><h3>Ženklas</h3><p>Profilio nuotrauka, naršyklės ikona, įspaudas, mažos vietos.</p></div></article>
+      <article class="rv"><div class="tile"><img src="logo/vel-laura-seal-dark.svg" alt="Antspaudas" style="height:88%"></div><div class="cap"><h3>Antspaudas</h3><p>Vaško antspaudas, sertifikatai, dovanų kuponai, pakuotė.</p></div></article>
+      <article class="rv"><div class="tile" style="background:var(--ivory)"><img src="logo/vel-laura-horizontal-light.svg" alt="Šviesi versija" style="width:92%"></div><div class="cap"><h3>Šviesi versija</h3><p>Kiekviena forma turi tamsiam ir šviesiam fonui skirtą variantą, taip pat vienspalves.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="zona">
+  <div class="wrap">
+    <span class="k"><span class="num">04</span>Apsaugos zona ir dydžiai</span>
+    <h2 class="rv">Logotipui reikia oro.</h2>
+    <div class="zone">
+      <div class="zbox rv"><div class="zin"><img src="logo/vel-laura-horizontal-dark.svg" alt=""><span class="x x1">x</span><span class="x x2">x</span></div></div>
+      <div class="rv">
+        <p class="lead" style="margin-top:0">Aplink logotipą paliekama ne mažiau kaip <b style="color:var(--champ);font-weight:500">x</b> laisvos vietos. <b style="color:var(--champ);font-weight:500">x</b> – tai raidės „L“ aukštis užraše. Į šią zoną nededamas joks tekstas, kraštas ar kitas ženklas.</p>
+        <div class="mins">
+          <div><img src="logo/vel-laura-horizontal-dark.svg" alt="" style="width:120px"><p><b>Horizontalus: min. 120 px / 30 mm</b>Siauriau užrašas tampa per plonas.</p></div>
+          <div><img src="logo/vel-laura-vertical-dark.svg" alt="" style="width:80px"><p><b>Vertikalus: min. 80 px / 22 mm</b>Šūkis „Tyrinėju“ mažiau nei 6 pt nebededamas.</p></div>
+          <div><img src="logo/vel-laura-mark-dark.svg" alt="" style="height:30px"><p><b>Ženklas: min. 24 px / 8 mm aukščio</b>Mažiau – tik ikonoms, be šūkio ir užrašo.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="spalvos">
+  <div class="wrap">
+    <span class="k"><span class="num">05</span>Spalvos</span>
+    <h2 class="rv">Naktis ir auksas.</h2>
+    <p class="lead rv">Tamsa yra fonas, auksas – žarija joje. Smaragdas atneša gyvybę, šampanas ir dramblio kaulas – šilumą ir šviesą.</p>
+    <div class="sw rv">
+      <div class="c1"><h3>Naktis</h3><span>HEX #0D0C0A</span><span>RGB 13 12 10</span><span>CMYK 0 8 23 95</span><span style="margin-top:10px">Pagrindinis fonas</span></div>
+      <div class="c2"><h3>Šampanas</h3><span>HEX #EFE2C2</span><span>RGB 239 226 194</span><span>CMYK 0 5 19 6</span><span style="margin-top:10px">Tekstas tamsoje</span></div>
+      <div class="c3"><h3>Auksas</h3><span>HEX #C9A45A</span><span>RGB 201 164 90</span><span>CMYK 0 18 55 21</span><span style="margin-top:10px">Ženklas, „ė“ taškas, linijos</span></div>
+      <div class="c4"><h3>Smaragdas</h3><span>HEX #163328</span><span>RGB 22 51 40</span><span>CMYK 57 0 22 80</span><span style="margin-top:10px">Gyvybė, antras fonas</span></div>
+      <div class="c5"><h3>Dramblio kaulas</h3><span>HEX #F5EFE3</span><span>RGB 245 239 227</span><span>CMYK 0 2 7 4</span><span style="margin-top:10px">Popierius, šviesūs fonai</span></div>
+    </div>
+    <div class="ratio rv"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="ratio-l"><span>Naktis 55%</span><span>Šampanas 20%</span><span>Smaragdas 15%</span><span>Dramblio kaulas 5%</span><span>Auksas 5%</span></div>
+    <p class="note rv"><b>Auksas ekrane</b> naudojamas kaip švelnus gradientas (nuo #8A6A2E per #F2DEA0 iki #9C7834), kad atrodytų kaip metalas. <b>Spaudoje</b> – tikra aukso folija arba įspaudas; jei folijos nėra, naudojama vienspalvė #C9A45A. CMYK reikšmės apytikslės – prieš spausdinant verta pasitikrinti su spaustuve.</p>
+  </div>
+</section>
+
+<section id="sriftai">
+  <div class="wrap">
+    <span class="k"><span class="num">06</span>Šriftai</span>
+    <h2 class="rv">Plonas, ramus, erdvus.</h2>
+    <div class="ty">
+      <div class="rv"><small>Antraštės ir logotipas · Josefin Sans 200</small><div class="s1">Aa Ėė</div><div class="chars">ąčęėįšųūž ĄČĘĖĮŠŲŪŽ</div><p class="d">Logotipe tarpas 0,06 em, antraštėse 0,02 em. Mažosios raidės, didžioji tik pradžioje.</p></div>
+      <div class="rv"><small>Žymės ir šūkiai · Josefin Sans 300</small><div class="s2">Tyrinėju</div><p class="d">Tik didžiosiomis raidėmis, tarpas 0,4–0,5 em, iki 3–4 žodžių. Spalva – auksas.</p></div>
+      <div class="rv"><small>Tekstas · Inter 400</small><div class="s3">Ši kelionė kuriama iš visos širdies, su pagarba kiekvienai moteriai ir jos tempui. Tekstas visada lengvai skaitomas ir niekada nekonkuruoja su ženklu.</div><p class="d">16–18 px ekrane, 9–11 pt spaudoje. Eilutės aukštis 1,6.</p></div>
+    </div>
+    <div class="hier rv">
+      <div><span class="t">Moterų kelionė · sausis</span><h4>Apsinuogink prieš save</h4><p>Keturi susitikimai, pirtis ir ramybė. Laikas sustoti, įsiklausyti ir vėl sugrįžti pas save.</p></div>
+      <ul><li><b>Žymė</b>Josefin Sans 300, 11–12 px, 0,45 em</li><li><b>Antraštė</b>Josefin Sans 200, 36–60 px</li><li><b>Tekstas</b>Inter 400, 16–17 px</li><li><b>Mygtukas</b>Josefin Sans 400, 12 px, 0,26 em</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="fonai">
+  <div class="wrap">
+    <span class="k"><span class="num">07</span>Logotipas ant fonų</span>
+    <h2 class="rv">Kokią versiją kur dėti.</h2>
+    <div class="bgs">
+      <div class="bg b-night rv"><img src="logo/vel-laura-horizontal-dark.svg" alt=""><small>Naktis · tamsi versija</small></div>
+      <div class="bg b-em rv"><img src="logo/vel-laura-horizontal-dark.svg" alt=""><small>Smaragdas · tamsi versija</small></div>
+      <div class="bg b-photo rv"><img src="logo/vel-laura-horizontal-dark.svg" alt=""><small>Nuotrauka su tamsiu sluoksniu</small></div>
+      <div class="bg b-iv rv"><img src="logo/vel-laura-horizontal-light.svg" alt=""><small>Dramblio kaulas · šviesi versija</small></div>
+      <div class="bg b-champ rv"><img src="logo/vel-laura-horizontal-light.svg" alt=""><small>Šampanas · šviesi versija</small></div>
+      <div class="bg b-gold rv"><img src="logo/vel-laura-horizontal-black.svg" alt=""><small>Auksas · vienspalvė tamsi</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="netinkamai">
+  <div class="wrap">
+    <span class="k"><span class="num">08</span>Netinkamas naudojimas</span>
+    <h2 class="rv">Ko nedaryti.</h2>
+    <div class="dont">
+      <div class="rv"><div class="bg b-night dn1"><img src="logo/vel-laura-horizontal-dark.svg" alt=""></div><div class="cap"><h3>Netempti</h3><p>Proporcijos visada išlaikomos.</p></div></div>
+      <div class="rv"><div class="bg b-night dn2"><img src="logo/vel-laura-horizontal-dark.svg" alt=""></div><div class="cap"><h3>Nekeisti spalvų</h3><p>Tik auksas, šampanas, rašalas arba balta.</p></div></div>
+      <div class="rv"><div class="bg b-night dn3"><img src="logo/vel-laura-horizontal-dark.svg" alt=""></div><div class="cap"><h3>Nedėti šešėlių ir švytėjimo</h3><p>Prabanga – tyli. Jokių efektų.</p></div></div>
+      <div class="rv"><div class="bg b-night dn4"><img src="logo/vel-laura-horizontal-dark.svg" alt=""></div><div class="cap"><h3>Nepasukti</h3><p>Logotipas visada stovi tiesiai.</p></div></div>
+      <div class="rv"><div class="bg dn5"><img src="logo/vel-laura-horizontal-dark.svg" alt=""></div><div class="cap"><h3>Nedėti ant margo fono</h3><p>Ant nuotraukos – tik su tamsiu sluoksniu arba ramioje vietoje.</p></div></div>
+      <div class="rv"><div class="bg b-night dn6"><span>Vėl Laura</span></div><div class="cap"><h3>Nerašyti kitu šriftu</h3><p>Naudoti tik paruoštus logotipo failus.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="pritaikymas">
+  <div class="wrap">
+    <span class="k"><span class="num">09</span>Pritaikymas</span>
+    <h2 class="rv">Kaip tai gyvena.</h2>
+    <div class="apps">
+      <div class="site rv">
+        <div class="nav"><img src="logo/vel-laura-horizontal-dark.svg" alt="Vėl Laura"><span class="links"><span>Apie</span><span>Kelionė</span><span>Pirtis</span><b>Registruotis</b></span></div>
+        <div class="hero"><div class="ph"></div><div class="tx"><span class="t">Moterų kelionė · sausis</span><h4>Apsinuogink<br>prieš save</h4><p>Keturi susitikimai, pirtis ir ramybė. Laikas vėl sugrįžti pas save.</p><span class="btn">Sužinoti daugiau</span></div></div>
+      </div>
+      <div class="card f rv"><img src="logo/vel-laura-mark-dark.svg" alt=""></div>
+      <div class="card b rv"><img src="logo/vel-laura-wordmark-light.svg" alt=""><div class="r"><span>Laura</span><span>Moterų kelionės ir pirtis</span></div></div>
+      <div class="env rv"><div class="wax"><img src="logo/vel-laura-seal-dark.svg" alt=""></div></div>
+      <div class="cap"><h3>Vizitinė · priekis</h3><p>Smaragdo popierius, aukso folijos ženklas.</p></div>
+      <div class="cap"><h3>Vizitinė · nugara</h3><p>Dramblio kaulo popierius, užrašas rašalo spalva.</p></div>
+      <div class="cap"><h3>Kvietimo vokas</h3><p>Žalias vaškas, aukso antspaudo įspaudas.</p></div>
+      <div class="post rv"><p>„Vien suprasti neužtenka. Reikia išjausti.“</p><img src="logo/vel-laura-horizontal-dark.svg" alt=""></div>
+      <div class="story rv"><span class="t">Sausio 9–30 d.</span><h4>Apsinuogink<br>prieš save</h4><img src="logo/vel-laura-horizontal-dark.svg" alt=""></div>
+      <div class="post rv" style="background:var(--emerald);border:0;align-items:center;justify-content:center"><img src="logo/vel-laura-seal-dark.svg" alt="" style="width:78%"></div>
+      <div class="cap"><h3>Įrašas · citata</h3><p>Tamsus fonas, plonas šriftas, logotipas apačioje.</p></div>
+      <div class="cap"><h3>Istorija · renginys</h3><p>Nuotrauka su tamsiu perėjimu apačioje.</p></div>
+      <div class="cap"><h3>Profilio nuotrauka</h3><p>Antspaudas ant smaragdo – apskritime atrodo užbaigtai.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="balsas">
+  <div class="wrap">
+    <span class="k"><span class="num">10</span>Balsas ir principai</span>
+    <h2 class="rv">Kalbėti kaip draugė prie pirties.</h2>
+    <div class="voice">
+      <div class="rv"><h3>Taip</h3><ul><li>Pirmuoju asmeniu, šiltai ir paprastai</li><li>Kviesti, o ne įtikinėti</li><li>Trumpi sakiniai, daug tylos tarp jų</li><li>Kūnas, jausmai, gamta, pirtis – tikri žodžiai</li></ul></div>
+      <div class="rv no"><h3>Ne</h3><ul><li>Pažadai „išgydyti“ ar „pakeisti gyvenimą“</li><li>Ezoterinis žargonas ir guru tonas</li><li>Šauktukai, skubinimas, „paskutinės vietos!!!“</li><li>Saldūs moteriškumo štampai</li></ul></div>
+    </div>
+    <div class="pr">
+      <div class="rv"><h3>Daug oro</h3><p>Erdvė yra didžiausia prabanga. Mažiau elementų, didesni tarpai.</p></div>
+      <div class="rv"><h3>Auksas tik akcentams</h3><p>Ženklas, taškas virš „ė“, plona linija. Niekada ne didelis plotas.</p></div>
+      <div class="rv"><h3>Tikros tekstūros</h3><p>Popierius, linas, medis, vaškas. Jokio blizgaus plastiko.</p></div>
+      <div class="rv"><h3>Natūrali šviesa</h3><p>Šiltos, ramios nuotraukos be stipraus retušo.</p></div>
+      <div class="rv"><h3>Tamsa su gyvybe</h3><p>Naktį visada lydi smaragdas ar šilta nuotrauka, kad nebūtų šalta.</p></div>
+      <div class="rv"><h3>Ramus ritmas</h3><p>Lėtos animacijos, švelnūs perėjimai, niekas nešokinėja.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="failai">
+  <div class="wrap">
+    <span class="k"><span class="num">11</span>Failai</span>
+    <h2 class="rv">Logotipo failai.</h2>
+    <p class="lead rv">Visi failai yra SVG formato (vektoriniai, užrašas kreivėmis), todėl tinka ir svetainei, ir spaudai bet kokiu dydžiu. Kiekviena forma turi keturias spalvų versijas.</p>
+    <div class="files">
+      <div class="file rv"><div class="pv"><img src="logo/vel-laura-vertical-dark.svg" alt=""></div><h3>Vertikalus</h3><div class="dl"><a href="logo/vel-laura-vertical-dark.svg">Tamsiam fonui</a><a href="logo/vel-laura-vertical-light.svg">Šviesiam fonui</a><a href="logo/vel-laura-vertical-black.svg">Juoda</a><a href="logo/vel-laura-vertical-white.svg">Balta</a></div></div>
+      <div class="file rv"><div class="pv"><img src="logo/vel-laura-horizontal-dark.svg" alt=""></div><h3>Horizontalus</h3><div class="dl"><a href="logo/vel-laura-horizontal-dark.svg">Tamsiam fonui</a><a href="logo/vel-laura-horizontal-light.svg">Šviesiam fonui</a><a href="logo/vel-laura-horizontal-black.svg">Juoda</a><a href="logo/vel-laura-horizontal-white.svg">Balta</a></div></div>
+      <div class="file rv"><div class="pv"><img src="logo/vel-laura-wordmark-dark.svg" alt=""></div><h3>Užrašas</h3><div class="dl"><a href="logo/vel-laura-wordmark-dark.svg">Tamsiam fonui</a><a href="logo/vel-laura-wordmark-light.svg">Šviesiam fonui</a><a href="logo/vel-laura-wordmark-black.svg">Juoda</a><a href="logo/vel-laura-wordmark-white.svg">Balta</a></div></div>
+      <div class="file rv"><div class="pv"><img src="logo/vel-laura-mark-dark.svg" alt=""></div><h3>Ženklas</h3><div class="dl"><a href="logo/vel-laura-mark-dark.svg">Tamsiam fonui</a><a href="logo/vel-laura-mark-light.svg">Šviesiam fonui</a><a href="logo/vel-laura-mark-black.svg">Juoda</a><a href="logo/vel-laura-mark-white.svg">Balta</a></div></div>
+      <div class="file rv"><div class="pv"><img src="logo/vel-laura-seal-dark.svg" alt=""></div><h3>Antspaudas</h3><div class="dl"><a href="logo/vel-laura-seal-dark.svg">Tamsiam fonui</a><a href="logo/vel-laura-seal-light.svg">Šviesiam fonui</a><a href="logo/vel-laura-seal-black.svg">Juoda</a><a href="logo/vel-laura-seal-white.svg">Balta</a></div></div>
+    </div>
+  </div>
+</section>
+
+<footer><span>Vėl Laura · prekės ženklo knyga v2</span><span>2026 m. gruodis</span></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// Logotipo failų atsisiuntimas per artefakto „downloads“ galimybę
+const dlLinks=[...document.querySelectorAll('.file .dl a')];
+dlLinks.forEach(a=>a.addEventListener('click',async e=>{
+  e.preventDefault();
+  const dl=window.__dl;
+  if(!dl){a.textContent='Nepasiekiama';return;}
+  try{
+    const res=await fetch(a.getAttribute('href'));
+    const data=await res.text();
+    await dl.save({filename:a.getAttribute('href').split('/').pop(),data});
+  }catch(err){console.warn('Atsisiuntimas atšauktas',err);}
+}));
+if(window.claude&&window.claude.use){claude.use('downloads').then(d=>{window.__dl=d;if(!d)dlLinks.forEach(a=>a.style.display='none');});}
+</script>
+</body>
+</html>
