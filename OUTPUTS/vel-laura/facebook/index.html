@@ -1,0 +1,161 @@
+<!doctype html><html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vėl Laura · Facebook puslapio paketas</title>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;300;400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d0c0a;--linen:#f5efe3;--ink:#1a1712;--ink2:#463e33;--muted:#6e6352;--gold:#c9a45a;--goldink:#7a5c24;--line:rgba(26,23,18,.12);--serif:"Josefin Sans",sans-serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--linen);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+header{background:var(--night);color:#efe2c2;padding:64px clamp(20px,5vw,72px) 56px}
+header img{height:64px}
+h1{font-family:var(--serif);font-weight:200;font-size:clamp(38px,5vw,68px);line-height:1.1;margin-top:28px}
+h1 em{font-style:normal;color:var(--gold)}
+header p{margin-top:16px;max-width:640px;font-size:16px;line-height:1.6;color:rgba(239,226,194,.74)}
+.zip{margin-top:26px;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;border-radius:999px;border:0;cursor:pointer;font-family:var(--serif);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#1a120b;background:linear-gradient(90deg,#8a6a2e,#c9a45a 30%,#f2dea0 52%,#c9a45a 74%,#8a6a2e)}
+main{padding:0 clamp(20px,5vw,72px) 100px;max-width:1240px;margin:0 auto}
+section{padding-top:72px}
+.eb{font-family:var(--serif);font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--goldink);display:flex;gap:12px;align-items:center}
+.eb i{width:24px;height:1px;background:currentColor}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3vw,40px);margin:14px 0 26px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.step{background:#fbf7f0;border:1px solid var(--line);border-radius:20px;padding:22px}
+.step b{display:block;font-family:var(--serif);font-weight:300;font-size:20px;margin-bottom:6px}.step p{font-size:14.5px;line-height:1.55;color:var(--ink2)}
+.step code{background:rgba(201,164,90,.16);padding:1px 6px;border-radius:6px;font-size:13.5px}
+figure{background:#fbf7f0;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;background:#1a1712}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;font-size:14px;color:var(--ink2)}
+.dl,.cp{flex:0 0 auto;font:500 13px var(--sans);padding:8px 14px;border-radius:999px;border:1px solid rgba(122,92,36,.4);background:transparent;color:var(--goldink);cursor:pointer}
+.dl:hover,.cp:hover{background:rgba(201,164,90,.14)}
+.dl[hidden]{display:none}
+.visuals{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;align-items:start}
+.cb{background:#fbf7f0;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.cbh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
+.txt{padding:18px 18px 20px;white-space:pre-wrap;font-size:15.5px;line-height:1.6}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.post{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:18px;align-items:start;margin-bottom:22px}
+.pin{display:inline-block;margin-bottom:10px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#1a120b;background:#d9bd78;padding:5px 12px;border-radius:999px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--night);color:#efe2c2;padding:12px 20px;border-radius:999px;font-size:14px;transition:all .35s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:820px){.visuals,.post{grid-template-columns:1fr}}
+</style></head><body>
+<header><img src="logo.svg" alt="Vėl Laura">
+<h1>Facebook puslapio <em>paketas</em></h1>
+<p>Viskas, ko reikia puslapiui facebook.com/vellaura: nuotraukos, aprašymai ir pirmieji įrašai. Paveikslėlius atsisiųsk, tekstus kopijuok ir įklijuok Facebook.</p>
+
+</header>
+<main>
+<section><div class="eb"><i></i>1 · Sukūrimas</div><h2>Puslapio nustatymai</h2>
+<div class="steps">
+<div class="step"><b>Sukurk puslapį</b><p>Facebook → Meniu → Puslapiai → Sukurti naują puslapį. Pavadinimas: <code>Vėl Laura</code></p></div>
+<div class="step"><b>Kategorija</b><p>Viešas asmuo (Public figure), papildomai Sveikata ir gerovė (Health &amp; wellness).</p></div>
+<div class="step"><b>Naudotojo vardas</b><p>Nustatymai → Puslapio informacija → <code>vellaura</code>. Jei užimtas: <code>vel.laura</code> arba <code>vellaura.lt</code></p></div>
+<div class="step"><b>Mygtukas ir svetainė</b><p>Mygtukas po viršeliu: Siųsti žinutę. Svetainė: <code>https://wearehere.lt/vellaura/</code>. Vieta: Alytaus r.</p></div>
+</div></section>
+<section><div class="eb"><i></i>2 · Nuotraukos</div><h2>Viršelis ir profilis</h2>
+<div class="visuals">
+<figure class=""><img src="01-cover-1640x624.png" alt="Viršelis 1640×624 - svarbiausia centre, telefone kraštai nukerpami"><figcaption><span>Viršelis 1640×624 - svarbiausia centre, telefone kraštai nukerpami</span><button class="dl" type="button" data-f="01-cover-1640x624.png">Atsisiųsti</button></figcaption></figure>
+<figure class=""><img src="02-profilis-nuotrauka-720.png" alt="Profilis (rekomenduoju)"><figcaption><span>Profilis (rekomenduoju)</span><button class="dl" type="button" data-f="02-profilis-nuotrauka-720.png">Atsisiųsti</button></figcaption></figure>
+<figure class=""><img src="02b-profilis-zenklas-720.png" alt="Profilis - ženklas"><figcaption><span>Profilis - ženklas</span><button class="dl" type="button" data-f="02b-profilis-zenklas-720.png">Atsisiųsti</button></figcaption></figure>
+</div></section>
+<section><div class="eb"><i></i>3 · Aprašymai</div><h2>Tekstai „Apie“</h2>
+<div class="kv"><div class="cb"><div class="cbh"><span>Trumpas aprašymas (bio, 94 / 101)</span><button class="cp" type="button">Kopijuoti</button></div><div class="txt">Tyrinėtoja. Vedu pirtis, asmenines sesijas ir moterų vidines keliones. Be kaukių. Be vaidmenų.</div></div><div class="cb"><div class="cbh"><span>Plačiau apie mane</span><button class="cp" type="button">Kopijuoti</button></div><div class="txt">Man sunku atsakyti vienu profesiniu apibūdinimu. Mokausi ir nuolat tyrinėju. Auginu vaikus ir kuriu namų jaukumą. Mezgu, siuvu, piešiu, lipdau, sodinu, gaminu. Vedu pirtis ir asmenines sesijas.
+
+Dalinuosi tuo, ką pati patyriau savo oda - per pasirinkimus, klaidas, praradimus, santykius ir didelį darbą su savimi. Nesu psichologė ar psichoterapeutė ir neapsimetu turinti visus atsakymus. Kito žmogaus pasitikėjimas man - dovana ir atsakomybė.
+
+Kviečiu į moterų vidinę kelionę „Apsinuogink prieš save“. Be kaukių. Be vaidmenų. Be melo sau.</div></div><div class="cb"><div class="cbh"><span>Messenger momentinis atsakymas</span><button class="cp" type="button">Kopijuoti</button></div><div class="txt">Labas! Ačiū, kad parašei - atsakysiu tau asmeniškai, kai tik galėsiu. Jei klausi apie kelionę „Apsinuogink prieš save“, viską rasi čia: https://wearehere.lt/vellaura/ 🤍 Laura</div></div></div></section>
+<section><div class="eb"><i></i>4 · Pirmieji įrašai</div><h2>Penki įrašai, 2-3 per savaitę</h2>
+<article class="post"><figure class=""><img src="post-1-pristatymas.png" alt="Įrašas 1 · Pristatymas"><figcaption><span>Įrašas 1 · Pristatymas</span><button class="dl" type="button" data-f="post-1-pristatymas.png">Atsisiųsti</button></figcaption></figure><div class="pc"><div class="cb"><div class="cbh"><span>Įrašas 1 · Pristatymas · tekstas</span><button class="cp" type="button">Kopijuoti</button></div><div class="txt">„O ką tu veiki?“
+
+Man vis dar sunku atsakyti vienu profesiniu apibūdinimu. Mokausi ir nuolat tyrinėju. Auginu vaikus ir kuriu namų jaukumą. Mezgu, siuvu, piešiu, lipdau, sodinu, gaminu. Žaidžiu padelį, vedu pirtis ir asmenines sesijas.
+
+Gyvenu gyvenimą, apie kurį kažkada svajojau - ir vis tiek pavargstu, suklumpu, atsistoju, vėl kovoju, atrandu ir prarandu.
+
+Jei viską reikėtų pasakyti vienu žodžiu - tyrinėju.
+
+Kaip veikia žmogus? Kaip veikia santykiai? Kodėl suprantame, bet gyvename ne taip, kaip norime?
+
+Čia dalinsiuosi tuo, ką patyriau savo oda. Nesu psichologė ir neapsimetu turinti visus atsakymus - bet labai noriu klausti kartu.
+
+Malonu susipažinti. Aš - Laura. Vėl Laura.
+
+#VėlLaura #tyrinėju</div></div></div></article><article class="post"><figure class=""><img src="post-2-kelione.png" alt="Įrašas 2 · Kelionė (prisegti)"><figcaption><span>Įrašas 2 · Kelionė (prisegti)</span><button class="dl" type="button" data-f="post-2-kelione.png">Atsisiųsti</button></figcaption></figure><div class="pc"><span class=pin>Prisegti viršuje</span><div class="cb"><div class="cbh"><span>Įrašas 2 · Kelionė (prisegti) · tekstas</span><button class="cp" type="button">Kopijuoti</button></div><div class="txt">Kada paskutinį kartą buvai su savimi be jokio vaidmens?
+
+Ne mama. Ne žmona. Ne darbuotoja. Ne ta, kuri visada susitvarko.
+
+Vasarį kviečiu į keturių savaičių moterų vidinę kelionę „Apsinuogink prieš save“.
+Be kaukių. Be vaidmenų. Be melo sau.
+
+• 4 gyvi susitikimai šeštadieniais: vasario 6, 13, 20 ir 27 d.
+• Kiekvienas - 5-7 valandos, Arminų I k., prie Alytaus
+• Pirties ritualai, kvėpavimo, kūno ir meditacinės praktikos
+• Savarankiškos praktikos tarp susitikimų ir privati moterų grupė
+• Vienas asmeninis pokalbis su manimi
+• Tik 6 moterys
+• Visa kelionė - 444 €
+
+Tai ne psichoterapija ir ne stebuklas. Tai erdvė pažinti, priimti ir išdrįsti keisti.
+
+Daugiau ir registracija: https://wearehere.lt/vellaura/
+Arba tiesiog parašyk man žinutę - pasikalbėkime.
+
+#ApsinuoginkPriešSave #VėlLaura #moterųratas #pirtis #Alytus</div></div></div></article><article class="post"><figure class=""><img src="post-3-pirtis.png" alt="Įrašas 3 · Pirtis"><figcaption><span>Įrašas 3 · Pirtis</span><button class="dl" type="button" data-f="post-3-pirtis.png">Atsisiųsti</button></figcaption></figure><div class="pc"><div class="cb"><div class="cbh"><span>Įrašas 3 · Pirtis · tekstas</span><button class="cp" type="button">Kopijuoti</button></div><div class="txt">Įprastoje pirtyje išeini švaresnė. Čia - arčiau savęs.
+
+Pirtis nuo seno buvo vieta, kur kūnas apsivalo, o žmogus atsigauna. Bet ji gali būti ir kai kuo daugiau - erdve, kurioje kūnas tampa vertėju.
+
+Karštis, vėsa, kvapai ir tyla iškelia į paviršių tai, kas kasdienybėje lieka nepastebėta: įtampą, kurią nešiojiesi metų metus, sulaikytą kvėpavimą, neišsakytus žodžius.
+
+Kūnas dažnai pasako tai, ko protas dar nemoka įvardyti.
+
+Kelionėje „Apsinuogink prieš save“ pirtis - ne poilsis po savaitės, o viena pagrindinių erdvių. Vien suprasti neužtenka - reikia išjausti.
+
+O ką tavo kūnas sako, kai pagaliau sustoji?
+
+#pirtis #pirtiesritualas #VėlLaura</div></div></div></article><article class="post"><figure class=""><img src="post-4-kaip-vedu.png" alt="Įrašas 4 · Kaip vedu"><figcaption><span>Įrašas 4 · Kaip vedu</span><button class="dl" type="button" data-f="post-4-kaip-vedu.png">Atsisiųsti</button></figcaption></figure><div class="pc"><div class="cb"><div class="cbh"><span>Įrašas 4 · Kaip vedu · tekstas</span><button class="cp" type="button">Kopijuoti</button></div><div class="txt">Aš tavęs neteisiu. Aš tavęs netaisysiu. Bet kviesiu tave nebeslėptis nuo savęs.
+
+Taip vedu ir pirtis, ir asmenines sesijas, ir moterų ratus:
+
+Švelnumas - palaikymas ir pagarba tavo tylai bei tempui.
+Atjauta - ne tik klausausi, bet iš tiesų girdžiu.
+Drąsa pasakyti tiesą - kartais užduosiu nepatogų klausimą. Be gėdinimo, be spaudimo.
+
+Ir laisvė patirti savaip: nereikia dalintis tuo, kuo nesinori. Nereikia kalbėti, kai norisi tylėti. Nereikia atsiverti greičiau, nei esi pasiruošusi.
+
+Sprendimų už tave nepriimsiu. Padėsiu pačiai pamatyti.
+
+#VėlLaura #ApsinuoginkPriešSave</div></div></div></article><article class="post"><figure class=""><img src="post-5-kryptis.png" alt="Įrašas 5 · Kryptis"><figcaption><span>Įrašas 5 · Kryptis</span><button class="dl" type="button" data-f="post-5-kryptis.png">Atsisiųsti</button></figcaption></figure><div class="pc"><div class="cb"><div class="cbh"><span>Įrašas 5 · Kryptis · tekstas</span><button class="cp" type="button">Kopijuoti</button></div><div class="txt">Pažink. Priimk. Išdrįsk keisti.
+
+Pažinti save - suprasti, kas esi po visais vaidmenimis. Ko iš tikrųjų nori, kas tau svarbu.
+
+Priimti save - pripažinti savo istoriją, jausmus, netobulumą ir šešėlius. Nustoti nuolat su savimi kovoti.
+
+Išdrįsti veikti - nes vien pažinti ir priimti nepakanka. Kartais reikia naujų sprendimų, ribų ir daryti tai, ko iki šiol nedarei.
+
+„Jeigu nori turėti tai, ko niekada neturėjai, turi daryti tai, ko niekada nedarei.“
+
+Kuris iš šių trijų žingsnių tau šiandien sunkiausias?
+
+#VėlLaura #ApsinuoginkPriešSave</div></div></div></article></section>
+<section><div class="eb"><i></i>5 · Pirma savaitė</div><h2>Kad puslapis pradėtų augti</h2>
+<div class="steps">
+<div class="step"><b>Pirmiausia - užpildyk viską</b><p>Viršelis, profilis, aprašymai ir mygtukas prieš pirmą įrašą: tušti puslapiai atbaido.</p></div>
+<div class="step"><b>Pakviesk draugus</b><p>Puslapyje: Pakviesti draugų. Pirmieji 50-100 sekėjų dažniausiai būna pažįstami.</p></div>
+<div class="step"><b>Pasidalink asmeniškai</b><p>Įrašą 2 pasidalink savo paskyroje su keliais žodžiais nuo savęs - tai pasiekia daugiausia žmonių.</p></div>
+<div class="step"><b>Renginys</b><p>Sukurk Facebook renginį „Apsinuogink prieš save“ su 4 datomis. Žmonės gauna priminimus.</p></div>
+<div class="step"><b>Reklama (nebūtina)</b><p>Reklamuoti įrašą 2: ~4-5 € per dieną, 7 dienas, moterys 28-55 m., iki 60 km nuo Alytaus, tikslas - Žinutės.</p></div>
+<div class="step"><b>Atsakyk greitai</b><p>Į komentarus ir žinutes per kelias valandas - Facebook tada rodo įrašus daugiau žmonių.</p></div>
+</div></section>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const toast=t=>{const e=document.getElementById('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{
+  const t=b.closest('.cb').querySelector('.txt').textContent;
+  try{await navigator.clipboard.writeText(t);}catch(_){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();}
+  b.textContent='Nukopijuota';setTimeout(()=>b.textContent='Kopijuoti',1600);toast('Tekstas nukopijuotas');
+}));
+const dls=[...document.querySelectorAll('.dl')];
+dls.forEach(b=>b.addEventListener('click',async()=>{
+  const d=window.__dl; if(!d){toast('Atsisiuntimas čia nepasiekiamas');return;}
+  try{const r=await fetch(b.dataset.f);const blob=await r.blob();await d.save({filename:b.dataset.f,data:blob});}
+  catch(e){if(e&&e.code&&e.code!=='declined')toast('Nepavyko atsisiųsti');}
+}));
+if(window.claude&&window.claude.use){claude.use('downloads').then(d=>{window.__dl=d;if(!d)dls.forEach(b=>b.hidden=true);});}else{dls.forEach(b=>b.hidden=true);}
+</script></body></html>
