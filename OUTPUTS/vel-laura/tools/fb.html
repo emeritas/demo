@@ -1,0 +1,97 @@
+<!doctype html><html lang="lt"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;300;400&family=Inter:wght@400;500&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333;display:flex;flex-direction:column;gap:40px;padding:40px;font-family:"Josefin Sans",sans-serif;color:#efe2c2}
+.f{position:relative;overflow:hidden;background:#0d0c0a}
+.gold{display:inline-block;padding-top:.14em;margin-top:-.14em;background:linear-gradient(90deg,#8a6a2e,#c9a45a 30%,#f2dea0 52%,#c9a45a 74%,#8a6a2e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grain::after{content:"";position:absolute;inset:0;opacity:.06;pointer-events:none;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.eg{position:absolute;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.eyebrow{font-weight:400;text-transform:uppercase;letter-spacing:.34em;color:#d9bd78}
+/* cover 1640x624 */
+#cover{width:1640px;height:624px;background:radial-gradient(70% 120% at 62% 40%,#1d1912,#0d0c0a 70%)}
+#cover .ph{position:absolute;right:265px;top:0;height:624px;width:560px;background:url(../../apsinuogink-pries-save/assets/laura.jpg) 50% 16%/cover;
+ -webkit-mask-image:linear-gradient(90deg,transparent,#000 40%,#000 72%,transparent);}
+#cover .logo{position:absolute;left:310px;top:150px;width:430px}
+#cover .t{position:absolute;left:316px;top:330px;font-weight:200;font-size:46px;line-height:1.15;letter-spacing:.01em}
+#cover .s{position:absolute;left:318px;top:452px;font-size:14px;letter-spacing:.26em}
+/* profile 720 */
+#pf,#pf2{width:720px;height:720px}
+#pf{background:url(../../apsinuogink-pries-save/assets/laura.jpg) 50% 13%/118% auto no-repeat}
+#pf::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,transparent 58%,rgba(13,12,10,.35) 72%)}
+#pf2{background:radial-gradient(circle at 50% 42%,#1f1b14,#0d0c0a 70%);display:grid;place-items:center}
+#pf2 img{width:300px}
+/* posts 1080x1350 */
+.p{width:1080px;height:1350px}
+.p .ft{position:absolute;left:0;right:0;bottom:64px;display:flex;justify-content:center}
+.p .ft img{height:64px}
+#p1 .ph{position:absolute;inset:0;background:url(../../apsinuogink-pries-save/assets/laura.jpg) 50% 20%/cover}
+#p1 .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,10,0) 45%,rgba(13,12,10,.92) 82%)}
+#p1 .tx{position:absolute;left:90px;right:90px;bottom:200px}
+#p1 h2{font-weight:200;font-size:92px;line-height:1.05;margin-top:22px}
+#p1 .eyebrow{font-size:22px}
+#p2 .a,#p2 .b{position:absolute;top:0;height:860px;width:540px;background-size:cover;background-position:50% 18%}
+#p2 .a{left:0;background-image:url(../../apsinuogink-pries-save/assets/laura-pavargusi.jpg);filter:grayscale(.55) brightness(.78)}
+#p2 .b{right:0;background-image:url(../../apsinuogink-pries-save/assets/laura.jpg)}
+#p2 .a{background-size:1080px auto;background-position:0 -40px}
+#p2 .b{background-size:1080px auto;background-position:-540px -40px}
+#p2 .line{position:absolute;left:539px;top:0;height:860px;width:2px;background:linear-gradient(#f2dea0,#c9a45a,transparent)}
+#p2 .lab{position:absolute;top:780px;font-size:18px}
+#p2 .tx{position:absolute;left:90px;right:90px;top:920px;text-align:center}
+#p2 h2{font-weight:200;font-size:76px;line-height:1.08}
+#p2 .d{margin-top:22px;font-family:Inter,sans-serif;font-size:24px;color:rgba(239,226,194,.8);letter-spacing:.02em}
+.q{display:flex;flex-direction:column;justify-content:center;padding:0 110px}
+.q blockquote{font-weight:200;font-size:84px;line-height:1.16;letter-spacing:.01em}
+.q .eyebrow{font-size:21px;margin-bottom:46px}
+.q small{display:block;margin-top:44px;font-family:Inter,sans-serif;font-size:24px;line-height:1.5;color:rgba(239,226,194,.72)}
+#p3{background:radial-gradient(80% 60% at 70% 20%,#231d13,#0d0c0a 70%)}
+#p3 .dot{position:absolute;right:170px;top:200px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 42% 38%,rgba(242,222,160,.6),rgba(201,164,90,.2) 45%,transparent 70%)}
+#p4{background:#f5efe3;color:#1a1712}
+#p4 .eyebrow{color:#7a5c24}
+#p4 small{color:#5a5044}
+#p4 blockquote{font-weight:300;font-size:76px}
+#p5{background:#0f1d17}
+#p5 .w{font-weight:200;font-size:132px;line-height:1.08}
+#p5 .w span{display:block}
+#p5 small{max-width:780px}
+</style></head><body>
+
+<div class="f grain" id="cover">
+  <svg class="eg" viewBox="18 4 64 110" style="left:-40px;top:-60px;height:760px;color:rgba(217,189,120,.07);stroke-width:.5"><path d="M50 30V108H64M38 34L50 46L62 34M32 50L50 68L68 50M26 66L50 90L74 66"/><circle cx="50" cy="15" r="3.2"/></svg>
+  <div class="ph"></div>
+  <img class="logo" src="../knyga/logo/vel-laura-horizontal-dark.svg">
+  <div class="t">Apsinuogink<br><span class="gold">prieš save</span></div>
+  <div class="s eyebrow">Moterų vidinė kelionė · 2027 m. vasaris</div>
+</div>
+
+<div class="f" id="pf"></div>
+<div class="f" id="pf2"><img src="../knyga/logo/vel-laura-mark-dark.svg"></div>
+
+<div class="f p grain" id="p1"><div class="ph"></div><div class="sh"></div>
+  <div class="tx"><span class="eyebrow">Kas aš esu</span><h2>„O ką tu veiki?“<br><span class="gold">Tyrinėju.</span></h2></div>
+  <div class="ft"><img src="../knyga/logo/vel-laura-horizontal-dark.svg"></div></div>
+
+<div class="f p grain" id="p2"><div class="a"></div><div class="b"></div><div class="line"></div>
+  <span class="lab eyebrow" style="left:60px;color:rgba(239,226,194,.75)">Kasdienybė</span><span class="lab eyebrow" style="right:60px">Vėl ji</span>
+  <div class="tx"><h2>Apsinuogink <span class="gold">prieš save</span></h2><p class="d">4 šeštadieniai · vasario 6-27 · tik 6 moterys</p></div>
+  <div class="ft"><img src="../knyga/logo/vel-laura-horizontal-dark.svg"></div></div>
+
+<div class="f p q grain" id="p3"><div class="dot"></div>
+  <span class="eyebrow">Pirtis - patyrimo erdvė</span>
+  <blockquote>Įprastoje pirtyje išeini švaresnė.<br><span class="gold">Čia - arčiau savęs.</span></blockquote>
+  <small>Šiluma, vėsa, kvapai ir tyla iškelia į paviršių tai, ką kasdien nešiojiesi nepastebėjusi.</small>
+  <div class="ft"><img src="../knyga/logo/vel-laura-horizontal-dark.svg"></div></div>
+
+<div class="f p q" id="p4">
+  <svg class="eg" viewBox="18 4 64 110" style="right:-60px;top:120px;height:1100px;color:rgba(163,123,48,.13);stroke-width:.45"><path d="M50 30V108H64M38 34L50 46L62 34M32 50L50 68L68 50M26 66L50 90L74 66"/><circle cx="50" cy="15" r="3.2"/></svg>
+  <span class="eyebrow">Kaip aš vedu</span>
+  <blockquote>„Aš tavęs neteisiu. Aš tavęs netaisysiu. Bet kviesiu tave nebeslėptis nuo savęs.“</blockquote>
+  <small>Sprendimų už tave nepriimsiu - padėsiu pačiai pamatyti ir įvardyti, kas vyksta. Tavo tempu.</small>
+  <div class="ft"><img src="../knyga/logo/vel-laura-horizontal-light.svg"></div></div>
+
+<div class="f p q grain" id="p5">
+  <span class="eyebrow">Kelionės kryptis</span>
+  <div class="w"><span>Pažink.</span><span>Priimk.</span><span class="gold">Išdrįsk keisti.</span></div>
+  <small>„Jeigu nori turėti tai, ko niekada neturėjai, turi daryti tai, ko niekada nedarei.“</small>
+  <div class="ft"><img src="../knyga/logo/vel-laura-horizontal-dark.svg"></div></div>
+</body></html>
