@@ -10,7 +10,7 @@ Facebook → Meniu → **Puslapiai** → **Sukurti naują puslapį**.
 |---|---|
 | Puslapio pavadinimas | **Vėl Laura** |
 | Kategorija | **Viešas asmuo** (Public figure), papildomai: **Sveikata ir gerovė** (Health & wellness) |
-| Trumpas aprašymas (bio, iki 101 ženklo) | Tyrinėtoja. Vedu pirtis, asmenines sesijas ir moterų vidines keliones. Be kaukių. Be vaidmenų. |
+| Trumpas aprašymas (bio, iki 101 ženklo) | Pirties ritualai ir moterų vidinė kelionė į save. Be kaukių. Be vaidmenų. Be melo sau. |
 
 Po sukūrimo: **Nustatymai → Puslapio informacija → Naudotojo vardas** → `vellaura`. Adresas taps **facebook.com/vellaura**. Jei vardas užimtas, siūlomi: `vel.laura`, `vellaura.lt`, `vel.laura.tyrinetoja`.
 
@@ -24,7 +24,7 @@ Po sukūrimo: **Nustatymai → Puslapio informacija → Naudotojo vardas** → `
 
 ## 3. Informacija „Apie“
 
-**Svetainė:** https://wearehere.lt/vellaura/
+**Nuorodos** (Apie → Nuorodos → pieštukas; tai tas langas, kurio adresą atsiuntei): `https://wearehere.lt/vellaura/`
 
 **El. paštas:** lauravelyviene@gmail.com (jei nori, kad būtų matomas viešai)
 
@@ -34,11 +34,13 @@ Po sukūrimo: **Nustatymai → Puslapio informacija → Naudotojo vardas** → `
 
 **Plačiau apie mane (Intro / Details):**
 
-> Man sunku atsakyti vienu profesiniu apibūdinimu. Mokausi ir nuolat tyrinėju. Auginu vaikus ir kuriu namų jaukumą. Mezgu, siuvu, piešiu, lipdau, sodinu, gaminu. Vedu pirtis ir asmenines sesijas.
+> Pirtis - tai ne tik kūno sušildymas ar atsipalaidavimas. Tai erdvė, kurioje per šilumą, garą, vandenį, augalus, kvapus, garsą, muziką ir tylą gali giliau susitikti su savimi.
 >
-> Dalinuosi tuo, ką pati patyriau savo oda - per pasirinkimus, klaidas, praradimus, santykius ir didelį darbą su savimi. Nesu psichologė ar psichoterapeutė ir neapsimetu turinti visus atsakymus. Kito žmogaus pasitikėjimas man - dovana ir atsakomybė.
+> „Apsinuogink prieš save“ - keturių savaičių moterų vidinė kelionė. Keturi šeštadieniai, keturi pirties ritualai, kiekvienas su savo tema. Kvėpavimas, meditacija, rašymas ir pokalbiai padeda patirtį išjausti, suprasti ir parsinešti į kasdienį gyvenimą.
 >
-> Kviečiu į moterų vidinę kelionę „Apsinuogink prieš save“. Be kaukių. Be vaidmenų. Be melo sau.
+> Aš - Laura. Vedu pirtis ir asmenines sesijas, o jei viską reikėtų pasakyti vienu žodžiu - tyrinėju. Dalinuosi tuo, ką pati patyriau savo oda. Nesu psichologė ar psichoterapeutė ir neapsimetu turinti visus atsakymus.
+>
+> Be kaukių. Be vaidmenų. Be melo sau.
 
 ## 4. Messenger automatinis atsakymas
 
@@ -58,7 +60,7 @@ Sukurk Facebook renginį **„Apsinuogink prieš save“** su 4 datomis (vasario
 
 ## 6. Pirmieji įrašai
 
-Rekomenduojama tvarka: 2-3 įrašai per savaitę. **Įrašą Nr. 2 prisek viršuje** (⋯ → Prisegti įrašą).
+Rekomenduojama tvarka: **6 → 2 → 9 → 7 → 1 → 8 → 3 → 4 → 5**, 2-3 įrašai per savaitę. Pradedame nuo pirties, ne nuo Lauros portreto. **Įrašą Nr. 2 prisek viršuje** (⋯ → Prisegti įrašą).
 
 ---
 
@@ -88,12 +90,12 @@ Kada paskutinį kartą buvai su savimi be jokio vaidmens?
 
 Ne mama. Ne žmona. Ne darbuotoja. Ne ta, kuri visada susitvarko.
 
-Vasarį kviečiu į keturių savaičių moterų vidinę kelionę „Apsinuogink prieš save“.
+Vasarį kviečiu į keturių savaičių moterų vidinę kelionę „Apsinuogink prieš save“. Jos širdis - pirtis.
 Be kaukių. Be vaidmenų. Be melo sau.
 
-• 4 gyvi susitikimai šeštadieniais: vasario 6, 13, 20 ir 27 d.
+• 4 pirties ritualai šeštadieniais: vasario 6, 13, 20 ir 27 d.
 • Kiekvienas - 5-7 valandos, Arminų I k., prie Alytaus
-• Pirties ritualai, kvėpavimo, kūno ir meditacinės praktikos
+• Muzika, garsas ir tyla - ritualo dalis. Kvėpavimas, meditacija ir rašymas padeda patirtį išjausti
 • Savarankiškos praktikos tarp susitikimų ir privati moterų grupė
 • Vienas asmeninis pokalbis su manimi
 • Tik 6 moterys
@@ -118,7 +120,7 @@ Karštis, vėsa, kvapai ir tyla iškelia į paviršių tai, kas kasdienybėje li
 
 Kūnas dažnai pasako tai, ko protas dar nemoka įvardyti.
 
-Kelionėje „Apsinuogink prieš save“ pirtis - ne poilsis po savaitės, o viena pagrindinių erdvių. Vien suprasti neužtenka - reikia išjausti.
+Kelionėje „Apsinuogink prieš save“ pirtis - ne poilsis po savaitės, o pati kelionės širdis. Vien suprasti neužtenka - reikia išjausti.
 
 O ką tavo kūnas sako, kai pagaliau sustoji?
 
@@ -130,7 +132,7 @@ O ką tavo kūnas sako, kai pagaliau sustoji?
 
 Aš tavęs neteisiu. Aš tavęs netaisysiu. Bet kviesiu tave nebeslėptis nuo savęs.
 
-Taip vedu ir pirtis, ir asmenines sesijas, ir moterų ratus:
+Taip vedu pirtis:
 
 Švelnumas - palaikymas ir pagarba tavo tylai bei tempui.
 Atjauta - ne tik klausausi, bet iš tiesų girdžiu.
@@ -160,11 +162,85 @@ Kuris iš šių trijų žingsnių tau šiandien sunkiausias?
 
 #VėlLaura #ApsinuoginkPriešSave
 
+---
+
+### Įrašas 6 · Pirtis - kelionės širdis · `post-6-pirtis-sirdis.png`
+
+Pirtis yra šios kelionės širdis.
+
+Ne priedas prie kurso. Ne poilsis po savaitės. Pati kelionė.
+
+Šiluma, garas, vanduo, augalai, kvapai. Muzika, garsas ir tyla. Ritualas, kuriame gali sustoti ir pajusti, kas vyksta tavyje.
+
+Visa kita - kvėpavimas, meditacija, rašymas, pokalbiai - padeda tai išjausti, suprasti ir parsinešti namo.
+
+„Apsinuogink prieš save“ - keturi pirties ritualai vasario šeštadieniais. Tik 6 moterys.
+
+O kas tau yra pirtis?
+
+#pirtis #pirtiesritualas #ApsinuoginkPriešSave #VėlLaura
+
+---
+
+### Įrašas 7 · Keturi ritualai · `post-7-keturi-ritualai.png`
+
+Keturi šeštadieniai. Keturi pirties ritualai. Viena kelionė.
+
+Vasario 6 d. - Išsivadavimas.
+Kokius svorius nešiojuosi?
+
+Vasario 13 d. - Pažintis su tikrąja savimi.
+Kas aš esu, kai nustoju atlikti visus savo vaidmenis?
+
+Vasario 20 d. - Nuoga tiesa.
+Kur mano žodžiai, norai ir veiksmai sutampa, o kur sau prieštarauju?
+
+Vasario 27 d. - Priėmimas ir dėkingumas.
+Ką renkuosi nuo šiol?
+
+Arminų I k., prie Alytaus. Kiekvienas susitikimas - 5-7 valandos. Visa kelionė - 444 €.
+
+Kuris klausimas tau dabar arčiausiai?
+
+Daugiau: https://wearehere.lt/vellaura/
+
+#ApsinuoginkPriešSave #pirtiesritualas #moterųratas #Alytus
+
+---
+
+### Įrašas 8 · Garsas ir tyla · `post-8-garsas-ir-tyla.png`
+
+Garsas. Muzika. Ir tyla, kurioje pagaliau girdi save.
+
+Pirties rituale muzika nėra fonas. Ji eina kartu su garu ir šiluma. O tada ateina tyla.
+
+Gali kalbėti. Gali klausytis. Gali tylėti ir viską išgyventi savyje. Čia visa tai vienodai gerai.
+
+Kada paskutinį kartą buvai tyloje, kurios nereikėjo užpildyti?
+
+#pirtis #tyla #pirtiesritualas #VėlLaura
+
+---
+
+### Įrašas 9 · Kūnas · `post-9-kunas.png`
+
+Kūnas dažnai pasako tai, ko protas dar nemoka įvardyti.
+
+Įsitempę pečiai. Sulaikytas kvėpavimas. Nuovargis, kurio nepaaiškini.
+
+Protu daug ką suprantame. Bet vien suprasti neužtenka. Reikia išjausti.
+
+Todėl kelionėje „Apsinuogink prieš save“ pradedame nuo pirties. Ne nuo teorijos.
+
+Kur tavo kūne šiandien gyvena įtampa?
+
+#kūnas #pirtis #ApsinuoginkPriešSave #VėlLaura
+
 ## 7. Pirmos savaitės veiksmai
 
 1. Užpildyk viską iš 1-4 punktų **prieš** pirmą įrašą: tušti puslapiai atbaido.
 2. Pakviesk draugus palaikyti puslapį (puslapyje: **Pakviesti draugų**).
-3. Paskelbk įrašą 1, po 1-2 dienų - įrašą 2 ir jį prisek.
+3. Paskelbk įrašą 6, po 1-2 dienų - įrašą 2 ir jį prisek.
 4. Pasidalink įrašu 2 savo asmeninėje paskyroje su keliais žodžiais nuo savęs - tai pasieks daugiausia žmonių.
 5. Jei nori reklamos: **Reklamuoti įrašą** 2, apie 4-5 € per dieną, 7 dienas, moterys 28-55 m., iki 60 km nuo Alytaus. Tikslas - **Žinutės** (Messenger).
 6. Į kiekvieną komentarą ir žinutę atsakyk per kelias valandas - Facebook tai vertina ir rodo įrašus daugiau žmonių.

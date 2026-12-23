@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apsinuogink prieš save · Laura · Moterų kelionė į save</title>
+<title>Apsinuogink prieš save · Moterų vidinė kelionė per pirties ritualus</title>
 <meta name="claude:search" content="A cinematic, scroll-driven landing page for a four-week self-discovery journey for women built around sauna rituals. A portrait of a tired woman turns into her radiant self under a moving beam of light (cursor on desktop, automatic on mobile), pinned chapters animate each weekly meeting, and the page ends with practical details and a registration call. Earthy dark and linen palette with serif headlines; a retreat or workshop website.">
-<meta name="description" content="Keturių savaičių kelionė į save moterims. Be kaukių. Be vaidmenų. Be melo sau. Bendrystė, savaitės praktikos ir pirties ritualai. 2027 m. vasario 6-27 d., Arminų I k., prie Alytaus.">
+<meta name="description" content="Keturių savaičių pirties kelionė į save moterims. Keturi pirties ritualai, muzika, garsas ir tyla. Be kaukių. Be vaidmenų. Be melo sau. 2027 m. vasario 6-27 d., Arminų I k., prie Alytaus.">
 <meta property="og:title" content="Apsinuogink prieš save">
-<meta property="og:description" content="Keturių savaičių kelionė į save. Be kaukių. Be vaidmenų. Be melo sau.">
+<meta property="og:description" content="Keturių savaičių kelionė į save per pirties ritualus. Be kaukių. Be vaidmenų. Be melo sau.">
 <meta property="og:image" content="https://wearehere.lt/vellaura/assets/og.jpg">
 <meta property="og:url" content="https://wearehere.lt/vellaura/">
 <meta property="og:type" content="website">
@@ -348,6 +348,14 @@ footer a:hover{color:var(--cream)}
 .pirtis .lead b{color:var(--cream);font-weight:500}
 .p-intro{display:grid;grid-template-columns:1fr 1fr;gap:3vw;max-width:1180px}
 .p-intro .lead{max-width:none}
+.core3{margin-top:90px;display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;border-top:1px solid var(--line-d);padding-top:40px}
+.core3 h3{font-family:var(--serif);font-weight:200;font-size:clamp(30px,2.7vw,44px);line-height:1.2;color:var(--honey)}
+.core3 p{margin-top:14px;font-size:17px;line-height:1.6;color:var(--cream-2);max-width:380px}
+.around{margin-top:56px;font-family:var(--serif);font-weight:300;font-size:clamp(20px,1.75vw,27px);line-height:1.5;color:var(--cream-2);max-width:920px}
+.around b{font-weight:400;color:var(--cream)}
+.ch .ritual{display:flex;gap:14px;align-items:flex-start;margin-top:20px;max-width:460px;font-size:16.5px;line-height:1.5}
+.ch .ritual svg{flex:0 0 14px;width:14px;height:21px;margin-top:2px;color:var(--acc)}
+.ch .ritual b{display:block;font-family:var(--serif);font-weight:400;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
 .versus{margin-top:90px;display:grid}
 .vs-row{display:grid;grid-template-columns:minmax(120px,1.1fr) minmax(0,3fr) minmax(0,4fr);border-bottom:1px solid var(--line-d)}
 .vs-row>*{padding:24px 26px}
@@ -457,6 +465,8 @@ footer a:hover{color:var(--cream)}
   .vs-row .b::before{content:"Šioje kelionėje";display:block;margin-bottom:8px;font-size:11px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;color:var(--honey)}
   .versus .vs-row:last-child .b{border-radius:14px}
   .versus{margin-top:60px}
+  .core3{grid-template-columns:1fr;gap:34px;margin-top:56px;padding-top:34px}
+  .around{margin-top:44px}
   .p-line{margin-top:80px}
   .about .egl-bg{height:420px!important;top:auto!important;bottom:20px;right:-10px!important}
   .numbers .egl-bg{height:60%!important;top:auto!important;bottom:4%}
@@ -504,10 +514,12 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   .about,.weeks-intro,.guide .top,.take,.safety,.freedom{grid-template-columns:1fr;gap:40px}
   .about{padding:110px 0 100px}
   .ch .stick{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-content:center;gap:2vh;padding:9vh var(--gutter) 3vh}
-  .ch .visual{order:-1;height:42svh}
-  .ch .num{font-size:60px;margin:8px 0 8px}
-  .ch h3{font-size:32px}
+  .ch .visual{order:-1;height:36svh;transform:scale(.84);transform-origin:50% 30%}
+  .ch .num,.ch .wd{display:none}
+  .ch h3{font-size:30px;margin-top:12px}
   .ch .theme{font-size:15.5px;margin-top:10px}
+  .ch .ritual{font-size:14.5px;margin-top:12px;gap:10px}
+  .ch .ritual b{font-size:11px}
   .ch ul{margin-top:14px;gap:6px}
   .ch li{font-size:14px}
   .ch li:nth-child(n+4){display:none}
@@ -568,9 +580,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     <nav class="nav" aria-label="Pagrindinė navigacija">
       <a href="#top" class="brand" aria-label="Vėl Laura"><img src="assets/logo/vel-laura-horizontal-dark.svg" alt="Vėl Laura"></a>
       <div class="links">
-        <a href="#apie">Apie mane</a>
-        <a href="#kelione">Kelionė</a>
-        <a href="#pirtis">Pirtis</a>
+        <a href="#pirtis">Pirtis</a><a href="#kelione">Ritualai</a><a href="#apie">Apie mane</a>
         <a href="#praktiskai">Praktiškai</a>
       </div>
       <div class="nav-right">
@@ -582,7 +592,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     <div class="hero-copy">
       <span class="eyebrow"><i></i>Moterų vidinė kelionė · 2027 m. vasaris</span>
       <h1>Apsinuogink<br><em>prieš save</em></h1>
-      <p class="sub">Keturių savaičių kelionė į save. <b>Be kaukių. Be vaidmenų. Be melo sau.</b> Per bendrystę, savaitės praktikas ir pirties ritualus.</p>
+      <p class="sub">Keturių savaičių kelionė į save. <b>Be kaukių. Be vaidmenų. Be melo sau.</b> Jos širdis - pirtis: ritualai, garas, garsas ir tyla, kuriuose gali giliau susitikti su savimi.</p>
       <div class="ctas">
         <a class="btn btn-ember" href="#registracija">Noriu į šią kelionę <span class="arr"><svg><use href="#arr"/></svg></span></a>
         <a class="btn btn-ghost" href="#kelione">Kaip vyks kelionė</a>
@@ -600,44 +610,43 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
 </header>
 
 <main>
-  <!-- ═════════ ABOUT ═════════ -->
-  <div class="wrap">
-    <section class="about" id="apie">
-      <svg class="egl-bg rv" style="--sw:.55;right:-3vw;top:40px;height:88%;color:rgba(163,123,48,.12)" aria-hidden="true"><use href="#eglb"/></svg>
-      <div>
-        <span class="eyebrow rv"><i></i>Kas aš esu</span>
-        <h2 class="rv">„O ką tu<br><em>veiki?“</em></h2>
-        <div class="one-word rv"><span>Jei viską reikėtų pasakyti vienu žodžiu:</span><b class="grad-text">TYRINĖJU.</b></div>
+  <!-- ═════════ PIRTIS ═════════ -->
+  <section class="pirtis" id="pirtis">
+    <canvas id="steam" aria-hidden="true"></canvas>
+    <div class="glowfire" aria-hidden="true"></div>
+    <div class="p-dot" aria-hidden="true"><i></i></div>
+    <div class="wrap inner">
+      <span class="eyebrow rv"><i></i>Pirtis - kelionės širdis</span>
+      <blockquote class="rv">„Kūnas dažnai pasako tai, ko protas <em>dar nemoka įvardyti.</em>“</blockquote>
+      <div class="p-intro">
+        <p class="lead rv">Pirtis - tai ne tik kūno sušildymas ar atsipalaidavimas. Tai <b>erdvė, kurioje per šilumą, garą, vandenį, augalus, kvapus, garsą, muziką ir tylą gali giliau susitikti su savimi.</b> Karštis ir vėsa iškelia į paviršių tai, kas kasdienybėje lieka nepastebėta: įtampą, sulaikytą kvėpavimą, neišsakytus žodžius, ašaras ar džiaugsmą, kuriam vis neleidi skambėti.</p>
+        <p class="lead rv">Todėl pirtis čia nėra priedas prie saviugdos kurso. Ji yra pati kelionė. Vien suprasti neužtenka - reikia išjausti, o kūnas tam turi savo kalbą. Visa kita, ką darome kartu, tik padeda ją išgirsti.</p>
       </div>
-      <div>
-        <p class="scrub" id="scrub">Man sunku atsakyti vienu profesiniu apibūdinimu. Mokausi ir nuolat tyrinėju. Auginu vaikus ir kuriu namų jaukumą. Mezgu, siuvu, piešiu, lipdau, sodinu, gaminu. Žaidžiu padelį, vedu pirtis ir asmenines sesijas. Gyvenu gyvenimą, apie kurį kažkada svajojau - ir vis tiek pavargstu, suklumpu, atsistoju, pasiduodu, vėl kovoju, atrandu ir prarandu. Esu moteris, mama, žmona, sesė, dukra ir draugė. Ne tobula - su savo šešėliais ir klaidomis. Ir arba darau gerai, arba išvis nedarau.</p>
-        <div class="questions rv">
-          <span>Kaip veikia žmogus?</span><span>Kaip veikia santykiai?</span><span>Kodėl jaučiame tai, ką jaučiame?</span><span>Kodėl patys sau tampame priešais?</span><span>Kodėl suprantame, bet gyvename ne taip, kaip norime?</span>
-        </div>
-        <div class="honest rv">
-          <svg aria-hidden="true"><use href="#egls"/></svg>
-          <p>Dalinuosi tuo, ką pati patyriau savo oda - per pasirinkimus, klaidas, praradimus, santykius ir didelį darbą su savimi. Nesu psichologė ar psichoterapeutė ir neapsimetu turinti visus atsakymus. Kito žmogaus pasitikėjimas man - dovana ir atsakomybė.</p>
-        </div>
-      </div>
-    </section>
-  </div>
 
-  <!-- ═════════ PAŽINK · PRIIMK · IŠDRĮSK ═════════ -->
-  <section class="tri" id="kryptis" aria-label="Kelionės kryptis">
-    <div class="stick">
-      <div class="ghost" aria-hidden="true">3</div>
-      <span class="eyebrow" style="margin-bottom:5vh"><i></i>Kelionės kryptis</span>
-      <div class="words">
-        <span class="word" style="--at:.04">Pažink.</span>
-        <span class="word" style="--at:.3">Priimk.</span>
-        <span class="word" style="--at:.56">Išdrįsk keisti.</span>
+      <div class="core3">
+        <div class="rv"><h3>Ritualas</h3><p>Kiekvienas šeštadienis - savitas pirties ritualas. Jo tema veda per visas keturias savaites: nuo išsivadavimo iki priėmimo.</p></div>
+        <div class="rv"><h3>Garsas ir tyla</h3><p>Muzika ir parinkti garsai čia ne fonas, o ritualo dalis. Kaip ir tyla po jų, kai pagaliau girdi save.</p></div>
+        <div class="rv"><h3>Kūnas</h3><p>Per pojūčius ateini ten, kur vien mintimis nepatenki. Kūnas pirmas pastebi, ką nešiojiesi.</p></div>
       </div>
-      <div class="descs">
-        <div class="desc" style="--at:.04;--to:.3"><b>Pažinti save</b><p>Suprasti, kas esi po visais vaidmenimis. Ko iš tikrųjų nori, kokie tavo poreikiai, vertybės ir troškimai.</p></div>
-        <div class="desc" style="--at:.3;--to:.56"><b>Priimti save</b><p>Pripažinti savo istoriją, jausmus, netobulumą ir šešėlius. Nustoti nuolat su savimi kovoti.</p></div>
-        <div class="desc" style="--at:.56;--to:2"><b>Išdrįsti veikti</b><p>Vien pažinti ir priimti nepakanka. Kartais reikia naujų sprendimų, ribų, kitokių elgesio modelių - ir daryti tai, ko iki šiol nedarei.</p></div>
+      <p class="around rv">Kvėpavimas, meditacija, rašymas, savistaba ir pokalbiai padeda tai, kas įvyko pirtyje, <b>išjausti, suprasti ir parsinešti</b> į kasdienį gyvenimą. O šalia esančios moterys tave palaiko - dalintis gali, bet neprivalai.</p>
+
+      <div class="versus rv" role="table" aria-label="Įprasta ritualinė pirtis ir pirtis šioje kelionėje">
+        <div class="vs-row vs-head" role="row">
+          <span role="columnheader"></span>
+          <span class="a" role="columnheader">Įprasta ritualinė pirtis</span>
+          <span class="b" role="columnheader"><svg aria-hidden="true"><use href="#egls"/></svg>Šioje kelionėje</span>
+        </div>
+        <div class="vs-row" role="row"><small role="rowheader">Kodėl ateini</small><p class="a" role="cell">Atsipalaiduoti, išsivanoti, pailsėti nuo savaitės.</p><p class="b" role="cell">Sustoti ir išgirsti, ką tavo kūnas bando pasakyti - ir ką tai reiškia tavo gyvenime.</p></div>
+        <div class="vs-row" role="row"><small role="rowheader">Ritualas</small><p class="a" role="cell">Pirtininkas jį atlieka, o tu jį gauni.</p><p class="b" role="cell">Ritualas turi temą ir tampa durimis į vidų. Tu jame ne žiūrovė - tu jį patiri.</p></div>
+        <div class="vs-row" role="row"><small role="rowheader">Garsas</small><p class="a" role="cell">Muzika, jei skamba, - tik fonas.</p><p class="b" role="cell">Muzika, garsai ir tyla veda per ritualą kartu su garu ir šiluma.</p></div>
+        <div class="vs-row" role="row"><small role="rowheader">Kūnas</small><p class="a" role="cell">Šiluma ir vėsa - malonus kontrastas.</p><p class="b" role="cell">Šiluma ir vėsa - kalba. Pastebi, kur įsitempi, kur sulaikai kvapą, kur norisi pabėgti ir kur pagaliau atsileidi.</p></div>
+        <div class="vs-row" role="row"><small role="rowheader">Jausmai</small><p class="a" role="cell">Lieka už durų. Į pirtį einama pailsėti, ne jausti.</p><p class="b" role="cell">Turi vietos. Ašaros, juokas, pyktis ar tyla - viskas leidžiama ir niekas nevertinama.</p></div>
+        <div class="vs-row" role="row"><small role="rowheader">Kas šalia</small><p class="a" role="cell">Atsitiktiniai žmonės, pokalbiai, skubėjimas.</p><p class="b" role="cell">Mažas ratas - ne daugiau 6 moterų. Sutartas konfidencialumas ir erdvė būti savimi.</p></div>
+        <div class="vs-row" role="row"><small role="rowheader">Po pirties</small><p class="a" role="cell">Lengvumas - ir grįžimas į tą patį gyvenimą.</p><p class="b" role="cell">Tai, ką patyrei, užrašai, apmąstai ir parsineši. Savaitės praktikose tai gali virsti nauju pasirinkimu.</p></div>
       </div>
-      <p class="quote">„Jeigu nori turėti tai, ko niekada neturėjai, turi daryti tai, ko niekada nedarei.“</p>
+
+      <p class="p-line rv">Įprastoje pirtyje išeini švaresnė.<br><em>Čia - arčiau savęs.</em></p>
+
     </div>
   </section>
 
@@ -645,11 +654,11 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
   <div class="wrap">
     <section class="weeks-intro" id="kelione">
       <div>
-        <span class="eyebrow rv"><i></i>Keturi šeštadieniai</span>
-        <h2 class="rv">Keturios savaitės.<br>Keturi susitikimai<br>su savimi.</h2>
+        <span class="eyebrow rv"><i></i>Keturi pirties ritualai</span>
+        <h2 class="rv">Keturi šeštadieniai.<br>Keturi ritualai.<br>Viena kelionė.</h2>
       </div>
       <div class="rv">
-        <p>Tai nėra vien pirties programa ar dar vienas saviugdos kursas. Pagrindas - tavo santykis su savimi. Santykiai su kitais - tik veidrodis, kuriame jį geriau matai. Kiekvieną šeštadienį susitinkame gyvai, o tarp susitikimų - savarankiškos praktikos visą savaitę.</p>
+        <p>Kiekvieną šeštadienį susitinkame pirtyje, ir kiekvieną kartą ritualas turi savo temą. Visos keturios sudaro vieną kelią - į tavo santykį su savimi. Santykiai su kitais čia tik veidrodis, kuriame jį geriau matai. Tarp susitikimų patirtį tęsi savarankiškomis savaitės praktikomis.</p>
         <div class="dates"><span>Vasario 6</span><span>Vasario 13</span><span>Vasario 20</span><span>Vasario 27</span></div>
       </div>
     </section>
@@ -660,10 +669,11 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     <div class="stick">
       <div class="ghost" aria-hidden="true">01</div>
       <div class="copy">
-        <span class="eyebrow"><i></i>1 susitikimas · vasario 6 d., šeštadienis</span>
+        <span class="eyebrow"><i></i>1 ritualas · vasario 6 d.<span class="wd">, šeštadienis</span></span>
         <div class="num">01</div>
         <h3>Išsivadavimas</h3>
         <p class="theme">Iš emocinių, fizinių ir dvasinių pančių.</p>
+        <p class="ritual"><svg aria-hidden="true"><use href="#egls"/></svg><span><b>Pirties ritualas</b>Karštyje atleisti tai, ką per ilgai laikei.</span></p>
         <ul>
           <li class="step" style="--at:.12">Kas mane riboja ir sulaiko?</li>
           <li class="step" style="--at:.24">Kokius svorius nešiojuosi?</li>
@@ -696,10 +706,11 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     <div class="stick">
       <div class="ghost" aria-hidden="true">02</div>
       <div class="copy">
-        <span class="eyebrow"><i></i>2 susitikimas · vasario 13 d., šeštadienis</span>
+        <span class="eyebrow"><i></i>2 ritualas · vasario 13 d.<span class="wd">, šeštadienis</span></span>
         <div class="num">02</div>
         <h3>Pažintis su tikrąja savimi</h3>
         <p class="theme">Kas aš esu, kai nustoju atlikti visus savo vaidmenis?</p>
+        <p class="ritual"><svg aria-hidden="true"><use href="#egls"/></svg><span><b>Pirties ritualas</b>Garuose ir tyloje nusivilkti vaidmenis ir išgirsti save.</span></p>
         <ul>
           <li class="step" style="--at:.1">Ko aš noriu? Ką jaučiu?</li>
           <li class="step" style="--at:.22">Kas man svarbu?</li>
@@ -734,10 +745,11 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     <div class="stick">
       <div class="ghost" aria-hidden="true">03</div>
       <div class="copy">
-        <span class="eyebrow"><i></i>3 susitikimas · vasario 20 d., šeštadienis</span>
+        <span class="eyebrow"><i></i>3 ritualas · vasario 20 d.<span class="wd">, šeštadienis</span></span>
         <div class="num">03</div>
         <h3>Nuoga tiesa</h3>
         <p class="theme">Susitikimas su savimi be pagražinimų ir pasiteisinimų.</p>
+        <p class="ritual"><svg aria-hidden="true"><use href="#egls"/></svg><span><b>Pirties ritualas</b>Likti su savimi be pagražinimų, kai kūnas jau sako tiesą.</span></p>
         <ul>
           <li class="step" style="--at:.1">Mano norai, baimės, šešėliai ir prieštaravimai.</li>
           <li class="step" style="--at:.22">Tiesos, kurias sunku pripažinti net sau.</li>
@@ -768,10 +780,11 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     <div class="stick">
       <div class="ghost" aria-hidden="true">04</div>
       <div class="copy">
-        <span class="eyebrow"><i></i>4 susitikimas · vasario 27 d., šeštadienis</span>
+        <span class="eyebrow"><i></i>4 ritualas · vasario 27 d.<span class="wd">, šeštadienis</span></span>
         <div class="num">04</div>
         <h3>Priėmimas ir dėkingumas</h3>
         <p class="theme">Kas aš be visų savo patirčių - ir ką renkuosi nuo šiol?</p>
+        <p class="ritual"><svg aria-hidden="true"><use href="#egls"/></svg><span><b>Pirties ritualas</b>Šilumoje padėkoti savo keliui ir susitarti su savimi.</span></p>
         <ul>
           <li class="step" style="--at:.08">Priimti savo istoriją ir tai, kas jau buvo.</li>
           <li class="step" style="--at:.18">Pamatyti savo stiprybę ir atrasti dėkingumą už kelią.</li>
@@ -792,37 +805,46 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
     </div>
   </section>
 
-  <!-- ═════════ PIRTIS ═════════ -->
-  <section class="pirtis" id="pirtis">
-    <canvas id="steam" aria-hidden="true"></canvas>
-    <div class="glowfire" aria-hidden="true"></div>
-    <div class="p-dot" aria-hidden="true"><i></i></div>
-    <div class="wrap inner">
-      <span class="eyebrow rv"><i></i>Pirtis - patyrimo erdvė</span>
-      <blockquote class="rv">„Kūnas dažnai pasako tai, ko protas <em>dar nemoka įvardyti.</em>“</blockquote>
-      <div class="p-intro">
-        <p class="lead rv">Pirtis nuo seno buvo vieta, kur kūnas apsivalo, o žmogus atsigauna. Šioje kelionėje ji tampa kai kuo daugiau - <b>erdve, kurioje kūnas tampa vertėju.</b> Karštis, vėsa, kvapai ir tyla iškelia į paviršių tai, kas kasdienybėje lieka nepastebėta: įtampą, kurią nešiojiesi metų metus, sulaikytą kvėpavimą, neišsakytus žodžius, ašaras ar džiaugsmą, kuriam vis neleidi skambėti.</p>
-        <p class="lead rv">Protas ir kūnas neatsiejami. Vien suprasti neužtenka - reikia išjausti. Todėl pirtis čia ne papildoma veikla ir ne poilsis po savaitės, o viena pagrindinių kelionės erdvių.</p>
+  <!-- ═════════ PAŽINK · PRIIMK · IŠDRĮSK ═════════ -->
+  <section class="tri" id="kryptis" aria-label="Kelionės kryptis">
+    <div class="stick">
+      <div class="ghost" aria-hidden="true">3</div>
+      <span class="eyebrow" style="margin-bottom:5vh"><i></i>Kelionės kryptis</span>
+      <div class="words">
+        <span class="word" style="--at:.04">Pažink.</span>
+        <span class="word" style="--at:.3">Priimk.</span>
+        <span class="word" style="--at:.56">Išdrįsk keisti.</span>
       </div>
-
-      <div class="versus rv" role="table" aria-label="Įprasta ritualinė pirtis ir pirtis šioje kelionėje">
-        <div class="vs-row vs-head" role="row">
-          <span role="columnheader"></span>
-          <span class="a" role="columnheader">Įprasta ritualinė pirtis</span>
-          <span class="b" role="columnheader"><svg aria-hidden="true"><use href="#egls"/></svg>Šioje kelionėje</span>
-        </div>
-        <div class="vs-row" role="row"><small role="rowheader">Kodėl ateini</small><p class="a" role="cell">Atsipalaiduoti, išsivanoti, pailsėti nuo savaitės.</p><p class="b" role="cell">Sustoti ir išgirsti, ką tavo kūnas bando pasakyti - ir ką tai reiškia tavo gyvenime.</p></div>
-        <div class="vs-row" role="row"><small role="rowheader">Ritualas</small><p class="a" role="cell">Pirtininkas jį atlieka, o tu jį gauni.</p><p class="b" role="cell">Ritualas tampa durimis į vidų. Kvėpavimas, garsai, vedamos meditacijos ir tyla padeda pastebėti save.</p></div>
-        <div class="vs-row" role="row"><small role="rowheader">Kūnas</small><p class="a" role="cell">Šiluma ir vėsa - malonus kontrastas.</p><p class="b" role="cell">Šiluma ir vėsa - kalba. Pastebi, kur įsitempi, kur sulaikai kvapą, kur norisi pabėgti ir kur pagaliau atsileidi.</p></div>
-        <div class="vs-row" role="row"><small role="rowheader">Jausmai</small><p class="a" role="cell">Lieka už durų. Į pirtį einama pailsėti, ne jausti.</p><p class="b" role="cell">Turi vietos. Ašaros, juokas, pyktis ar tyla - viskas leidžiama ir niekas nevertinama.</p></div>
-        <div class="vs-row" role="row"><small role="rowheader">Kas šalia</small><p class="a" role="cell">Atsitiktiniai žmonės, pokalbiai, skubėjimas.</p><p class="b" role="cell">Mažas ratas - ne daugiau 6 moterų. Sutartas konfidencialumas ir erdvė būti savimi.</p></div>
-        <div class="vs-row" role="row"><small role="rowheader">Po pirties</small><p class="a" role="cell">Lengvumas - ir grįžimas į tą patį gyvenimą.</p><p class="b" role="cell">Įžvalga, kurią parsineši. Savaitės praktikose ji gali virsti nauju pasirinkimu.</p></div>
+      <div class="descs">
+        <div class="desc" style="--at:.04;--to:.3"><b>Pažinti save</b><p>Suprasti, kas esi po visais vaidmenimis. Ko iš tikrųjų nori, kokie tavo poreikiai, vertybės ir troškimai.</p></div>
+        <div class="desc" style="--at:.3;--to:.56"><b>Priimti save</b><p>Pripažinti savo istoriją, jausmus, netobulumą ir šešėlius. Nustoti nuolat su savimi kovoti.</p></div>
+        <div class="desc" style="--at:.56;--to:2"><b>Išdrįsti veikti</b><p>Vien pažinti ir priimti nepakanka. Kartais reikia naujų sprendimų, ribų, kitokių elgesio modelių - ir daryti tai, ko iki šiol nedarei.</p></div>
       </div>
-
-      <p class="p-line rv">Įprastoje pirtyje išeini švaresnė.<br><em>Čia - arčiau savęs.</em></p>
-
+      <p class="quote">„Jeigu nori turėti tai, ko niekada neturėjai, turi daryti tai, ko niekada nedarei.“</p>
     </div>
   </section>
+
+  <!-- ═════════ ABOUT ═════════ -->
+  <div class="wrap">
+    <section class="about" id="apie">
+      <svg class="egl-bg rv" style="--sw:.55;right:-3vw;top:40px;height:88%;color:rgba(163,123,48,.12)" aria-hidden="true"><use href="#eglb"/></svg>
+      <div>
+        <span class="eyebrow rv"><i></i>Kas aš esu</span>
+        <h2 class="rv">„O ką tu<br><em>veiki?“</em></h2>
+        <div class="one-word rv"><span>Jei viską reikėtų pasakyti vienu žodžiu:</span><b class="grad-text">TYRINĖJU.</b></div>
+      </div>
+      <div>
+        <p class="scrub" id="scrub">Man sunku atsakyti vienu profesiniu apibūdinimu. Mokausi ir nuolat tyrinėju. Auginu vaikus ir kuriu namų jaukumą. Mezgu, siuvu, piešiu, lipdau, sodinu, gaminu. Žaidžiu padelį, vedu pirtis ir asmenines sesijas. Gyvenu gyvenimą, apie kurį kažkada svajojau - ir vis tiek pavargstu, suklumpu, atsistoju, pasiduodu, vėl kovoju, atrandu ir prarandu. Esu moteris, mama, žmona, sesė, dukra ir draugė. Ne tobula - su savo šešėliais ir klaidomis. Ir arba darau gerai, arba išvis nedarau.</p>
+        <div class="questions rv">
+          <span>Kaip veikia žmogus?</span><span>Kaip veikia santykiai?</span><span>Kodėl jaučiame tai, ką jaučiame?</span><span>Kodėl patys sau tampame priešais?</span><span>Kodėl suprantame, bet gyvename ne taip, kaip norime?</span>
+        </div>
+        <div class="honest rv">
+          <svg aria-hidden="true"><use href="#egls"/></svg>
+          <p>Dalinuosi tuo, ką pati patyriau savo oda - per pasirinkimus, klaidas, praradimus, santykius ir didelį darbą su savimi. Nesu psichologė ar psichoterapeutė ir neapsimetu turinti visus atsakymus. Kito žmogaus pasitikėjimas man - dovana ir atsakomybė.</p>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <!-- ═════════ KAIP VEDU ═════════ -->
   <div class="wrap">
@@ -832,7 +854,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
           <span class="eyebrow rv"><i></i>Kaip aš vedu</span>
           <h2 class="rv">Švelnumas.<br>Ir drąsa pasakyti tiesą.</h2>
         </div>
-        <p class="vow rv">„Aš tavęs neteisiu. Aš tavęs netaisysiu. Bet kviesiu tave nebeslėptis nuo savęs.“<small>Sprendimų už tave nepriimsiu - padėsiu pačiai pamatyti ir įvardyti, kas vyksta. Tavo tempu.</small></p>
+        <p class="vow rv">„Aš tavęs neteisiu. Aš tavęs netaisysiu. Bet kviesiu tave nebeslėptis nuo savęs.“<small>Pirtyje kuriu erdvę ritualui, o centre lieka tavo patyrimas. Sprendimų už tave nepriimsiu - padėsiu pačiai pamatyti ir įvardyti, kas vyksta. Tavo tempu.</small></p>
       </div>
       <div class="stances">
         <article class="stance rv" style="--t:rgba(90,140,150,.30)">
@@ -890,9 +912,9 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
       <div class="numbers rv">
         <svg class="egl-bg rv" style="--sw:.8;right:4%;top:8%;height:84%;color:rgba(217,189,120,.11)" aria-hidden="true"><use href="#eglb"/></svg>
         <span class="eyebrow"><i></i>Praktiškai</span>
-        <h2>Mažas ratas. Gyvi susitikimai. Visa savaitė tarp jų.</h2>
+        <h2>Mažas ratas. Keturi pirties ritualai. Visa savaitė tarp jų.</h2>
         <div class="stats">
-          <div class="stat"><b data-to="4">4</b><span>gyvi susitikimai šeštadieniais</span></div>
+          <div class="stat"><b data-to="4">4</b><span>pirties ritualai šeštadieniais</span></div>
           <div class="stat"><b data-to="7" data-prefix="5-">5-7</b><span>valandos kiekvienas susitikimas</span></div>
           <div class="stat"><b data-to="6">6</b><span>moterys - ne daugiau</span></div>
           <div class="stat"><b data-to="444" data-suffix=" €">444 €</b><span>visa keturių savaičių kelionė</span></div>
@@ -901,7 +923,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
       <div class="details">
         <div class="detail rv"><small>Kada</small><p>2027 m. vasario 6, 13, 20 ir 27 d.<span>Keturi šeštadieniai iš eilės. Pradžia - vasario 6 d.</span></p></div>
         <div class="detail rv"><small>Kur</small><p>Arminų I kaimas<span>Keli kilometrai nuo Alytaus.</span></p></div>
-        <div class="detail rv"><small>Tarp susitikimų</small><p>Savarankiškos praktikos<span>Užduotys ir praktikos visos savaitės metu.</span></p></div>
+        <div class="detail rv"><small>Tarp susitikimų</small><p>Savarankiškos praktikos<span>Padeda išjausti ir įtvirtinti tai, ką patyrei pirtyje.</span></p></div>
         <div class="detail rv"><small>Bendrystė</small><p>Privati moterų grupė<span>Bendravimui, palaikymui ir dalijimuisi.</span></p></div>
         <div class="detail rv"><small>Tik tau</small><p>Asmeninis pokalbis su Laura<span>Vienas individualus pokalbis kelionės metu.</span></p></div>
         <div class="detail rv"><small>Registracija</small><p>Trumpas kvietimas<span>Užpildyk jį puslapio apačioje - atsakysiu asmeniškai.</span></p></div>
@@ -997,7 +1019,7 @@ h1,h2,h3,blockquote,.p-line,.motto,.cta .lines,.invite legend{text-wrap:balance}
 <div class="fbrand"><img src="assets/logo/vel-laura-vertical-dark.svg" alt="Vėl Laura · Tyrinėtoja"></div>
 <footer>
   <span>© 2027 Vėl Laura · „Apsinuogink prieš save“</span>
-  <nav><a href="#apie">Apie mane</a><a href="#kelione">Kelionė</a><a href="#pirtis">Pirtis</a><a href="#praktiskai">Praktiškai</a><a href="#top">Į viršų ↑</a></nav>
+  <nav><a href="#pirtis">Pirtis</a><a href="#kelione">Ritualai</a><a href="#apie">Apie mane</a><a href="#praktiskai">Praktiškai</a><a href="#top">Į viršų ↑</a></nav>
 </footer>
 
 <nav class="rail" id="rail" aria-label="Susitikimai"></nav>

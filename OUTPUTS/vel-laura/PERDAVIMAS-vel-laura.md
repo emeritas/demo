@@ -293,3 +293,17 @@ Repozitorija `emeritas/vellaura` buvo nukopijuota į sesiją (`/home/user/vellau
 - **Gradientinis tekstas** (`background-clip:text`) nukerpa lietuviškas varneles (Č, Š). Sprendimas: `display:inline-block; padding-top:.14-.18em` ir didesnis `line-height`.
 - **`<use>` SVG simboliai:** `#egl` (storis per `--sw`), `#eglb` (fonams, taškas žiedu, su `pathLength=1` nusipiešimui), `#egls` (ženkliukams, storas).
 - **Svetainės `.rv`** klasė = atsiradimas slenkant (IntersectionObserver).
+
+
+---
+
+## Atnaujinimas: pirtis yra kelionės širdis
+
+Galiojantis šaltinis apie Laurą, kursą ir metodus: `OUTPUTS/vel-laura/kontekstas/Lauros_Kontekstas_Pirtis_Yra_Esme.md`. Jei kas nors šiame dokumente aukščiau jam prieštarauja, galioja jis, išskyrus datas (žr. žemiau).
+
+- **Hierarchija:** pirtis → pirties ritualai → muzika, garsas ir tyla → kūnas ir pojūčiai → kvėpavimas, meditacija, rašymas, savistaba, pokalbiai → bendrystė. Laura yra vedlė, bet ne komunikacijos centras.
+- **Nerašyti**, kad tai savęs pažinimo kursas su pirties elementais. „Gydanti“ - tik kaip patyrimo apibūdinimas, be pažadų.
+- **Svetainės tvarka dabar:** hero → pirtis → 4 ritualai → kryptis → kas aš esu → kaip vedu → ką išsineši → praktiškai → ribos → forma.
+- **Pasiūlymai, kuriuos Laura dar turi patvirtinti:** keturios „Pirties ritualas“ eilutės prie savaičių (sukurtos pagal savaičių temas, ne Lauros žodžiai).
+- **Datos:** kontekste įrašytas sausis (9, 16, 23, 30), svetainėje ir Facebook palikti vasario šeštadieniai (6, 13, 20, 27) pagal ankstesnį prašymą.
+- **Facebook:** įrašai 6-9 pridėti, bio ir „Apie“ perrašyti. Puslapio ID 61597643049780. Įkelti reikia ranka.
