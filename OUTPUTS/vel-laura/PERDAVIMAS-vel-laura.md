@@ -299,11 +299,11 @@ Repozitorija `emeritas/vellaura` buvo nukopijuota į sesiją (`/home/user/vellau
 
 ## Atnaujinimas: pirtis yra kelionės širdis
 
-Galiojantis šaltinis apie Laurą, kursą ir metodus: `OUTPUTS/vel-laura/kontekstas/Lauros_Kontekstas_Pirtis_Yra_Esme.md`. Jei kas nors šiame dokumente aukščiau jam prieštarauja, galioja jis, išskyrus datas (žr. žemiau).
+Galiojantis šaltinis apie Laurą, kursą ir metodus: `OUTPUTS/vel-laura/kontekstas/Lauros_Kontekstas_Pirtis_Yra_Esme.md`. Jei kas nors šiame dokumente aukščiau jam prieštarauja, galioja jis.
 
 - **Hierarchija:** pirtis → pirties ritualai → muzika, garsas ir tyla → kūnas ir pojūčiai → kvėpavimas, meditacija, rašymas, savistaba, pokalbiai → bendrystė. Laura yra vedlė, bet ne komunikacijos centras.
 - **Nerašyti**, kad tai savęs pažinimo kursas su pirties elementais. „Gydanti“ - tik kaip patyrimo apibūdinimas, be pažadų.
 - **Svetainės tvarka dabar:** hero → pirtis → 4 ritualai → kryptis → kas aš esu → kaip vedu → ką išsineši → praktiškai → ribos → forma.
-- **Pasiūlymai, kuriuos Laura dar turi patvirtinti:** keturios „Pirties ritualas“ eilutės prie savaičių (sukurtos pagal savaičių temas, ne Lauros žodžiai).
-- **Datos:** kontekste įrašytas sausis (9, 16, 23, 30), svetainėje ir Facebook palikti vasario šeštadieniai (6, 13, 20, 27) pagal ankstesnį prašymą.
+- **Patvirtinta:** keturios „Pirties ritualas“ eilutės prie savaičių. Jos įrašytos ir į konteksto failą.
+- **Datos (patvirtinta):** 2027 m. vasario 6, 13, 20 ir 27 d. Konteksto faile sausio datos pakeistos į vasario.
 - **Facebook:** įrašai 6-9 pridėti, bio ir „Apie“ perrašyti. Puslapio ID 61597643049780. Įkelti reikia ranka.

@@ -269,41 +269,49 @@ triukšmo, išgirsti savo kūną ir pastebėti, kas vyksta jos viduje.
 
 ## 7. Keturių savaičių struktūra
 
-### 1 susitikimas -- 2027 m. sausio 9 d., šeštadienis
+### 1 susitikimas -- 2027 m. vasario 6 d., šeštadienis
 
 **IŠSIVADAVIMAS**
 
 Tema: iš emocinių, fizinių ir dvasinių pančių.
 
+Pirties ritualas: Karštyje atleisti tai, ką per ilgai laikei.
+
 Kryptys: - Kas mane riboja ir sulaiko? - Kokius svorius nešiojuosi? -
 Kokius įsitikinimus ir senus elgesio modelius vis dar kartoju? - Kas
 vyksta automatiškai, o ką iš tiesų renkuosi pati?
 
-### 2 susitikimas -- 2027 m. sausio 16 d., šeštadienis
+### 2 susitikimas -- 2027 m. vasario 13 d., šeštadienis
 
 **PAŽINTIS SU TIKRĄJA SAVIMI**
 
 Tema: kas aš esu, kai nustoju atlikti visus savo vaidmenis?
 
+Pirties ritualas: Garuose ir tyloje nusivilkti vaidmenis ir išgirsti save.
+
 Kryptys: - Ko aš noriu? - Ką jaučiu? - Kas man svarbu? - Kokie mano
 tikrieji poreikiai ir vertybės? - Kur esu aš, o kur -- kitų lūkesčiai?
 
-### 3 susitikimas -- 2027 m. sausio 23 d., šeštadienis
+### 3 susitikimas -- 2027 m. vasario 20 d., šeštadienis
 
 **NUOGA TIESA**
 
 Tema: susitikimas su savimi be pagražinimų ir pasiteisinimų.
+
+Pirties ritualas: Likti su savimi be pagražinimų, kai kūnas jau sako tiesą.
 
 Kryptys: - Mano norai, baimės, šešėliai ir prieštaravimai. - Tiesos,
 kurias kartais sunku pripažinti net sau. - Mano santykio su savimi
 modeliai. - Kaip šie modeliai atsispindi santykiuose su kitais? - Kur
 mano žodžiai, norai ir veiksmai sutampa, o kur sau prieštarauju?
 
-### 4 susitikimas -- 2027 m. sausio 30 d., šeštadienis
+### 4 susitikimas -- 2027 m. vasario 27 d., šeštadienis
 
 **PRIĖMIMAS IR DĖKINGUMAS**
 
 Tema: kas aš be visų savo patirčių ir ką renkuosi nuo šiol?
+
+Pirties ritualas: Šilumoje padėkoti savo keliui ir susitarti su savimi.
 
 Kryptys: - Priimti savo istoriją ir tai, kas jau buvo. - Pamatyti savo
 stiprybę. - Atrasti dėkingumą už kelią, kuris atvedė iki šiandienos. -
@@ -315,8 +323,8 @@ gyvenimą? - Asmeninis susitarimas su savimi ir konkretūs pirmieji
 
 -   **Pavadinimas:** „Apsinuogink prieš save".
 -   **Trukmė:** keturios savaitės.
--   **Pradžia:** 2027 m. sausio 9 d.
--   **Gyvi susitikimai:** 2027 m. sausio 9, 16, 23 ir 30 d. --
+-   **Pradžia:** 2027 m. vasario 6 d.
+-   **Gyvi susitikimai:** 2027 m. vasario 6, 13, 20 ir 27 d. --
     šeštadieniais.
 -   **Vieno susitikimo trukmė:** 5--7 valandos.
 -   **Vieta:** Arminų I kaimas, keli kilometrai nuo Alytaus.
